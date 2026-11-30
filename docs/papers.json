@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:43:09+00:00",
+ "updated": "2026-11-30T03:01:04+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -512,6 +512,25 @@
     "discretion"
    ],
    "abstract_zh": "政府產生盈餘並建立儲備金的能力，反映了審慎的財務管理，而儲備金的累積則預示著健全的預算實踐。儲備金對於經濟衰退期間的健全財政治理至關重要，而管理層對這些資源的裁量權，對於最大限度地減少服務交付中斷也至關重要。儘管正式儲備金的反週期效益已有充分文獻記載，但管理層對儲備金所保留的裁量權卻較少受到關注。我們以信用評級作為信用度的代理變數，發現管理層對累積資源的裁量權能增強財政彈性並強化信用度；然而，僅僅存在正式儲備金並不能提高信用評級。我們的研究為新興文獻做出了貢獻，探討更好的財務報告是否能幫助我們理解公共部門組織中管理彈性與問責機制之間的關鍵平衡。"
+  },
+  {
+   "doi": "10.1111/puar.70245",
+   "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion",
+   "abstract": "How does street‐level discretion operate where administration encounters a society marked by colonial history? Drawing on 38 interviews with frontline public servants in La Réunion, a French overseas territory shaped by slavery and colonial incorporation, this article develops the concept of postcolonial discretion. Positional discretion works on whose authority is presumed and whose must be established. Linguistic discretion governs which language an encounter proceeds in, and with it what the institution can know. Translational discretion restores the assumptions that administrative categories carry but that did not travel with the rule. These forms are postcolonial because the field itself was constituted through colonial state formation. The article argues that some conditions of discretion are historically inherited rather than organizationally produced.",
+   "authors": [
+    "Mathieu Molines",
+    "Matthieu Mifsud",
+    "Anthony Perrier"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70245",
+   "date": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "score": 27.0,
+   "matched": [
+    "discretion"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1111/padm.70092",
@@ -1399,6 +1418,26 @@
    "abstract_zh": "本研究探討詮釋型領導能力 (ILS) 在公部門組織中的概念化與衡量。ILS 被界定為一種個人意義建構的領導能力，其功能具互動性：即領導者判讀工作脈絡、建立共同理解以促進組織的協調行動，並隨情境變動修正理解的能力。本研究包含三項研究，採用兩份大型樣本資料，旨在驗證 ILS 在公部門服務邏輯下的心理計量與預測特性。研究一發展並確立 ILS 的多面向測量工具，並展現其內容效度。研究二藉由將 ILS 定位在領導者發展的三層次模型中，確立其建構效度。研究三藉由展現 ILS 對組織公部門服務績效的預測能力，證明其效標效度。綜合而言，這些研究驗證了 ILS 為公部門領導者的意義建構能力，並對橫跨公部門與非營利組織的領導理論與實務提供啟示。"
   },
   {
+   "doi": "10.1111/puar.70237",
+   "title": "Acting Ethically in Corrupt Environments",
+   "abstract": "Government corruption is a global concern, costing the international economy trillions of dollars every year. While prior research has suggested a variety of organizational and institutional solutions, this exploratory study focuses on what public servants can do at the individual level to mitigate and even prevent corrupt practices. We report on tactics used by moral exemplars—people identified by third parties as maintaining personal integrity—in the face of systemic corruption. Through 73 semi‐structured interviews conducted with moral exemplars from 7 countries, we identified 12 major themes of tactics employed by the interviewees, which are described in depth in this article. We organize this “toolkit” of actions in temporal order (i.e., before an invitation to participate in corrupt activities, during such an invitation, and afterward). This examination of individual‐level anticorruption practices has implications for both practitioners and scholars.",
+   "authors": [
+    "Marylis C. Fantoni",
+    "David W. Hart",
+    "Eveline M. Miranda",
+    "Eva M. Witesman"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70237",
+   "date": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "score": 8.0,
+   "matched": [
+    "corruption"
+   ],
+   "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
+  },
+  {
    "doi": "10.1111/puar.70197",
    "title": "Why Politicians Misbehave: A Systematic Review of How Attributes of Political Office Affect Moral Decision‐Making and Behavior",
    "abstract": "The moral decision‐making and behavior of politicians is influenced by the distinctive and characteristic attributes of political office. This literature review analyzes 80 articles from public administration, political science and related disciplines to systematically map these attributes and their underlying mechanisms. This study identifies six categories of attributes of political office that relate to moral decision‐making and behavior: political system design, political role, relations to societal actors, legal and regulatory measures, political cycle, and some general attributes such as the size of the political institution. Interestingly, existing research focuses mostly on unethical behavior, creating white spots in our understanding of how the attributes of political office shape individual and collective processes of moral decision‐making and behavior more generally. We conclude with an agenda for future research that advocates for more targeted research of the sociopsychological aspects that shape the moral decision‐making and behavior of politicians across their different roles.",
@@ -2206,19 +2245,6 @@
    "abstract_zh": "英格蘭內戰時期政治論述中所使用的政治虛構，至今仍對當代公共政策與公共行政具有重要意義。主流公共行政論述過於頻繁地採用於此時期興起的單一且無限主權在民的虛構，使得公共行政在應對當代民粹政府的威權衝動時，顯得準備不足。為應對這些威權衝動，公共行政論述所需要的，並非傳統上主導本領域甚鉅的行政中立倫理，而是憲政主義倫理，此倫理借鑒了英格蘭平等派在英格蘭內戰時期，以及隨後由美國憲法制定者所闡述的個人虛構。"
   },
   {
-   "doi": "10.1111/puar.70228",
-   "title": "American Society for Public Administration Code of Ethics",
-   "abstract": "",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70228",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1111/puar.70229",
    "title": "Issue Information",
    "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
@@ -2230,6 +2256,19 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
+  },
+  {
+   "doi": "10.1111/puar.70228",
+   "title": "American Society for Public Administration Code of Ethics",
+   "abstract": "",
+   "authors": [],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70228",
+   "date": "2026-11-09",
+   "first_seen": "2026-11-10",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1111/puar.70227",
