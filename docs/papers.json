@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:01:04+00:00",
+ "updated": "2026-12-01T10:17:28+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -153,26 +153,6 @@
     "bureaucra"
    ],
    "abstract_zh": "公共組織中的人口代表性，影響著多元公民的利益如何被看待與聽取。既有研究顯示，更具代表性的官僚體系能鼓勵代表性不足的群體，對為其服務的公共組織產生更高的親近感，例如藉由提升他們對這些組織的信任與參與度。STEM（科學、科技、工程與數學）教育是一個值得探討的重要場域，由於大多數教師為男性，使得女學生在這個日益重要的知識領域中，缺乏同性別的榜樣。此外，這種女性榜樣的缺乏在年輕時期尤其關鍵，因為學生通常在此時決定是否從事STEM專業。透過對來自五所以色列大學的STEM學生的深度訪談，我們探討了女性高中教師的積極代表性如何鼓勵了她們的女學生發展出自我效能感，並在STEM領域取得成功。此外，我們也闡明了這些教師過去的代表性行動如何塑造了她們女學生的職涯未來。我們的研究突顯了早期性別代表性在塑造教育與職涯機會方面的重要性。"
-  },
-  {
-   "doi": "10.1177/0734371x261481363",
-   "title": "Serving the Public as Civil Servants or Citizens? Public Employees’ Exposure to Public Participation, Job Satisfaction, and Volunteering",
-   "abstract": "Public employees serve the public interest through their work and extend this commitment through volunteerism. However, it remains unclear what motivates them to volunteer when professional roles already fulfill intrinsic prosocial motivations. Drawing on theories from multiple life domains and public service motivation, this study examines how public sector workplace experiences, specifically exposure to public participation and job satisfaction, are associated with volunteering behavior. Using cross-sectional, nationally representative survey data from U.S. local government managers, this study finds that the relationships vary by individuals’ prior volunteering status. Among non-volunteers, higher levels of public participation exposure and job satisfaction are both associated with a greater probability of initiating volunteering. Among current volunteers, lower levels are associated with greater time devoted to volunteering, whereas higher levels are linked to volunteering across a wider range of domains. Job satisfaction negatively moderates the relationship between public participation exposure and volunteering intensity. This study extends conventional understanding of public employee volunteering beyond public service motivation and sector differences by demonstrating a contingent work–volunteerism association, offering practical insights into managing workplace experiences to sustain public service both within and beyond organizational boundaries.",
-   "authors": [
-    "Tipeng Chen"
-   ],
-   "journal": "Review of Public Personnel Administration",
-   "url": "https://doi.org/10.1177/0734371x261481363",
-   "date": "2026-08-31",
-   "first_seen": "2026-09-01",
-   "score": 46.0,
-   "matched": [
-    "civil servant",
-    "public employee",
-    "public service motivation",
-    "job satisfaction"
-   ],
-   "abstract_zh": "公務員透過其工作服務公共利益，並透過志願服務延伸此承諾。然而，當專業職責已滿足內在的親社會動機時，是什麼激勵他們從事志願服務，仍不清楚。本研究借鑒多元生活領域和公共服務動機的理論，探討公部門工作場所經驗，特別是接觸公眾參與和工作滿意度，如何與志願服務行為相關聯。本研究利用來自美國地方政府經理人的橫斷面、全國代表性調查數據，發現這些關係因個人先前的志願服務狀態而異。在非志願服務者中，較高程度的接觸公眾參與和工作滿意度，都與啟動志願服務的更高可能性相關。在現有志願服務者中，較低程度的接觸公眾參與和工作滿意度與投入志願服務的更多時間相關，而較高程度的則與在更廣泛領域的志願服務相關聯。工作滿意度負向調節接觸公眾參與和志願服務強度之間的關係。本研究透過證明一種權變的工作—志願服務關聯，將公務員志願服務的傳統理解延伸至超越公共服務動機和部門差異，並為管理工作場所經驗以維持組織內外公共服務提供實用的見解。"
   },
   {
    "doi": "10.1080/10967494.2026.2716270",
@@ -530,7 +510,7 @@
    "matched": [
     "discretion"
    ],
-   "abstract_zh": ""
+   "abstract_zh": "街頭層級的裁量權，在行政機關面對一個帶有殖民歷史印記的社會時，是如何運作的？本文根據對留尼旺（一個受奴役制度與殖民併入形塑的法國海外屬地）的38位第一線公務員的訪談，發展出「後殖民裁量權」的概念。位置裁量權關乎誰的權威被預設，以及誰的權威必須被確立。語言裁量權決定了互動以何種語言進行，並藉此影響機構所能獲取的資訊。轉譯裁量權則恢復了行政類別所蘊含，但未隨規則一同轉移的假設。這些形式之所以屬於後殖民，是因為該場域本身是透過殖民國家建構而成的。本文主張，裁量權的某些條件是歷史繼承而來的，而非由組織所產生的。"
   },
   {
    "doi": "10.1111/padm.70092",
@@ -668,6 +648,28 @@
     "psm"
    ],
    "abstract_zh": "自問世以來，公共服務動機（PSM）一直被視為公共部門行為的關鍵驅動力。儘管其備受關注，質疑聲浪也隨之浮現。為此，研究主要著重於實證分析和衡量方法精進，而非概念發展。這種概念路徑依賴已產生問題，因為混雜的實證結果日益挑戰公共服務動機理論的核心理論命題。我們認為，其中一個潛在原因在於塑造該領域的一個主導假設：將其定位於動機理論中。為了解決此問題，我們進行了一項跨概念與學科的問題化回顧，比較公共行政學中如何理解公共服務動機，以及管理學、心理學、社會學和經濟學中相關概念（例如動機、利他主義和認同）的理解方式。基於此分析，我們提出一個新穎的理論框架，將公共服務動機重新概念化為一種社會認同。藉此，我們勾勒出一個研究議程，其內容包括：(一) 修正公共服務動機的核心概念特徵，並發展一種受認同理論啟發的新衡量方法；(二) 透過認同工作理論引入理解公共服務動機運作的新方式；以及 (三) 將公共服務動機理論置於動機研究中「認同轉向」的更廣泛辯論中，突顯其對此跨學科論述的潛在貢獻。"
+  },
+  {
+   "doi": "10.1111/puar.70244",
+   "title": "Cumulative Physiological Stress Exposure and Public Service Motivation: Evidence From Hair Cortisol Concentrations",
+   "abstract": "This study offers a new perspective on public service motivation (PSM) by examining its relationship with cumulative physiological stress exposure. We use cumulative cortisol exposure, measured through hair cortisol concentration (HCC), to capture sustained activation of the stress system among municipal officials. While PSM is often viewed as a positive force, prior research also links it to stress and burnout. Rather than treating stress exclusively as an outcome, we examine whether variation in physiological stress exposure is associated with different dimensions of PSM. Using longitudinal survey data, we find a U‐shaped association between cortisol exposure and affective PSM. No significant relationship emerges for nonaffective PSM. These findings suggest that sustained physiological stress exposure may correspond with both lower and higher levels of motivation, depending on its emotional component. By combining biological and attitudinal data, this study highlights the value of integrating neurobiological perspectives into public administration research.",
+   "authors": [
+    "Jan Wynen",
+    "Wouter Vandenabeele",
+    "Dries Van Doninck",
+    "Laurence Roosens",
+    "Christophe De Block"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70244",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "score": 23.0,
+   "matched": [
+    "public service motivation",
+    "psm"
+   ],
+   "abstract_zh": "本研究透過檢視公共服務動機 (PSM) 與累積生理壓力暴露之間的關係，提出一個新的視角。我們使用透過毛髮皮質醇濃度 (HCC) 測量的累積皮質醇暴露，以捕捉市政官員壓力系統的持續活化。儘管 PSM 通常被視為一種正向力量，但先前研究也將其與壓力及職業倦怠連結。本研究並非僅將壓力視為一種結果，而是檢視生理壓力暴露的變異是否與 PSM 的不同面向相關。運用縱向調查數據，我們發現皮質醇暴露與情感性 PSM 之間存在 U 型關聯。對於非情感性 PSM 則未發現顯著關係。這些發現指出，持續的生理壓力暴露可能與較低和較高程度的動機皆相關，取決於其情感成分。透過結合生物學和態度數據，本研究強調了將神經生物學視角整合至公共行政研究中的價值。"
   },
   {
    "doi": "10.1080/10967494.2026.2723042",
@@ -1167,27 +1169,6 @@
    "abstract_zh": "鑑於公部門通常提供更穩定且彈性的工作環境，它是否為媽媽們更理想的工作場所？本文從部門差異的角度探討育兒懲罰，主張生育在公部門可能導致失業率和收入上的性別落差較小，但在工時投入上卻造成更大的性別差異。這是因為工作穩定性和家庭友善政策可能形成性別規範，進而貶低公部門女性的工作。我們採用事件研究設計，並利用中國家庭追蹤調查（2010-2022）的數據，檢驗了這些假設。我們發現，女性公部門員工在失業率和收入方面經歷了較小的育兒懲罰，但在工時方面卻比私部門的同儕經歷了更大的育兒懲罰。這可以歸因於生育後女性承擔更大的家庭責任以及配偶對女性工作的貶抑。本文透過提出公部門獨特的育兒懲罰，挑戰了傳統觀念，進而推進了公共行政領域的性別平等理論。"
   },
   {
-   "doi": "10.1177/02750740261477408",
-   "title": "Credit Attribution for Public Service Providers and Their Employees: Implications from Contracting Out",
-   "abstract": "Both government and government employees alike face negativity bias, but could conveying the exemplary work of public service help address declining public trust and engagement? While scholarly research has examined how the public assigns blame when the government or a contractor falls short, far less attention has been paid to the positive side. How is credit assigned to employees and agencies when they go above and beyond what is required in their jobs? This research addresses this gap through a vignette survey experiment, which is used to determine how contracting influences credit given to the service provider and the individual employee across levels of government –federal, state, and local. The results reveal that credit is more likely to be given to third-party providers than the government directly providing the service. However, at the individual employee level, the public prefers to give credit to public employees, especially at the federal government level, when outstanding work occurs. Findings have implications for contracting, performance, and accountability, where perhaps sharing more positive stories of public service can foster more positive public views.",
-   "authors": [
-    "Suzanne Leland",
-    "Jaclyn Piatak",
-    "Zachary Mohr"
-   ],
-   "journal": "The American Review of Public Administration",
-   "url": "https://doi.org/10.1177/02750740261477408",
-   "date": "2026-08-31",
-   "first_seen": "2026-09-01",
-   "score": 10.0,
-   "matched": [
-    "public employee",
-    "survey experiment",
-    "vignette"
-   ],
-   "abstract_zh": "政府與公務人員皆面臨負面偏誤，但傳達公務服務的卓越表現是否有助於解決公眾信任與參與度下降的問題？儘管學術研究已探討當政府或承包商表現不佳時，公眾如何歸咎責任，但對於正面層面的關注卻少得多。當員工與機構超越職責要求時，功勞是如何歸屬的？本研究透過情境問卷實驗來填補此一研究缺口，旨在探討契約外包如何影響公眾將功勞歸屬給聯邦、州及地方各級政府的服務提供者與個別員工。結果顯示，功勞更可能歸屬給第三方提供者，而非直接提供服務的政府。然而，在個別員工層面，當有卓越表現時，公眾偏好將功勞歸屬給公務人員，尤其是在聯邦政府層級。本研究結果對契約外包、績效與問責具有啟示，或許分享更多公務服務的正面故事能促進公眾更正向的看法。"
-  },
-  {
    "doi": "10.1080/10967494.2026.2718926",
    "title": "Public service equity and stakeholder satisfaction: evidence from 56 countries on how parents, teachers, and students respond to gender gaps in education",
    "abstract": "This study examines how gender equity in educational achievement relates to the satisfaction of three key stakeholders: students, parents, and teachers. Using cross-national panel data from the Trends in International Mathematics and Science Study (TIMSS), covering 56 countries from 2011 to 2019, we link gender gaps in student math and science performance to student and parent satisfaction with schooling, as well as teacher satisfaction with their jobs. We find that gender inequity is associated with lower satisfaction, but parents with a female student and higher SES respond to the gender inequity the most. These findings extend the citizen satisfaction and public service equity literatures by showing that different stakeholders in the same public service system can respond quite differently to inequities, with implications for how governments communicate about and address performance gaps and equity concerns.",
@@ -1362,6 +1343,25 @@
    "abstract_zh": "全球各國政府為追求良善治理，益發常態化地推行公共服務滿意度調查，以提升課責性、回應性及整合性績效。然而，當這些工具被制度化為績效評估工具並嵌入層級體系中時，它們在實務上卻可能弔詭地造成基層公務員和民眾的不滿。本研究運用Gioia方法，針對中國的五個案例進行系統性歸納分析，歸納出解釋此矛盾的五個總體面向：政策潛力之模糊與清晰、政策能力之錯位、政策遵循脫鉤、協力生產疲勞，以及回饋溢出效應。本研究主要的理論貢獻是「政策執行辯證框架」，此框架整合了四個互動領域，並綜合了時間與空間維度，以闡明政策執行過程。此框架將評估系統中弔詭結果的多維度、遞迴動態概念化，進而推進了公共行政理論，同時也提出了一條透過學習、調適與評估之回饋循環而優化的治理路徑。"
   },
   {
+   "doi": "10.1093/jopart/muag041",
+   "title": "Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications",
+   "abstract": "Government grants are essential revenue sources for U.S. nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with U.S. health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three sources of burden: grantor identity (government vs. foundation), reflecting pre-formed perceptions of unwritten burdens; application burden level, capturing written administrative demands; and mission misalignment, representing long-term burdens. Results indicate that high application burdens reduce willingness to apply and perceived rule reasonableness, while government grantor identity lowers willingness to apply, and effects of mission misalignment vary with organizations’ core services. These findings suggest that burden perceptions stem from both written and unwritten expectations in the application process, offering insights for designing more effective grant processes.",
+   "authors": [
+    "Jongmin(Min) Lee",
+    "Jill Nicholson-Crotty"
+   ],
+   "journal": "Journal of Public Administration Research and Theory",
+   "url": "https://doi.org/10.1093/jopart/muag041",
+   "date": "2026-11-26",
+   "first_seen": "2026-12-01",
+   "score": 9.0,
+   "matched": [
+    "survey experiment",
+    "administrative data"
+   ],
+   "abstract_zh": "政府補助款是美國非營利組織重要的收入來源，也是推動公共議程的關鍵政策工具。儘管過往研究主要關注獲得補助款後的組織成果，但由於行政資料取得不易，申請階段仍未被充分研究。了解申請階段的認知與行為，有助於將現有關於成果的研究與補助款流程的早期階段連結起來，使學者和實務工作者能夠設計出更有效地達成預期成果的行政系統。本研究採用針對美國健康領域非營利組織員工（N = 512）進行的問卷實驗，並使用排序邏輯斯迴歸與邏輯斯迴歸模型，檢視非營利組織如何解讀政府補助款申請流程中的負擔。該實驗檢測了來自三種負擔來源對申請意願和補助規則認知的差異：補助單位身份（政府 vs. 基金會），反映了對不成文負擔的預設認知；申請負擔程度，衡量書面行政要求；以及任務不符，代表長期負擔。結果顯示，高申請負擔會降低申請意願和對規則合理性的認知，而政府補助單位身份會降低申請意願，且任務不符的影響會因組織的核心服務而異。這些發現表明，負擔認知源於申請流程中的書面和非書面預期，為設計更有效的補助款流程提供了見解。"
+  },
+  {
    "doi": "10.1111/puar.70186",
    "title": "Restoring the Deformed Administrative State? Bureaucratic Repair After Illiberal Rule",
    "abstract": "While scholarship has documented how populist and authoritarian‐leaning executives deform bureaucratic institutions, post‐illiberal reconstruction has only begun to receive attention. This paper develops an exploratory framework distinguishing four repair strategies (neutralizing, rectifying, balancing, and democratic hardening) and two repair modes (formal‐institutional and normative‐capacity repair). Applying the heuristic to Poland, Brazil, and Hungary, we posit that the selection and limits of repair strategies follow the gap between the depth of illiberal entrenchment and the legal‐political capacity of successor governments to overcome veto players and enact rectifying reforms. Within the periods observed, formal‐institutional repair has outpaced the reconstruction of professional norms, expertise, and trust, and repair has produced layered administrative orders in which illiberal‐era instruments partly persist and thus remain available to future governments. Administrative repair is thus structurally asymmetric. Democratic successors can rebuild the administrative state, but they are unlikely to restore it to the status quo ante.",
@@ -1436,6 +1436,24 @@
     "corruption"
    ],
    "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
+  },
+  {
+   "doi": "10.1080/10967494.2026.2744427",
+   "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
+   "abstract": "",
+   "authors": [
+    "Canyu Gao",
+    "Kaifeng Yang"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2744427",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 8.0,
+   "matched": [
+    "public service motivation"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1111/puar.70197",
@@ -1768,35 +1786,25 @@
    "abstract_zh": "學者普遍認為，公民會議的執行需要公共管理者具備專業知識與技能，然而，我們對於需要哪些知識，以及這些知識如何發展並制度化卻知之甚少。為彌補此一空白，我們借鑒組織學習與政策學習框架，透過對愛爾蘭公民會議的主席與資深公務員（即「公共管理者」）進行深度訪談，以研究知識的發展。我們發現，公共管理者主要透過非正式學習過程學習，產生了兩個層次的成果：關於會議執行（操作性與系統性）的知識，以及個人轉變（信念轉移與專業認同改變）。知識在愛爾蘭的制度化呈現出兩歧的模式，其中，操作性知識正式地儲存於文件中並整合至標準實務中，而系統性知識則仍儲存於非正式網絡中。"
   },
   {
-   "doi": "10.1111/puar.70196",
-   "title": "Increasing Equitable Access in Public Service: A Descriptive Study About Accessible Materials",
-   "abstract": "As the digital footprint of public service expands, the need for accessible materials for individuals with disabilities grows. Public servants must consider accessibility in the creation of all materials, from websites to PDFs to audio and visual media. However, research around accessible material creation in public service has been limited. This study uses data from a 2024 survey of MPA alumni from five universities to identify their familiarity with accessible material creation, including their awareness of their own organization's policies, processes, and training. The findings reveal that respondent awareness of their own organization's practices was correlated with higher familiarity in generating accessible materials. However, many respondents did not know about their organization's practices, identifying the need for increased dialogue about this essential element of social equity and inclusion. As such, suggestions for organizations to improve their practices around accessible material creation along with ideas for continued research are shared.",
+   "doi": "10.1177/0734371x261508359",
+   "title": "Building a Sustainable Emergency Management Workforce in the United States: Human Resource Management in Public Agencies and Universities During the COVID-19 Response",
+   "abstract": "Emergency management depends on a workforce capable of sustaining essential services under extreme conditions, yet limited research has examined how human resource management (HRM) supports this workforce during prolonged crises. Drawing on sustainable HRM theory, this study examines the experiences of frontline emergency management professionals (EMPs) during and after COVID-19. Based on 87 interviews conducted across 12 U.S. states between 2021 and 2024, the findings reveal severe workloads, burnout, work-life conflict, staffing shortages, and turnover across government agencies and universities. HRM practices prioritized immediate staffing and service continuity, while employee development, well-being, compensation, and long-term workforce planning received less attention when demands were greatest. These findings reveal a sustainability paradox in public HRM. Organizations may generate substantial public value during prolonged crises while simultaneously depleting the workforce responsible for producing it. The study extends sustainable HRM to public-sector crisis contexts and identifies HRM strategies for sustaining the emergency management workforce.",
    "authors": [
-    "Michelle Allgood"
+    "Suyang Yu",
+    "Ayauly Daulet",
+    "Wole Olamijulo",
+    "Barbara Crankson",
+    "Jeongeun Kim"
    ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70196",
-   "date": "2026-09-01",
-   "first_seen": "2026-09-01",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "隨著公共服務的數位足跡日益擴大，身心障礙人士對無障礙資料的需求也隨之增長。公務人員在製作所有資料時，從網站、PDF檔案到影音媒體，都必須考量其無障礙性。然而，關於公共服務領域無障礙資料製作的研究一直相當有限。本研究利用2024年對五所大學公共行政碩士（MPA）校友的調查數據，旨在探討他們對無障礙資料製作的熟悉程度，包括他們對所屬組織政策、流程和培訓的認知。研究結果顯示，受訪者對其所屬組織實務的了解與製作無障礙資料的熟悉度呈現正相關。然而，許多受訪者對其組織的實務不甚了解，突顯了需要加強對話，以討論社會公平與共融此一關鍵要素。因此，本研究提出了組織改進無障礙資料製作實踐的建議，並分享了對後續研究的啟發。"
-  },
-  {
-   "doi": "10.1111/puar.70192",
-   "title": "The Role of Public Administrators in Building a Robust Liberal Democracy",
-   "abstract": "After decades of expansion, liberal democracy is threatened by autocratic populists. These actors exploit widening gaps between leaders and citizens, as well as growing political polarization in the population, to consolidate executive power by undermining courts, sidelining elected assemblies, discrediting public administrators, and intimidating both opposition and the press. This alarming predicament begs the question of what enterprising role public administrators can play in curbing the rise of autocratic populism by reconnecting elected politicians with diverse and polarized population groups while fostering alignment among them. To this end, public administrators are conceptualized as bridgebuilders promoting interactive political leadership along the vertical axis of the political system; as mediators fostering agreement, accommodation, or compromise between polarized groups along the horizontal axis; and as institutional architects linking representative democracy and collaborative governance arenas. This expanded role of public administrators as democratic guardians and protagonists raises important questions regarding its legitimacy.",
-   "authors": [
-    "Eva Sørensen",
-    "Jacob Torfing"
+   "journal": "Review of Public Personnel Administration",
+   "url": "https://doi.org/10.1177/0734371x261508359",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 3.0,
+   "matched": [
+    "turnover"
    ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70192",
-   "date": "2026-09-01",
-   "first_seen": "2026-09-01",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "經過數十年來的擴張，自由民主正受到獨裁民粹主義者的威脅。這些行動者利用領導者與公民之間日益擴大的鴻溝，以及民眾中日益加劇的政治兩極化，透過破壞法院、邊緣化民選議會、詆毀公務人員，並恐嚇反對派和媒體，以鞏固行政權力。這種令人擔憂的困境引發了一個問題：公務人員可以扮演什麼積極進取的角色，透過重新連結民選政治人物與多元且兩極化的民眾群體，同時促進他們之間的協調一致，以遏制獨裁民粹主義的崛起？為此，公務人員被概念化為：在政治體系垂直軸線上促進互動式政治領導的「橋樑建造者」；在水平軸線上促進兩極化群體達成協議、調適或妥協的「調解者」；以及連結代議民主與協作治理場域的「制度建築師」。公務人員作為民主守護者和主要參與者的這種擴展角色，引發了關於其正當性的重要問題。"
+   "abstract_zh": "災害管理仰賴一支能夠在極端條件下維持基本服務的人力，然而，鮮少有研究探討人力資源管理（HRM）如何在長期危機期間支持這支人力。本研究借鑒永續人力資源管理理論，檢視前線災害管理專業人員（EMPs）在COVID-19疫情期間及之後的經驗。根據2021年至2024年間在美國12個州進行的87次訪談，研究結果揭示政府機關和大學普遍存在嚴重工作量、職業倦怠、工作與生活衝突、人力短缺以及人員流失等問題。人力資源管理實務側重於即時人力配置和服務連續性，而員工發展、福祉、薪酬和長期人力規劃在需求高峰期則較少受到關注。這些研究結果揭示了公共人力資源管理中的一個永續性悖論：組織可能在長期危機期間創造巨大的公共價值，卻同時耗竭了負責創造這些價值的人力。本研究將永續人力資源管理延伸至公共部門危機情境，並識別出維持災害管理人力永續性的人力資源管理策略。"
   },
   {
    "doi": "10.1111/puar.70189",
@@ -2245,19 +2253,6 @@
    "abstract_zh": "英格蘭內戰時期政治論述中所使用的政治虛構，至今仍對當代公共政策與公共行政具有重要意義。主流公共行政論述過於頻繁地採用於此時期興起的單一且無限主權在民的虛構，使得公共行政在應對當代民粹政府的威權衝動時，顯得準備不足。為應對這些威權衝動，公共行政論述所需要的，並非傳統上主導本領域甚鉅的行政中立倫理，而是憲政主義倫理，此倫理借鑒了英格蘭平等派在英格蘭內戰時期，以及隨後由美國憲法制定者所闡述的個人虛構。"
   },
   {
-   "doi": "10.1111/puar.70229",
-   "title": "Issue Information",
-   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70229",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
-  },
-  {
    "doi": "10.1111/puar.70228",
    "title": "American Society for Public Administration Code of Ethics",
    "abstract": "",
@@ -2269,6 +2264,19 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": ""
+  },
+  {
+   "doi": "10.1111/puar.70229",
+   "title": "Issue Information",
+   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
+   "authors": [],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70229",
+   "date": "2026-11-09",
+   "first_seen": "2026-11-10",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
   },
   {
    "doi": "10.1111/puar.70227",
@@ -2285,8 +2293,8 @@
   },
   {
    "doi": "10.1093/jopart/muag034",
-   "title": "Reconfiguring Boundaries: Institutional Work and the Dynamic Construction of Hybridity in Local Government",
-   "abstract": "This study examines how public managers shape intra-public hybridity when a reform requires two public organizations with different administrative traditions and professional orientations to integrate. We study the political and administrative integration of Flemish municipalities and Public Centres for Social Welfare (PCSWs), drawing on 35 interviews across 13 local government cases collected in 2018 and 2022. Using an institutional work perspective, we compare how actors used regulative, normative, and cultural-cognitive actions to integrate—or deliberately keep separate—structures, routines, and identities. The cases developed four hybrid forms: blended, segmented, segregated, and blocked. Blended cases were associated with institutionally broader combinations of work across organizational domains, whereas segmented and segregated cases showed more bounded efforts and blocked cases featured deliberate withholding of integrative work. These findings show that the same formal mandate can produce different organizational outcomes because local actors vary in the scope and combination of the work through which they enact it. The study advances a process-oriented account of intra-public hybridity and identifies deliberate withholding as a distinct mechanism of boundary maintenance.",
+   "title": "Reconfiguring boundaries: institutional work and the dynamic construction of hybridity in local government",
+   "abstract": "This study examines how public managers shape intra-public hybridity when a reform requires two public organizations with different administrative traditions and professional orientations to integrate. We study the political and administrative integration of Flemish municipalities and Public Centres for Social Welfare, drawing on 35 interviews across 13 local government cases collected in 2018 and 2022. Using an institutional work perspective, we compare how actors used regulative, normative, and cultural-cognitive actions to integrate—or deliberately keep separate—structures, routines, and identities. The cases developed four hybrid forms: blended, segmented, segregated, and blocked. Blended cases were associated with institutionally broader combinations of work across organizational domains, whereas segmented and segregated cases showed more bounded efforts and blocked cases featured deliberate withholding of integrative work. These findings show that the same formal mandate can produce different organizational outcomes because local actors vary in the scope and combination of the work through which they enact it. The study advances a process-oriented account of intra-public hybridity and identifies deliberate withholding as a distinct mechanism of boundary maintenance.",
    "authors": [
     "Lode De Waele",
     "Kim Loyens",
@@ -2301,19 +2309,20 @@
    "abstract_zh": "本研究探討當一項改革要求兩個具有不同行政傳統與專業導向的公部門組織進行整合時，公部門管理者如何形塑公部門內部混雜性。本研究以佛蘭德斯市鎮與公共社會福利中心 (PCSWs) 的政治與行政整合為研究對象，根據2018年及2022年從13個地方政府案例中蒐集的35份訪談資料。本研究採用制度工作觀點，比較行動者如何運用規範性、常規性與文化認知性行動，以整合—或刻意區隔—結構、常規與認同。這些案例呈現出四種混雜形式：融合型、區段型、隔離型與阻斷型。融合型案例與跨組織領域中制度上更廣泛的工作組合相關，而區段型與隔離型案例則展現出更具界限的努力，阻斷型案例則以刻意阻礙整合工作為特徵。這些研究結果顯示，相同的正式指令可以產生不同的組織產出，因為地方行動者在執行該指令的工作範圍與組合上有所差異。本研究提出一種過程導向的公部門內部混雜性論述，並將刻意阻礙視為一種獨特的界線維護機制。"
   },
   {
-   "doi": "10.1177/0734371x261478777",
-   "title": "Advancing the Sustainability Development Goals Through Workforce Professionalization in Public Procurement: The Case of Lebanon",
-   "abstract": "A capable public sector workforce is essential for sustainable development. In public procurement, the ability of procurement reform to support Sustainable Development Goals depends on a workforce with the competencies and professional standing needed to translate reform into administrative practice. Drawing on Institutional Theory and strategic PHRM, this study examines how workforce professionalization in public procurement is being constructed and institutionalized in Lebanon under Public Procurement Law No. 244 of 2021. Using a document-based qualitative case study, the study analyzes legal documents, technical reports, competency frameworks, and training materials produced between 2020 and 2025. The findings show that workforce professionalization in public procurement advanced through competency frameworks, certification initiatives, and professional training systems. However, workforce professionalization remains unevenly embedded across the civil service system. The study contributes to strategic public HRM and procurement governance scholarship and offers insight into workforce professionalization in governance-constrained settings in the Global South.",
+   "doi": "10.1111/puar.70242",
+   "title": "Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points",
+   "abstract": "Research on evaluations of government performance shows that citizens assess outcomes relative to reference points. We extend this literature by examining how informal and formal reference points influence media reactions to municipal financial performance. Our analysis is based on nearly 6000 news articles covering the finances of individual Swedish municipalities. Media reactions are captured using a GenAI‐generated sentiment score for each article, which we relate to municipal performance through fixed‐effects regressions. We provide evidence that media sentiment is more positive when outcomes exceed financial reference points, and that formal reference points (the approved budget and the balanced‐budget requirement) have estimated associations that are 1.4–4.5 times larger than those of informal ones (peer and historical comparisons). Nonparametric analyses show that the performance–sentiment relationship is nonlinear: sentiment is most responsive near the reference points, with the association weakening as performance moves farther away.",
    "authors": [
-    "Imane Hijal-Moghrabi"
+    "Pierre Donatella",
+    "Emmeli Runesson"
    ],
-   "journal": "Review of Public Personnel Administration",
-   "url": "https://doi.org/10.1177/0734371x261478777",
-   "date": "2026-08-31",
-   "first_seen": "2026-09-01",
-   "score": 0.0,
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70242",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 2.0,
    "matched": [],
-   "abstract_zh": "稱職的公部門人力對於永續發展至關重要。在政府採購領域，採購改革能否支持永續發展目標，取決於具備所需職能與專業地位，能將改革轉化為行政實踐的人力。本研究借鑒制度理論與策略性公共人力資源管理，探討黎巴嫩在2021年第244號政府採購法下，政府採購領域的人力專業化如何被建構與制度化。本研究採用以文件為基礎的質性個案研究方法，分析2020年至2025年間產出的法律文件、技術報告、職能框架與培訓教材。研究結果顯示，政府採購領域的人力專業化透過職能框架、認證措施與專業培訓系統而推進。然而，人力專業化在公務體系中的嵌入程度仍不均勻。本研究對策略性公共人力資源管理與採購治理學術研究有所貢獻，並為全球南方治理受限場域的人力專業化提供見解。"
+   "abstract_zh": "關於政府績效評估的研究顯示，民眾會根據參考點來評估成果。我們透過檢視非正式與正式參考點如何影響媒體對地方政府財政表現的反應，來擴展此研究領域。我們的分析是根據近6000篇報導瑞典各地方政府財政狀況的新聞報導。媒體反應是利用針對每篇報導由生成式AI產生的情感分數來衡量，我們透過固定效果迴歸將其與地方政府績效關聯。我們提供證據顯示，當成果超越財務參考點時，媒體情緒更為正面；且正式參考點（核定預算與預算平衡要求）的估計關聯性，比非正式參考點（同儕與歷史比較）大1.4至4.5倍。無母數分析顯示，績效與情緒的關係是非線性的：情緒在參考點附近反應最為敏感，而隨著績效偏離越遠，其關聯性則會減弱。"
   },
   {
    "doi": "10.1177/02750740261481818",
@@ -3189,6 +3198,24 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "本文探討主導市政數位轉型之行動者，如何理解數位能力之間的相互依賴關係。本文根據針對20個阿拉伯城市的36份半結構式訪談，結合紮根理論編碼與基於論述的DEMATEL方法，以建立策略領導、技術營運能力、第一線服務交付與公民能力之間歸因影響的模型。受訪者描述了一種由上而下的結構，其中策略領導是根本能力，而公民能力儘管顯著，卻是最具依賴性的結果。由於這些行動者分配能力建構資源，其歸因的重要性不因準確性而異。本文擴展了吸收能力與動態能力觀點，顯示組織能力被理解為一個系統，而非獨立的成熟度維度。"
+  },
+  {
+   "doi": "10.1080/10967494.2026.2760986",
+   "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence",
+   "abstract": "",
+   "authors": [
+    "Marie-Ève Lapalme",
+    "Sylvie Guerrero",
+    "Kathleen Bentein",
+    "Christian Vandenberghe"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2760986",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
   }
  ]
 }
