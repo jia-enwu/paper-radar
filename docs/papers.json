@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:17:28+00:00",
+ "updated": "2026-12-02T17:05:19+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -276,26 +276,6 @@
     "conjoint"
    ],
    "abstract_zh": "隨著政府在公共服務中部署人工智慧（AI）聊天機器人，共融性已成為一個核心關切，然而，哪些設計特徵會影響使用者偏好仍不明確。我們將人機互動介面中的共融性，概念化為文化、功能和認知三個維度。一項針對中國廣東省1,250名受訪者的聯合分析實驗，探討了這些特徵如何影響民眾使用政府聊天機器人的意願。結果顯示，認知共融性（即解釋性輸出）能持續提升偏好；文化共融性則有條件地發揮作用，主要是在設計能反映公民的語言認同（linguistic identity）時；而功能共融性則效果有限。本研究從組織層面的安排轉向公民與政府的互動，對人工智慧治理、數位共融以及共融的公共服務遞送等研究領域有所貢獻。"
-  },
-  {
-   "doi": "10.1177/02750740261481775",
-   "title": "Why Government Turns to AI – What Citizens Believe and How it Matters. Survey Evidence from Germany and the Netherlands",
-   "abstract": "What do citizens believe to be guiding motives behind the increasing adoption of artificial intelligence (AI) in government, and how are these beliefs related to AI acceptance? Drawing on moral judgment theory, the present article argues that the presumed intentions behind AI use matter for citizens’ evaluations of this use. It studies how citizens’ beliefs about public values motives are associated with AI acceptance across four types of AI use that involve different citizen-state relationships. The analysis uses survey data from 2072 respondents in Germany and the Netherlands and finds that that acceptance of AI use hinges on whether citizens believe that government AI adoption is guided by performance-related values – efficiency, effectiveness, productivity. Beliefs about procedure-related public values motives – impartiality, equal treatment, transparency – do not matter. The findings have implications for how to engender public support for government AI use and for understanding imbalances in public values driving AI adoption.",
-   "authors": [
-    "Pascal D. Koenig"
-   ],
-   "journal": "The American Review of Public Administration",
-   "url": "https://doi.org/10.1177/02750740261481775",
-   "date": "2026-09-02",
-   "first_seen": "2026-09-02",
-   "score": 35.0,
-   "matched": [
-    "artificial intelligence",
-    "ai",
-    "gender",
-    "transparency"
-   ],
-   "abstract_zh": "民眾認為政府日益採納人工智慧（AI）背後的主導動機為何？這些信念又與AI的接受度有何關聯？本文援引道德判斷理論，主張人工智慧使用背後的推定意圖，對於公民對此類使用的評估至關重要。本文探討公民對於公共價值動機的信念，如何與橫跨四種涉及不同公民與國家關係的人工智慧使用類型之接受度相關聯。本分析採用來自德國和荷蘭2072名受訪者的問卷資料，結果發現人工智慧的接受度取決於公民是否相信政府採納人工智慧是受到績效相關價值（即效率、效能、生產力）的引導。而對於程序相關公共價值動機（即公正性、平等對待、透明度）的信念則沒有影響。這些研究結果對於如何爭取公眾對政府人工智慧使用的支持，以及理解驅動人工智慧採納的公共價值失衡，具有重要意涵。"
   },
   {
    "doi": "10.1111/padm.70090",
@@ -918,6 +898,25 @@
    "abstract_zh": "現有研究已探討行政負擔的程序性與資訊性來源，本文則檢視關於行政權限地理位置的組織設計選擇，如何將空間負擔制度化於企業。我們利用中國商標註冊服務的去中心化改革作為自然實驗，以驗證此理論。此改革透過在2016年至2019年間於全國各地設立地方受理窗口，縮短了地理距離。在此改革之前，商標申請必須專門向集中的北京辦公室提交，對全國企業造成巨大的地理障礙。我們使用涵蓋來自294個中國城市、超過3700萬件商標申請的獨特資料集，採用錯位雙重差分法來估計地理距離縮短對商標申請量的因果效應。我們發現，設立地方受理窗口使商標申請量增加了約4.4%，僅2019年就額外增加了約209,000件申請。此外，此改革產生了複合式分佈結果：中小型企業比大型企業反應更為強烈，而新進入商標系統的申請者則集中在基礎設施較薄弱的城市。機制分析證實，此增長主要由距離縮短所驅動，而非行政效率的提升或腐敗的減少。研究結果提供了大規模的因果證據，說明在空間上重新分配行政服務提供所帶來的行為後果，證明即使在行政服務數位轉型之際，實體可近性對於公平地獲取服務仍然至關重要。"
   },
   {
+   "doi": "10.1080/10967494.2026.2744427",
+   "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
+   "abstract": "Organizational identity shapes employees’ affective commitment, yet the consequences of identity threats—especially during major reorganization—remain underexplored. Thus, this study probes the association between reorganization-induced organizational identity threat and affective commitment (AC) and how public service motivation (PSM) moderates this relationship. Using an explanatory sequential mixed-methods design, we draw on data from Chinese firefighters amid the demilitarization of the country’s fire and rescue services. We find that perceived threat to organizational identity—rooted in the loss of firefighters’ formal military status—is negatively associated with AC, and that this association is weaker at higher levels of PSM. Follow-up interviews provide convergent evidence that the reorganization disrupted this traditional identity but that public-service motives helped firefighters sustain commitment by activating enduring professional and public-service identities and reframing the reform around mission continuity. These findings extend research on organizational identity threat by showing how major reorganizations can unsettle established organizational identities and how value-based motivations may help employees maintain attachment during such transitions.",
+   "authors": [
+    "Canyu Gao",
+    "Kaifeng Yang"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2744427",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 18.0,
+   "matched": [
+    "public service motivation",
+    "psm"
+   ],
+   "abstract_zh": "組織認同形塑了員工的情感承諾，然而認同威脅（特別是在重大組織重組期間）的後果仍未獲得充分探討。因此，本研究探討了重組所引發的組織認同威脅與情感承諾（AC）之間的關聯，以及公共服務動機（PSM）如何調節此一關係。本研究採用解釋性順序混合研究設計，利用中國消防員在國家消防救援隊伍去軍事化改革期間的資料。研究發現，源於消防員失去正式軍人身分的組織認同知覺威脅與情感承諾呈負向相關，且此關聯在較高的公共服務動機水準下較弱。後續訪談提供了交集證據，顯示重組破壞了此一傳統認同，但公共服務動機透過喚起持久的專業與公共服務認同，並將改革重新框定為使命的延續，幫助消防員維持承諾。這些發現拓展了關於組織認同威脅的研究，展示了重大重組如何動搖既有的組織認同，以及基於價值的動機如何幫助員工在該類轉型期間維持凝聚力。"
+  },
+  {
    "doi": "10.1111/puar.70216",
    "title": "Reply to Kettl: Great Workplaces, Public Employee Legitimacy and the Fourth Way",
    "abstract": "In Public Administration and the Crisis of American Democracy, Don Kettl asks why some federal agencies are great places to work while others are not, pointing to the persistent gap between NASA and the Department of Homeland Security. This essay argues that the answer may turn on how the legitimate role of public employees in democratic governance is construed. Drawing on three interpretive frames—bureaucracy, democracy, and pragmatism—it examines 2024 employee survey responses at NASA and DHS that map onto these frames. DHS appears dominated by the bureaucracy frame, positioning employees as implementers whose voice is risky and expertise underused. NASA blends all three frames, treating employees as contributors, stewards, and problem solvers. These frames offer a partial explanation for Kettl's puzzle and a conceptual tool for his “fourth way”: great government workplaces are built when public servants are recognized as legitimate contributors to democratic governance, not just cogs in a bureaucratic wheel.",
@@ -1127,6 +1126,25 @@
     "representation"
    ],
    "abstract_zh": "公共服務常難以觸及受污名化族群，因為專業人員可能缺乏與其有效互動所需的信任、文化知識或地位。同儕工作者——指那些與受服務族群擁有共同身份認同或生命經驗，並參與服務提供的人員——正日益被運用來彌補此一鴻溝。本研究透過象徵性代表和共同生產的視角，探討同儕工作者所帶來的橋接效益。具體而言，我們分析「象徵性同儕共同生產」的哪些途徑能使同儕工作者有效與專業人員和受污名化族群互動，以及具有不同身份認同的同儕工作者作為橋樑建立者所扮演的多元角色。本研究以聖保羅的愛滋病預防為個案研究，透過文獻和社群媒體分析，檢視象徵性代表和生命經驗如何幫助同儕工作者在專業人員和受污名化族群之間扮演橋樑建立者的角色。研究結果顯示，同儕工作者透過運用共同的身份認同和經驗、減少污名以及建立信任關係，來提升服務可近性。本研究貢獻了一個整合象徵性代表和共同生產的新穎理論框架，並為設計針對受污名化族群更具包容性的公共服務提供了見解。"
+  },
+  {
+   "doi": "10.1111/puar.70240",
+   "title": "How Signals of Stewardship Motivation Counter Civil Service Politicization: Evidence From Trump‐Era Federal Workforce Policies",
+   "abstract": "Politicians often portray civil servants as self‐interested and dangerously unelected to justify politicizing the bureaucracy, even though many civil servants are committed to serving as stewards of the public good. We argue that signals of civil servants' stewardship motivation can counteract the erosion of public support for the civil service caused by such rhetoric. In doing so, we highlight motivation as a public‐facing cue that shapes citizens' orientations toward professional bureaucracy, beyond its traditionally recognized role as an intra‐organizational factor of capacity and performance. Examining Trump‐era workforce policies aimed at weakening federal employees' civil service protection, we find that citizens show greater support for these policies when reminded that federal employees are “unelected,” even when warned that the policies risk losing skilled and experienced personnel. However, when citizens are also reminded that these employees are “strongly motivated to serve the public,” this rhetoric no longer increases support for these policies.",
+   "authors": [
+    "Inkyu Kang",
+    "Danyao Li"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70240",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 15.0,
+   "matched": [
+    "bureaucra",
+    "civil servant"
+   ],
+   "abstract_zh": "政治人物經常將公務員描繪成自私且危險的非經民選人員，以此為將官僚體系政治化尋找正當理由，儘管許多公務員致力於擔任公共利益的管理者。我們主張，公務員具備管理者動機（stewardship motivation）的訊號，可以抵消此類言論所導致的公眾對文官體系支持度的侵蝕。在此過程中，我們強調動機作為一種面向公眾的線索，能夠形塑公民對專業官僚體系的態度，這超越了其傳統上被視為組織內部能力與績效因素的角色。透過檢視旨在削弱聯邦雇員公務員保障的川普時期勞動力政策，我們發現，當提醒公民聯邦雇員是「非經民選」時，即使被警告這些政策有失去熟練與經驗豐富人員的風險，公民仍對這些政策表現出更高的支持度。然而，當同時提醒公民這些雇員「有強烈的動機為公眾服務」時，此類言論便不再能增加對這些政策的支持。"
   },
   {
    "doi": "10.1080/10967494.2026.2642317",
@@ -1436,24 +1454,6 @@
     "corruption"
    ],
    "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2744427",
-   "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
-   "abstract": "",
-   "authors": [
-    "Canyu Gao",
-    "Kaifeng Yang"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2744427",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "score": 8.0,
-   "matched": [
-    "public service motivation"
-   ],
-   "abstract_zh": ""
   },
   {
    "doi": "10.1111/puar.70197",
@@ -2325,24 +2325,6 @@
    "abstract_zh": "關於政府績效評估的研究顯示，民眾會根據參考點來評估成果。我們透過檢視非正式與正式參考點如何影響媒體對地方政府財政表現的反應，來擴展此研究領域。我們的分析是根據近6000篇報導瑞典各地方政府財政狀況的新聞報導。媒體反應是利用針對每篇報導由生成式AI產生的情感分數來衡量，我們透過固定效果迴歸將其與地方政府績效關聯。我們提供證據顯示，當成果超越財務參考點時，媒體情緒更為正面；且正式參考點（核定預算與預算平衡要求）的估計關聯性，比非正式參考點（同儕與歷史比較）大1.4至4.5倍。無母數分析顯示，績效與情緒的關係是非線性的：情緒在參考點附近反應最為敏感，而隨著績效偏離越遠，其關聯性則會減弱。"
   },
   {
-   "doi": "10.1177/02750740261481818",
-   "title": "Culture as Administrative Infrastructure: Crisis Governance and Community Recovery After the Maui Wildfires",
-   "abstract": "Despite growing attention to culture in public administration responses to crisis events, culture is often treated as background context rather than as part of the administrative infrastructure through which governance occurs. This article extends the theory of administrative capacity by arguing that culture can function as administrative infrastructure in post-disaster public management. Using qualitative interviews with community members, grassroots organizers, and nonprofit leaders in Maui, as well as public forum data collected within 12 months of the 2023 Maui wildfires, we examine how culture shaped legitimacy, coordination, authority, and recovery capacity in the aftermath of disaster. Findings show that culturally grounded relationships to land, water, community, and history shaped how residents interpreted formal recovery efforts, mobilized outside government systems, asserted authority over rebuilding, and defined what recovery should mean. We develop a culture as administrative infrastructure framework that shows how culturally grounded forms of authority, resistance, and place-based knowledge reveal the limits of culturally neutral administrative systems. The article contributes to public administration theory by showing that administrative capacity is not only built through agencies, resources, procedures, and networks, but also through culturally embedded systems of legitimacy, knowledge, authority, and collective care.",
-   "authors": [
-    "Lauren Azevedo",
-    "Ratna B. Dougherty",
-    "Kaila Witkowski",
-    "Christa L. Remington"
-   ],
-   "journal": "The American Review of Public Administration",
-   "url": "https://doi.org/10.1177/02750740261481818",
-   "date": "2026-09-02",
-   "first_seen": "2026-09-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "儘管公共行政應對危機事件時對文化的關注日益增加，文化卻常被視為背景脈絡，而非治理過程中的行政基礎設施一部分。本文透過論證文化在災後公共管理中可作為行政基礎設施，進而擴展行政能力理論。本文運用對茂宜島社區成員、草根組織者和非營利組織領導者的質性訪談，以及在2023年茂宜島野火發生後12個月內收集的公開論壇資料，檢視文化如何在災後形塑正當性、協調、權威和復原能力。研究結果顯示，居民與土地、水、社區和歷史之間植根於文化的關係，形塑了他們如何詮釋正式的復原工作、在政府體系之外動員、對重建主張權威，以及定義復原的意義。我們發展了一個「文化即行政基礎設施」的框架，該框架揭示了植根於文化的權威形式、抵抗和在地知識，如何顯現文化中立行政體系的局限性。本文透過指出行政能力不僅透過機關、資源、程序和網絡建立，也透過文化嵌入的正當性、知識、權威和集體關懷體系建立，從而對公共行政理論有所貢獻。"
-  },
-  {
    "doi": "10.1080/14719037.2026.2725795",
    "title": "Performance-measurement systems as actors and boundary objects: a sociomaterial perspective to the provision of prison services",
    "abstract": "The paper explores the performance-measurement systems (PMSs) used in the provision of prison services (and their non-human agent role) to reflect on: the role PMSs play in inter-organisational relationships; the boundary objects that connect human and non-human actors across inter-organisational levels; and what affordances such connections generate. The study focuses on the English prison sector, drawing on document analysis and interviews. The findings show that PMSs represent both active non-human agents and boundary objects. The positioning of the actors involved can be seen as a second-order boundary object. Moreover, PMSs can generate affordances that go beyond the initially-intended purposes.",
@@ -3202,7 +3184,7 @@
   {
    "doi": "10.1080/10967494.2026.2760986",
    "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence",
-   "abstract": "",
+   "abstract": "Red tape is a defining feature of the daily reality of most public managers and employees. Perceptions of red tape among employees and leaders have, however, mainly been examined in isolation. In this study, we argue that employees’ reactions to perceived red tape do not form in a vacuum but rather become intricately linked to social interactions at work. Drawing on social information processing theory, we examine the leader-employee (mis)alignment of red tape perceptions and how it relates to employees’ perceptions of mission valence and subsequent work attitudes. Using multilevel polynomial regression analysis of data from a sample of 291 leader-employee dyads working in three public organizations, we find that employee mission valence is lower when both parties agree that red tape is high, and when the employee perceives less red tape than their leader does. We also find that congruence configurations indirectly shape job engagement and affective commitment through mission valence. Implications for theory and practice are discussed.",
    "authors": [
     "Marie-Ève Lapalme",
     "Sylvie Guerrero",
@@ -3213,6 +3195,23 @@
    "url": "https://doi.org/10.1080/10967494.2026.2760986",
    "date": "2026-11-30",
    "first_seen": "2026-12-01",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "繁文蒂節是多數公部門管理者與員工日常工作現實中的決定性特徵。然而，員工和領導者"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2772581",
+   "title": "Intensity matters: how telework affects mental health of government employees with long COVID",
+   "abstract": "",
+   "authors": [
+    "Yongjin Ahn",
+    "Taegyun Yim",
+    "JungHo Park"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2772581",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
