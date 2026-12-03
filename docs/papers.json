@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:05:19+00:00",
+ "updated": "2026-12-03T21:15:03+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -1282,6 +1282,25 @@
    "abstract_zh": "本文質疑主流的反貪腐評估模式，透過突顯反貪腐機構（ACAs）與吹哨者系統之間的整合，作為一個關鍵但未受充分檢視的制度效能決定因素。本文借鑒制度理論、管制治理與結構化跨國比較，根據對13個國家的文件式質性評估，發展出反貪腐機構－吹哨者整合體制的四種類型學（互補型、替代型、碎片化型和極簡型）。研究結果顯示，制度協調與互通性，而非僅僅是反貪腐機構的正式存在，持續地與更強的執法能力、更高的制度正當性與更高的公眾信任相關聯。本研究挑戰了偏重制度存在而非制度互動的清單式全球評估模式，並提出一個以整合為中心的框架，用於評估廉政體系。透過將關注焦點從制度設計轉移到制度整合，本研究提供了一個情境敏感的診斷方法，用於評估不同政治與行政環境下的反貪腐治理。"
   },
   {
+   "doi": "10.1080/10967494.2026.2760356",
+   "title": "When does corruption destroy public value? Institutional inclusion as a contextual condition",
+   "abstract": "Public value destruction is an emergent but underexplored research strand, particularly regarding the influence of corruption. Addressing this gap, this study examines the relationship between corruption and public value destruction at the macro-institutional level, using data from 30 OECD countries and an expanded global sample of 87 countries. Building on an integrative public value/public values perspective, institutional inclusion, and stakeholder theory, we develop a theoretical framework and test it through quantitative cross-national analysis. The findings provide partial but coherent empirical support for the framework, showing that institutional inclusion helps explain “when” rather than “how” corruption-related public value destruction becomes more salient, with implications for stakeholder inequality. This study contributes to public value destruction scholarship by examining corruption as a core correlate, reconceptualizing institutional inclusion as a contextual condition that heightens the salience of corruption-related public value destruction, and conceptualizing stakeholder inequality as the unequal distribution of burdens across stakeholders. For policy, the findings emphasize inclusive governance arrangements as conditions for addressing the uneven consequences of corruption-related harms.",
+   "authors": [
+    "Carla Del Gesso",
+    "Paola Parravicini",
+    "Renato Ruffini"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2760356",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "score": 10.0,
+   "matched": [
+    "corruption"
+   ],
+   "abstract_zh": "公共價值破壞是一個新興但尚未充分探討的研究領域，特別是關於貪腐的影響。為填補此一空白，本研究運用來自30個經濟合作暨發展組織（OECD）國家及擴展至87個國家的全球樣本，從巨視制度層級檢視貪腐與公共價值破壞之間的關係。本研究基於整合的公共價值／公共價值觀（public value/public values）視角、制度包容性以及利害關係人理論，發展出一個理論架構，並透過跨國量化分析進行檢定。研究結果為該架構提供了部分但具連貫性的經驗支持，顯示制度包容性有助於解釋貪腐相關的公共價值破壞在「何時」而非「如何」變得更為顯著，這對利害關係人的不平等具有啟示。本研究透過檢視貪腐作為核心相關因素、將制度包容性重新概念化為加劇貪腐相關公共價值破壞顯著性的情境條件，以及將利害關係人不平等概念化為負擔在利害關係人之間的分配不均，對公共價值破壞之學術研究做出貢獻。在政策方面，研究結果強調包容性治理安排作為因應貪腐相關損害之不均衡後果的條件。"
+  },
+  {
    "doi": "10.1080/14719037.2026.2738177",
    "title": "When women lead: women mayors and municipal police effectiveness in reducing homicide in Brazil",
    "abstract": "While research highlights women leaders’ influence in traditionally feminine domains such as health, education, and welfare, less is known about their impact in traditionally masculine fields such as policing and crime reduction. Using a Regression Discontinuity design and data from Brazilian municipalities, this study shows that, compared with male mayors, women mayors are more likely to adopt municipal police forces. Municipal policing, in turn, reduces youth homicide rates under women leadership, with this effect amplified by investments in socially oriented infrastructure. These findings demonstrate that women leaders can generate broader community-wide benefits beyond direct representation of women’s interests. The study extends scholarship on gender-responsive governance and women leadership by showing how elected women can shape policy choices and their effectiveness in traditionally male-dominated domains such as policing.",
@@ -1378,6 +1397,26 @@
     "administrative data"
    ],
    "abstract_zh": "政府補助款是美國非營利組織重要的收入來源，也是推動公共議程的關鍵政策工具。儘管過往研究主要關注獲得補助款後的組織成果，但由於行政資料取得不易，申請階段仍未被充分研究。了解申請階段的認知與行為，有助於將現有關於成果的研究與補助款流程的早期階段連結起來，使學者和實務工作者能夠設計出更有效地達成預期成果的行政系統。本研究採用針對美國健康領域非營利組織員工（N = 512）進行的問卷實驗，並使用排序邏輯斯迴歸與邏輯斯迴歸模型，檢視非營利組織如何解讀政府補助款申請流程中的負擔。該實驗檢測了來自三種負擔來源對申請意願和補助規則認知的差異：補助單位身份（政府 vs. 基金會），反映了對不成文負擔的預設認知；申請負擔程度，衡量書面行政要求；以及任務不符，代表長期負擔。結果顯示，高申請負擔會降低申請意願和對規則合理性的認知，而政府補助單位身份會降低申請意願，且任務不符的影響會因組織的核心服務而異。這些發現表明，負擔認知源於申請流程中的書面和非書面預期，為設計更有效的補助款流程提供了見解。"
+  },
+  {
+   "doi": "10.1080/10967494.2026.2762123",
+   "title": "Police or guardians? Policy choices and juvenile justice outcomes after the Parkland school shooting",
+   "abstract": "In 2018, the Florida legislature approved Senate Bill 7026—the Coach Aaron Feis Guardian Program—as part of the Marjory Stoneman Douglas High School Public Safety Act. The program created a new category of armed personnel, Guardians, thereby permitting both school and non-school personnel to carry guns on campus. The Act also required Florida school districts to increase the presence of armed personnel on campus, giving districts discretion to hire more school resource officers (SROs), adopt the Guardian Program, or do both. We examine how school boards’ decisions affect juvenile justice outcomes in their districts. Specifically, we analyze arrests and prosecutions of all youth, as well as by social group, across Florida’s 67 school districts. Difference-in-differences results indicate that school districts adopting the Guardian Program experienced fewer youth arrests and prosecutions for all youth, and especially among Black youth. School districts relying on SROs showed no discernible differences in youth arrests and prosecutions during the study period. Our findings suggest that school districts may meet security requirements contributing to the school-to-prison pipeline by utilizing armed personnel who do not possess the authority to arrest.",
+   "authors": [
+    "Ariel T. Powell",
+    "William T. Jackson",
+    "Milena I. Neshkova"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2762123",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "score": 9.0,
+   "matched": [
+    "discretion",
+    "difference-in-differences"
+   ],
+   "abstract_zh": "2018年，佛羅里達州議會通過了第7026號參議院法案——「教練亞倫·費斯守衛計畫」（Coach Aaron Feis Guardian Program），作為《馬喬麗·斯通曼·道格拉斯高中公共安全法》（Marjory Stoneman Douglas High School Public Safety Act）的一部分。該計畫創設了一類全新的武裝人員即「守衛」（Guardians），從而允許學校及非學校人員在校園內攜帶槍械。該法案還要求佛羅里達州的學區增加校園內武裝人員的駐點，並賦予學區自主權，以決定是雇用更多學校資源警官（SRO）、採納守衛計畫，抑或是兩者並行。我們檢視了學區委員會的決策如何影響其轄區內的少年司法結果。具體而言，我們分析了佛羅里達州67個學區中所有青少年（以及不同社會群體青少年）的逮捕與起訴情況。雙差分模型（Difference-in-differences）的結果顯示，採納守衛計畫的學區，其青少年被逮捕與起訴的數量有所減少，對所有青少年皆然，且在非裔青少年中尤為顯著。在研究期間，依賴學校資源警官的學區在青少年逮捕與起訴方面則未顯示出明顯差異。我們的研究結果表明，學區若透過部署不具備逮捕權力的武裝人員來滿足安全要求，有助於減少導致「從學校到監獄管道」（school-to-prison pipeline）的現象。"
   },
   {
    "doi": "10.1111/puar.70186",
@@ -2325,6 +2364,22 @@
    "abstract_zh": "關於政府績效評估的研究顯示，民眾會根據參考點來評估成果。我們透過檢視非正式與正式參考點如何影響媒體對地方政府財政表現的反應，來擴展此研究領域。我們的分析是根據近6000篇報導瑞典各地方政府財政狀況的新聞報導。媒體反應是利用針對每篇報導由生成式AI產生的情感分數來衡量，我們透過固定效果迴歸將其與地方政府績效關聯。我們提供證據顯示，當成果超越財務參考點時，媒體情緒更為正面；且正式參考點（核定預算與預算平衡要求）的估計關聯性，比非正式參考點（同儕與歷史比較）大1.4至4.5倍。無母數分析顯示，績效與情緒的關係是非線性的：情緒在參考點附近反應最為敏感，而隨著績效偏離越遠，其關聯性則會減弱。"
   },
   {
+   "doi": "10.1111/puar.70235",
+   "title": "(I Can Get More) Satisfaction: How Sector Switchers' Work and Income Satisfaction Evolve Over Time",
+   "abstract": "Career transitions from the private to the public sector are increasingly welcomed to fill vacancies and bring in expertise, yet the gains and losses for sector switchers have rarely been studied. This study advances existing models of employer transitions beyond the descriptive pattern they have remained, proposing the mechanisms that underlie each phase and how the institutional features of public employment condition them. Drawing on German panel data, we examine how work and income satisfaction develop after moves from private to public organizations. Employees who switch to the public sector initially experience a more pronounced rise in work satisfaction than those changing employers within the private sector, without a more rapid decline in income satisfaction. Public employers thus appear to deliver on their value propositions strongly at first, though not more durably than private employers, a reminder that employer attractiveness is an ongoing responsibility across the employee life cycle.",
+   "authors": [
+    "Sandra Henninger",
+    "Rick Vogel"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70235",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "從私部門轉職至公部門的職涯轉換日益受到歡迎，藉此填補職缺並引入專業知識，然而關於轉職者得失的研究卻很罕見。本研究將現有的雇主轉換模型推進至超越以往描述性模式的階段，並提出各階段背後的底層機制，以及公部門就業的制度特徵如何对其產生制約。利用德國追蹤調查資料（panel data），我們檢視了從私部門轉職至公部門後，工作與收入滿意度的發展情況。轉職至公部門的員工，其工作滿意度的初期升幅比在私部門內部轉換雇主的員工更為顯著，且收入滿意度並未出現更快速的下降。因此，公部門雇主似乎在初期強烈兌現了其價值主張，儘管其持久性並未超過私部門雇主，這提醒我們，雇主吸引力是貫穿員工生命週期的持續責任。"
+  },
+  {
    "doi": "10.1080/14719037.2026.2725795",
    "title": "Performance-measurement systems as actors and boundary objects: a sociomaterial perspective to the provision of prison services",
    "abstract": "The paper explores the performance-measurement systems (PMSs) used in the provision of prison services (and their non-human agent role) to reflect on: the role PMSs play in inter-organisational relationships; the boundary objects that connect human and non-human actors across inter-organisational levels; and what affordances such connections generate. The study focuses on the English prison sector, drawing on document analysis and interviews. The findings show that PMSs represent both active non-human agents and boundary objects. The positioning of the actors involved can be seen as a second-order boundary object. Moreover, PMSs can generate affordances that go beyond the initially-intended purposes.",
@@ -3202,7 +3257,7 @@
   {
    "doi": "10.1080/14719037.2026.2772581",
    "title": "Intensity matters: how telework affects mental health of government employees with long COVID",
-   "abstract": "",
+   "abstract": "Depression and anxiety are common in long COVID, challenging workforce well-being. Telework is a key accommodation, yet its role in long COVID is unclear. Using nationally representative Household Pulse Survey data on 51,654 U.S. local, state, and federal employees, we examine how telework intensity and long COVID jointly shape mental health. Long COVID is linked to higher anxiety, depression, and comorbidity. Telework is generally protective, but its marginal benefits diminish or become ambiguous at high intensity, especially for anxiety and among those with long COVID. Amid return-to-office debates, public organizations should calibrate telework as work design and disability accommodation.",
    "authors": [
     "Yongjin Ahn",
     "Taegyun Yim",
@@ -3212,6 +3267,61 @@
    "url": "https://doi.org/10.1080/14719037.2026.2772581",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "憂鬱與焦慮在長新冠（long COVID）患者中十分常見，對勞動人口的福祉構成挑戰。遠距工作是一項關鍵的職務調整，然而其在長新冠中所扮演的角色尚不明朗。本研究利用具全美代表性的「家庭脈動調查」（Household Pulse Survey）中 51,654 名美國地方、州與聯邦政府員工的數據，檢視遠距工作強度與長新冠如何共同影響心理健康。研究發現，長新冠與較高的焦慮、憂鬱及共病現象有關。遠距工作普遍具有保護作用，但其邊際效益在高強度時會遞減或變得模糊，特別是對於焦慮症患者以及罹患長新冠的族群。在返回辦公室的爭論中，公共組織應將遠距工作作為工作設計與身心障礙者職務調整來進行精準調控。"
+  },
+  {
+   "doi": "10.1080/10967494.2026.2754842",
+   "title": "Eye tracking in public administration research: lessons and recommendations from adjacent fields",
+   "abstract": "With the advent of neuro public administration (NPA), neuroscientific methods are increasingly being used to tackle policy questions. Eye tracking is one of the tools that holds particular potential for NPA due to its robustness, cost-effectiveness, and versatility. Eye tracking can be implemented using a range of lab and mobile tools to record eye movements, as well as pupillary and blink responses, thereby providing measures of attention, emotion, and cognitive processing. This article offers recommendations for implementing eye tracking in public administration research by drawing on a systematic review of over 200 eye tracking studies in adjacent fields, namely economics, management, and political science. In addition, we provide a flowchart of key decision points, allowing public administration scholars to systematically reflect on how to use eye tracking in their research. Our recommendations also serve as a guide for editors and reviewers of public administration studies that use eye tracking methods.",
+   "authors": [
+    "Qianhui Li",
+    "Richard M. Walker",
+    "Bert George"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2754842",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "隨著神經公共行政（neuro public administration, NPA）的興起，神經科學方法日益被應用於解決政策問題。眼動追蹤（eye tracking）因其穩健性、具成本效益以及多功能性，成為在NPA中極具潛力的工具之一。眼動追蹤可透過各種實驗室與行動工具來實施，以記錄眼球運動以及瞳孔和眨眼反應，進而提供注意力、情緒與認知處理的測量指標。本文藉由對鄰近領域（即經濟學、管理學和政治學）中超過200篇眼動追蹤研究進行系統性文獻回顧，為在公共行政研究中實施眼動追蹤提出建議。此外，我們提供了一份關鍵決策點的流程圖，讓公共行政學者能夠系統性地反思如何在研究中使用眼動追蹤。我們的建議同時也作為採用眼動追蹤方法的公共行政研究之編輯與審查者的指引。"
+  },
+  {
+   "doi": "10.1080/10967494.2026.2758179",
+   "title": "Scripting public services as public value-creating practices: evidence from Nordic libraries",
+   "abstract": "This study examines how micro-level practices transform public services to generate public value, focusing on public libraries as empirical sites. Drawing on the concept of interactive scripting, it traces how service practices are iteratively developed, enacted, and stabilized through interactions among professionals, citizens, and other stakeholders. Based on a qualitative multiple-case study of three Nordic libraries, the study identifies four key scripting activities: claiming the territory, experimenting with engagement formats, retaining professional judgment, and narrowing the workspace. These activities reveal how public value emerges through continuous negotiation of tensions such as inclusion versus expertise and openness versus control. The findings contribute to public value theory by providing a micro-foundational, processual account of value creation and by showing how relational, experiential, and conflictual dimensions are integrated in practice. The study advances understanding of how public value is created through evolving service practices.",
+   "authors": [
+    "Lars Fuglsang",
+    "Tiina Tuominen",
+    "Kirsi Hyytinen",
+    "Anne Vorre Hansen",
+    "Paul Windrum"
+   ],
+   "journal": "International Public Management Journal",
+   "url": "https://doi.org/10.1080/10967494.2026.2758179",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "本研究探討微觀層面的實作如何轉變公共服務以創造公共價值，並以公共圖書館作為經驗場域。借鏡互動腳本（interactive scripting）的概念，本研究追蹤服務實作如何在專業人員、公民與其他利害關係人之間的互動中，透過迭代方式發展、實施並趨於穩定。基於對三座北歐圖書館的多重個案質性研究，本研究識別出四項關鍵的腳本編寫活動：宣示領域、試驗參與形式、保持專業判斷，以及限縮工作空間。這些活動揭示了公共價值的浮現如何透過持續協商各種張力（例如包容性與專業性、開放性與控制性）來達成。研究結果為公共價值理論作出貢獻，提供了一個價值創造的微觀基礎與過程論述，並展示了關係性、經驗性與衝突性維度如何在實作中整合。本研究增進了對公共價值如何透過不斷演變的服務實作而創造的理解。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2770140",
+   "title": "Does accountability matter in collaborative governance and how? Insights from a necessary condition analysis and generalized analytic induction",
+   "abstract": "",
+   "authors": [
+    "Long Wu",
+    "Bin Chen",
+    "Bo Yan",
+    "Xiaomin Zhang",
+    "Yao Liu"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2770140",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
