@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:15:03+00:00",
+ "updated": "2026-12-04T10:51:30+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -1846,23 +1846,6 @@
    "abstract_zh": "災害管理仰賴一支能夠在極端條件下維持基本服務的人力，然而，鮮少有研究探討人力資源管理（HRM）如何在長期危機期間支持這支人力。本研究借鑒永續人力資源管理理論，檢視前線災害管理專業人員（EMPs）在COVID-19疫情期間及之後的經驗。根據2021年至2024年間在美國12個州進行的87次訪談，研究結果揭示政府機關和大學普遍存在嚴重工作量、職業倦怠、工作與生活衝突、人力短缺以及人員流失等問題。人力資源管理實務側重於即時人力配置和服務連續性，而員工發展、福祉、薪酬和長期人力規劃在需求高峰期則較少受到關注。這些研究結果揭示了公共人力資源管理中的一個永續性悖論：組織可能在長期危機期間創造巨大的公共價值，卻同時耗竭了負責創造這些價值的人力。本研究將永續人力資源管理延伸至公共部門危機情境，並識別出維持災害管理人力永續性的人力資源管理策略。"
   },
   {
-   "doi": "10.1111/puar.70189",
-   "title": "The Practice and Origins of Performance Measurement: Assessing the Sunnyvale Model, 1984–2023",
-   "abstract": "Few regulatory reforms are as celebrated or emulated as the performance measurement system of Sunnyvale, California, which inspired the Government Performance and Results Act of 1993 and countless other national and local efforts. This study presents the first longitudinal, cross‐programmatic analysis of a performance measurement system, introducing a digital archival approach to analyze 152 performance indicators across 35,000 pages of documents from 1984 to 2023, supplemented with interviews of key stakeholders. Even if Sunnyvale's system initially functioned as an exemplar of performance‐based decision‐making, it deteriorated with weakened commitment and, more importantly, sustained significant implementation costs while its benefits reduced over time. The findings illustrate three core trade‐offs for performance measurement systems: measuring what matters (the “quantity‐quality” tradeoff); ensuring continuity while allowing for adaptation (the “continuity‐flexibility” tradeoff); and ensuring accountability without having implementation detract from productivity (the “accountability‐productivity” tradeoff).",
-   "authors": [
-    "Joyce Kasing Tagal",
-    "Derek Ouyang",
-    "Daniel E. Ho"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70189",
-   "date": "2026-09-04",
-   "first_seen": "2026-09-04",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "很少有法規改革能像加州桑尼維爾市的績效衡量系統那樣備受讚譽或效仿，該系統啟發了1993年政府績效與成果法案以及無數其他國家和地方的努力。本研究首次針對績效衡量系統進行縱貫性、跨計畫分析，採用數位檔案分析方法，分析了1984年至2023年間橫跨35,000頁文件中的152個績效指標，並輔以對主要利害關係人的訪談。儘管桑尼維爾市的系統最初是作為績效導向決策的典範運作，卻因承諾減弱而惡化，更重要的是，它承受了巨大的實施成本，同時其效益卻隨時間遞減。研究結果闡明了績效衡量系統所面臨的三個核心權衡：衡量重要事項（「數量-品質」權衡）；確保連續性同時允許調適（「連續性-彈性」權衡）；以及確保問責性同時不影響生產力（「問責性-生產力」權衡）。"
-  },
-  {
    "doi": "10.1093/jopart/muag029",
    "title": "Institutional conversion and digital transformation in local governments: a longitudinal analysis of trajectories",
    "abstract": "This article asks a central question in digital government research: why do local governments operating under similar institutional conditions follow sharply different digital transformation trajectories over time? Drawing on theories of gradual institutional change, the study conceptualizes digital transformation not as a discrete adoption outcome, but as a process of institutional conversion through which technological capacity is translated into sustained digital service provision. Information governance is theorized as the key conditioning mechanism linking technological resources to durable organizational outcomes. The analysis combines longitudinal panel models, fixed-effects estimators, and trajectory-based clustering using a panel of all Brazilian municipalities (MUNIC/IBGE; N = 5,569) across seven waves between 2004 and 2024. Results show that increases in technological capacity are associated with subsequent gains in digital services, but these effects are gradual and conditional. Information governance significantly shapes how municipalities mobilize and stabilize technological resources over time, while interaction models reveal nonlinear and diminishing returns consistent with institutional coordination limits. Trajectory analyses identify four distinct patterns of digital transformation, ranging from “institutionalized pioneers” to “persistent stagnation,” demonstrating that digital development unfolds through path-dependent and institutionally anchored trajectories rather than through simple convergence. The article contributes to public administration research in three ways: provides rare longitudinal evidence on local digital transformation over two decades; integrates institutional change theory into digital government research by conceptualizing governance as a mechanism of institutional conversion; and advances a trajectory-based explanation of digital transformation that shifts attention from episodic technological adoption to cumulative institutional processes shaping long-run administrative performance.",
@@ -2292,19 +2275,6 @@
    "abstract_zh": "英格蘭內戰時期政治論述中所使用的政治虛構，至今仍對當代公共政策與公共行政具有重要意義。主流公共行政論述過於頻繁地採用於此時期興起的單一且無限主權在民的虛構，使得公共行政在應對當代民粹政府的威權衝動時，顯得準備不足。為應對這些威權衝動，公共行政論述所需要的，並非傳統上主導本領域甚鉅的行政中立倫理，而是憲政主義倫理，此倫理借鑒了英格蘭平等派在英格蘭內戰時期，以及隨後由美國憲法制定者所闡述的個人虛構。"
   },
   {
-   "doi": "10.1111/puar.70228",
-   "title": "American Society for Public Administration Code of Ethics",
-   "abstract": "",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70228",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1111/puar.70229",
    "title": "Issue Information",
    "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
@@ -2324,6 +2294,19 @@
    "authors": [],
    "journal": "Public Administration Review",
    "url": "https://doi.org/10.1111/puar.70227",
+   "date": "2026-11-09",
+   "first_seen": "2026-11-10",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1111/puar.70228",
+   "title": "American Society for Public Administration Code of Ethics",
+   "abstract": "",
+   "authors": [],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70228",
    "date": "2026-11-09",
    "first_seen": "2026-11-10",
    "score": 2.0,
@@ -3310,7 +3293,7 @@
   {
    "doi": "10.1080/14719037.2026.2770140",
    "title": "Does accountability matter in collaborative governance and how? Insights from a necessary condition analysis and generalized analytic induction",
-   "abstract": "",
+   "abstract": "Whether and how accountability matters for collaborative governance outcomes remains unspecified. Following a necessity-to-multifinality analytical approach, this study integrates two novel research methods – necessary condition analysis (NCA) and generalized analytic induction (GAI) – to examine 20 cases of environmental collaborative governance (ECG) from the Collaborative Governance Case Database. Results indicate that accountability and collaborative process are two necessary but insufficient conditions for high-performing ECG. Moreover, they operate in conjunction with starting conditions, institutional design, and leadership in multifinality, where different configurations lead to qualitatively distinct ECG outcomes, ranging from fully successful, mostly successful, mostly unsuccessful, to fully unsuccessful.",
    "authors": [
     "Long Wu",
     "Bin Chen",
@@ -3322,6 +3305,22 @@
    "url": "https://doi.org/10.1080/14719037.2026.2770140",
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "問責"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2773097",
+   "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality",
+   "abstract": "",
+   "authors": [
+    "Anna Thomasson",
+    "Giuseppe Grossi"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2773097",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
