@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:11:32+00:00",
+ "updated": "2026-12-06T02:51:33+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -1187,6 +1187,25 @@
    "abstract_zh": "鑑於公部門通常提供更穩定且彈性的工作環境，它是否為媽媽們更理想的工作場所？本文從部門差異的角度探討育兒懲罰，主張生育在公部門可能導致失業率和收入上的性別落差較小，但在工時投入上卻造成更大的性別差異。這是因為工作穩定性和家庭友善政策可能形成性別規範，進而貶低公部門女性的工作。我們採用事件研究設計，並利用中國家庭追蹤調查（2010-2022）的數據，檢驗了這些假設。我們發現，女性公部門員工在失業率和收入方面經歷了較小的育兒懲罰，但在工時方面卻比私部門的同儕經歷了更大的育兒懲罰。這可以歸因於生育後女性承擔更大的家庭責任以及配偶對女性工作的貶抑。本文透過提出公部門獨特的育兒懲罰，挑戰了傳統觀念，進而推進了公共行政領域的性別平等理論。"
   },
   {
+   "doi": "10.1111/puar.70238",
+   "title": "Comparing Citizens' Outcome Perceptions of Co‐Produced and Regular Public Services: Findings From a Large‐n Vignette Experiment",
+   "abstract": "Do co‐produced public services lead to different outcome perceptions amongst citizens compared to regular public services? Through two randomized, large‐n vignette experiments, this study shows that citizens consistently perceive the outcomes of co‐produced public services better than those of regular public services in terms of public values related to the service in itself, the relationship between citizens and government, and amongst citizens, and the democratic quality of governing. Operationalizing co‐production through co‐design and co‐delivery, the results reveal slightly differing dynamics with regards to the stage in which co‐production occurs. Experience with citizen participation positively moderates outcome perceptions of co‐design, while also negatively affecting citizens' outcome perceptions of regular service design. Yet, experience has no effect on the outcome perceptions of co‐delivery or regular service delivery.",
+   "authors": [
+    "Léon Acar",
+    "Trui Steen",
+    "Bram Verschuere"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70238",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "score": 11.0,
+   "matched": [
+    "vignette"
+   ],
+   "abstract_zh": "共同生產的公共服務與一般公共服務相比，是否會對公民的結果認知產生不同的影響？透過兩項大型隨機情境實驗，本研究顯示，無論是在與服務本身相關的公共價值、公民與政府之間的關係、公民之間的互動，或是治理的民主品質等方面，公民對共同生產公共服務之結果的認知，始終優於一般公共服務。本研究將共同生產操作化為共同設計與共同傳遞，結果顯示，在共同生產發生的階段方面，存在著微幅不同的動態。公民參與經驗對共同設計的結果認知具有正向調節效果，同時也對公民對一般服務設計的結果認知產生負面影響。然而，經驗對於共同傳遞或一般服務傳遞的結果認知則沒有影響。"
+  },
+  {
    "doi": "10.1080/10967494.2026.2718926",
    "title": "Public service equity and stakeholder satisfaction: evidence from 56 countries on how parents, teachers, and students respond to gender gaps in education",
    "abstract": "This study examines how gender equity in educational achievement relates to the satisfaction of three key stakeholders: students, parents, and teachers. Using cross-national panel data from the Trends in International Mathematics and Science Study (TIMSS), covering 56 countries from 2011 to 2019, we link gender gaps in student math and science performance to student and parent satisfaction with schooling, as well as teacher satisfaction with their jobs. We find that gender inequity is associated with lower satisfaction, but parents with a female student and higher SES respond to the gender inequity the most. These findings extend the citizen satisfaction and public service equity literatures by showing that different stakeholders in the same public service system can respond quite differently to inequities, with implications for how governments communicate about and address performance gaps and equity concerns.",
@@ -1769,6 +1788,23 @@
    "abstract_zh": "儘管無家者問題日益被視為居住議題，對無家者的空間治理卻具有高度政治性。本研究採用空間政治取徑，評估2016年至2023年間，美國三個大城市（洛杉磯、波特蘭和舊金山）的市政決策實踐，如何產生地理上差異化的無家者驅離率。本研究結合地理資訊系統（GIS）的遊民營地清除資料、市議會投票資料以及鄰里的政治特徵，並利用2018年「馬丁訴波伊西案」司法判決、市長更迭和COVID-19緊急命令這三個外生衝擊，應用雙重差分估計法。空間落遲模型和空間誤差模型重現了跨轄區和鄰里的擴散效應。研究結果顯示，「馬丁案」後，傾向保守的市議會選區將清除工作擴大了34%，而進步派選區則減少了18%。市長更迭在驅離模式上產生了劇烈變化，新政府在第一年內顯示出高出41%的清除率。空間分析揭示存在顯著的溢出效應，亦即在一個鄰里採取激進執法會導致附近地區的遊民營地形成增加23%。這些研究結果指出，無家者驅離並非一個技術性管理問題，而是一個系統性分佈的後果，源於有目的的政治決策，這些決策對於城市如何管理社會中的弱勢群體具有廣泛的影響。"
   },
   {
+   "doi": "10.1111/puar.70243",
+   "title": "Public Administration Education Landscape in Pakistan",
+   "abstract": "This study conceptualizes Public Administration (PA) education in Pakistan as a complex system in which educational inputs, including faculty research, curriculum design, ethics training, and digital governance capacity, are developed and transformed by recruitment mechanisms formed by political influence, tenure‐based human resource practices, and elitist civil service traditions. Drawing on complex systems theory, the paper examines how weak feedback loops, as mediators, between curriculum revision, academic research, and government practice, are shown to support a consistent research‐practice gap and restrict institutional learning. Moreover, contextual moderators, including institutional rigidity, post‐colonial administrative culture, political instability, and international influences, connect with socio‐economic and regional confounding variables to shape the PA education outcomes. By placing Pakistan within a post‐colonial and comparative Global South context, the study contributes to public administration scholarship beyond liberal democracies and proposes a systems‐informed research agenda for aligning PA education with contemporary governance challenges in developing contexts.",
+   "authors": [
+    "Aisha Azhar"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70243",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "score": 4.0,
+   "matched": [
+    "recruitment"
+   ],
+   "abstract_zh": "本研究將巴基斯坦的公共行政教育概念化為一個複雜系統，其中包含師資研究、課程設計、倫理培訓以及數位治理能力等教育投入，並透過由政治影響力、基於終身職的人力資源實踐以及精英主義文官傳統所形成的招募機制進行發展與轉化。本論文借鑑複雜系統理論，探討課程修訂、學術研究與政府實務之間微弱的回饋迴路（作為中介變項）如何助長持續存在的學用落差，並限制機構學習。此外，諸如體制僵化、後殖民行政文化、政治不穩定與國際影響等情境調節變項，與社會經濟及區域干擾變項相互交織，共同塑造了公共行政教育的成果。透過將巴基斯坦置於後殖民且具比較性的全球南方脈絡中，本研究為超越自由民主國家的公共行政學術研究做出貢獻，並提出一項系統導向的研究議程，以使公共行政教育能與開發中國家脈絡中的當代治理挑戰相契合。"
+  },
+  {
    "doi": "10.1080/14719037.2026.2748382",
    "title": "How collaborative platforms shape power dynamics and outcomes in local collaboration: evidence from disaster mitigation planning",
    "abstract": "Federal and state governments increasingly adopt collaborative governance as a policy instrument, using collaborative platforms to foster multiple local collaborations. While collaborative platforms provide design rules and resources to facilitate collaborations, it remains unclear whether they promote equitable distribution of outputs within local collaborations. This study examines how following collaborative platforms’ membership rules and support mechanisms shape power asymmetries and equitable distribution of benefits among participants. We focus on local disaster mitigation planning in Florida, where the Florida Division of Emergency Management serves as a state-level collaborative platform supporting local collaborative planning. Drawing on quantitative and qualitative data, we find that membership rules provide a foundation for initiating collaboration. Specifically, collaborative groups following rules recommending department representation with specialized knowledge are more likely to prioritize projects from smaller jurisdictions. In addition, including platform representatives to provide personnel support serves as an effective mechanism for ensuring equitable collaboration.",
@@ -2275,17 +2311,17 @@
    "abstract_zh": "英格蘭內戰時期政治論述中所使用的政治虛構，至今仍對當代公共政策與公共行政具有重要意義。主流公共行政論述過於頻繁地採用於此時期興起的單一且無限主權在民的虛構，使得公共行政在應對當代民粹政府的威權衝動時，顯得準備不足。為應對這些威權衝動，公共行政論述所需要的，並非傳統上主導本領域甚鉅的行政中立倫理，而是憲政主義倫理，此倫理借鑒了英格蘭平等派在英格蘭內戰時期，以及隨後由美國憲法制定者所闡述的個人虛構。"
   },
   {
-   "doi": "10.1111/puar.70228",
-   "title": "American Society for Public Administration Code of Ethics",
-   "abstract": "",
+   "doi": "10.1111/puar.70229",
+   "title": "Issue Information",
+   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
    "authors": [],
    "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70228",
+   "url": "https://doi.org/10.1111/puar.70229",
    "date": "2026-11-09",
    "first_seen": "2026-11-10",
    "score": 2.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
   },
   {
    "doi": "10.1111/puar.70227",
@@ -2301,17 +2337,17 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.1111/puar.70229",
-   "title": "Issue Information",
-   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
+   "doi": "10.1111/puar.70228",
+   "title": "American Society for Public Administration Code of Ethics",
+   "abstract": "",
    "authors": [],
    "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70229",
+   "url": "https://doi.org/10.1111/puar.70228",
    "date": "2026-11-09",
    "first_seen": "2026-11-10",
    "score": 2.0,
    "matched": [],
-   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
+   "abstract_zh": ""
   },
   {
    "doi": "10.1093/jopart/muag034",
@@ -2361,6 +2397,41 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "從私部門轉職至公部門的職涯轉換日益受到歡迎，藉此填補職缺並引入專業知識，然而關於轉職者得失的研究卻很罕見。本研究將現有的雇主轉換模型推進至超越以往描述性模式的階段，並提出各階段背後的底層機制，以及公部門就業的制度特徵如何对其產生制約。利用德國追蹤調查資料（panel data），我們檢視了從私部門轉職至公部門後，工作與收入滿意度的發展情況。轉職至公部門的員工，其工作滿意度的初期升幅比在私部門內部轉換雇主的員工更為顯著，且收入滿意度並未出現更快速的下降。因此，公部門雇主似乎在初期強烈兌現了其價值主張，儘管其持久性並未超過私部門雇主，這提醒我們，雇主吸引力是貫穿員工生命週期的持續責任。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2773097",
+   "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality",
+   "abstract": "This article shows how translating the holding company into municipal governance produces hybrid organizational forms that combine strategic coordination with public accountability, while generating tensions regarding transparency, legitimacy and control. Based on a case study of the Swedish municipality, Landskrona, the study reveals how hybrid governance emerges not by design but through iterative adaptation shaped by institutional constraints, political resistance and sub-local complexity. It highlights the role of ambidextrous translators, actors capable of navigating divergent logics, as central to managing translation processes in politically settings. The article contributes to translation theory and research on hybridity by conceptualizing the re-contextualization of managerial fashions as a dynamic, contested, provisional process. A framework from translation theory, based on materialization, enactment and stabilization, is used, to trace how the holding company model is interpreted, enacted and embedded over time. Findings offer both theoretical and practical implications for public organizations engaging in governance reform.",
+   "authors": [
+    "Anna Thomasson",
+    "Giuseppe Grossi"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2773097",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "score": 2.0,
+   "matched": [
+    "transparency"
+   ],
+   "abstract_zh": "本文探討將控股公司模式轉譯至市政治理中，如何產生兼具策略協調與公共課責的混合型組織形式，同時也引發了關於透明度、合法性與控制權的張力。本研究以瑞典蘭斯克魯納（Landskrona）市的案例研究為基礎，揭示混合治理的出現並非出於刻意設計，而是透過受制度限制、政治阻力及地方次區域複雜性所形塑的迭代調適而產生。本文強調具備雙元能力（ambidextrous）的轉譯者——即能夠駕馭分歧邏輯的行動者——在政治環境中管理轉譯過程的關鍵角色。透過將管理風潮的重新情境化（re-contextualization）概念化為一個動態、充滿爭議且具臨時性的過程，本文對轉譯理論與混合性研究有所貢獻。研究採用源自轉譯理論、基於具體化（materialization）、實踐（enactment）與穩定化（stabilization）的分析框架，來追溯控股公司模式隨時間如何被理解、實踐與嵌入。研究結果對參與治理改革的公共組織提供了理論與實務上的啟示。"
+  },
+  {
+   "doi": "10.1111/puar.70241",
+   "title": "Cocreated Policy Formulation and Implementation of Green Agricultural Reforms",
+   "abstract": "The Danish Tripartite Agreement presents an inspiring example of successful agricultural reform based on cocreated policymaking at a time when governments around the world struggle to formulate and implement reforms to promote the transition to sustainable agriculture despite opposition from interest organizations. In an effort to stimulate cross‐national learning, this article describes the background, process, and outcomes of the Danish Tripartite Agreement and the initial efforts to implement the national policy agreement at the local level. Based on a qualitative case study and drawing on first‐hand knowledge, we identify key conditions pertaining to context and institutional design that supported a collaboration strategy involving relevant and affected actors in negotiations that spurred knowledge sharing, mutual learning, and compromise formation. An important finding concerns the ability of national‐level collaborative policymaking to drive voluntary regional planning for local‐level implementation of the reform. The concluding section translates key points into practical recommendations.",
+   "authors": [
+    "Jacob Torfing",
+    "Eva Sørensen",
+    "Jeppe Bruus"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70241",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "丹麥三方協議為基於共同創造（cocreated）政策制定的成功農業改革樹立了深具啟發性的典範。當前世界各國政府在推動轉型至永續農業的改革時，儘管面臨利益團體的反對，往往難以成局與落實，丹麥的經驗則提供了突破口。為了促進跨國借鏡，本文描述了丹麥三方協議的背景、過程與成果，以及在地方層級落實該國家政策協議的初期努力。本研究基於質性案例研究，並運用第一手知識，指出了支持此一協作策略的關鍵情境與制度設計條件；該策略納入了相關且受影響的行動者參與談判，從而促進知識共享、相互學習與妥協方案的形成。一項重要的發現是，國家層級的協作式政策制定能夠驅動志願性區域規劃，以落實地方層級的改革。結論部分將關鍵要點轉化為實務建議。"
   },
   {
    "doi": "10.1080/14719037.2026.2725795",
@@ -3308,22 +3379,6 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "問責"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2773097",
-   "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality",
-   "abstract": "",
-   "authors": [
-    "Anna Thomasson",
-    "Giuseppe Grossi"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2773097",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-04",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
   }
  ]
 }
