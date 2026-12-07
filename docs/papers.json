@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:51:33+00:00",
+ "updated": "2026-12-07T02:55:50+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -1514,26 +1514,6 @@
    "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
   },
   {
-   "doi": "10.1111/puar.70197",
-   "title": "Why Politicians Misbehave: A Systematic Review of How Attributes of Political Office Affect Moral Decision‐Making and Behavior",
-   "abstract": "The moral decision‐making and behavior of politicians is influenced by the distinctive and characteristic attributes of political office. This literature review analyzes 80 articles from public administration, political science and related disciplines to systematically map these attributes and their underlying mechanisms. This study identifies six categories of attributes of political office that relate to moral decision‐making and behavior: political system design, political role, relations to societal actors, legal and regulatory measures, political cycle, and some general attributes such as the size of the political institution. Interestingly, existing research focuses mostly on unethical behavior, creating white spots in our understanding of how the attributes of political office shape individual and collective processes of moral decision‐making and behavior more generally. We conclude with an agenda for future research that advocates for more targeted research of the sociopsychological aspects that shape the moral decision‐making and behavior of politicians across their different roles.",
-   "authors": [
-    "Manon Koopman",
-    "Koen Migchelbrink",
-    "Leonie Heres"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70197",
-   "date": "2026-09-06",
-   "first_seen": "2026-09-07",
-   "score": 7.0,
-   "matched": [
-    "ethical behavior",
-    "unethical"
-   ],
-   "abstract_zh": "政治人物的道德決策與行為受政治職位的獨特且具代表性特質所影響。本文獻回顧分析了來自公共行政、政治學及相關學科的80篇文獻，旨在系統性地描繪這些特質及其潛在機制。本研究歸納出六類與道德決策和行為相關的政治職位特質：政治體制設計、政治角色、與社會行動者的關係、法規措施、政治週期，以及一些一般性特質，例如政治機構的規模。有趣的是，現有研究主要關注不道德行為，這在我們對政治職位特質如何更廣泛地塑造個人與集體的道德決策與行為過程的理解上，形成知識空白。我們以未來研究議程作結，該議程倡議對塑造政治人物在其不同角色中道德決策與行為的社會心理層面進行更具針對性的研究。"
-  },
-  {
    "doi": "10.1080/10967494.2026.2728697",
    "title": "Reform for all? The limits of expertise in producing equitable outcomes",
    "abstract": "Administrative reforms often seek to improve performance by changing bureaucratic or professional expertise. Yet technical skills alone may not disrupt the forces that generate unequal outcomes across social groups. We argue that systemic bias shapes professionalization and discretionary judgment, limiting expertise-substitution reforms’ capacity to reduce racial disparities even when they improve average outcomes. We test this using a 2018 Dallas reform that deployed co-response teams pairing police officers with clinicians and social workers on mental health calls. A difference-in-­differences analysis across divisions finds significant reductions in psychiatric holds and arrests, but the gains concentrate among White male citizens; arrests of Black males increase significantly. A complementary incident-level analysis of the conditional probability of a coercive outcome points to a different pattern of heterogeneous effects: White males show a higher post-reform probability of psychiatric holds while Black females and Hispanic males experience lower ones. Both sets of findings shed new light on the scholarship of administrative reform and hold practical implications for both the impact of such programs and the ways in which they are evaluated.",
@@ -2311,19 +2291,6 @@
    "abstract_zh": "英格蘭內戰時期政治論述中所使用的政治虛構，至今仍對當代公共政策與公共行政具有重要意義。主流公共行政論述過於頻繁地採用於此時期興起的單一且無限主權在民的虛構，使得公共行政在應對當代民粹政府的威權衝動時，顯得準備不足。為應對這些威權衝動，公共行政論述所需要的，並非傳統上主導本領域甚鉅的行政中立倫理，而是憲政主義倫理，此倫理借鑒了英格蘭平等派在英格蘭內戰時期，以及隨後由美國憲法制定者所闡述的個人虛構。"
   },
   {
-   "doi": "10.1111/puar.70229",
-   "title": "Issue Information",
-   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70229",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
-  },
-  {
    "doi": "10.1111/puar.70227",
    "title": "Celebrating 86 Years",
    "abstract": "",
@@ -2335,6 +2302,19 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": ""
+  },
+  {
+   "doi": "10.1111/puar.70229",
+   "title": "Issue Information",
+   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
+   "authors": [],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70229",
+   "date": "2026-11-09",
+   "first_seen": "2026-11-10",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
   },
   {
    "doi": "10.1111/puar.70228",
@@ -2432,38 +2412,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "丹麥三方協議為基於共同創造（cocreated）政策制定的成功農業改革樹立了深具啟發性的典範。當前世界各國政府在推動轉型至永續農業的改革時，儘管面臨利益團體的反對，往往難以成局與落實，丹麥的經驗則提供了突破口。為了促進跨國借鏡，本文描述了丹麥三方協議的背景、過程與成果，以及在地方層級落實該國家政策協議的初期努力。本研究基於質性案例研究，並運用第一手知識，指出了支持此一協作策略的關鍵情境與制度設計條件；該策略納入了相關且受影響的行動者參與談判，從而促進知識共享、相互學習與妥協方案的形成。一項重要的發現是，國家層級的協作式政策制定能夠驅動志願性區域規劃，以落實地方層級的改革。結論部分將關鍵要點轉化為實務建議。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2725795",
-   "title": "Performance-measurement systems as actors and boundary objects: a sociomaterial perspective to the provision of prison services",
-   "abstract": "The paper explores the performance-measurement systems (PMSs) used in the provision of prison services (and their non-human agent role) to reflect on: the role PMSs play in inter-organisational relationships; the boundary objects that connect human and non-human actors across inter-organisational levels; and what affordances such connections generate. The study focuses on the English prison sector, drawing on document analysis and interviews. The findings show that PMSs represent both active non-human agents and boundary objects. The positioning of the actors involved can be seen as a second-order boundary object. Moreover, PMSs can generate affordances that go beyond the initially-intended purposes.",
-   "authors": [
-    "Noel Hyndman",
-    "Mariannunziata Liguori"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2725795",
-   "date": "2026-09-07",
-   "first_seen": "2026-09-07",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "本文探討應用於監獄服務提供中的績效衡量系統（PMSs）及其非人類代理人角色，旨在反思：績效衡量系統在組織間關係中的作用；連結跨組織層級的人類與非人類行動者的邊界客體；以及這些連結所產生的「可供性」。本研究聚焦於英國監獄部門，透過文件分析與訪談進行資料蒐集。研究結果顯示，績效衡量系統既是活躍的非人類代理人，也是邊界客體。相關行動者的定位可被視為一種二階邊界客體。此外，績效衡量系統所產生的「可供性」可能超越其最初預期目的。"
-  },
-  {
-   "doi": "10.1111/padm.70093",
-   "title": "Policy Entrepreneurs and Policy Change When Politicians Are Absent: The Inclusion of Autistic Individuals in Armed Forces",
-   "abstract": "How do policy entrepreneurs change policy when politicians are not directly involved in the process? While public policy scholars have examined the conditions under which politicians refrain from direct engagement in policy design, they have paid less attention to the strategies policy entrepreneurs employ in the absence of political actors. Drawing on textual analysis and 30 in‐depth interviews with members of the “Roim Rachok” (“Looking Ahead”) program, which facilitates the inclusion of individuals on the autism spectrum in the Israel Defense Forces as a case study, we addressed this lacuna by exploring how policy entrepreneurs independently advance policy change. The findings suggest that the policy entrepreneurs operated through institutionalized collaborative networks. They also leveraged Israel's security challenges as a structured framework for promoting their new policy. In addition, they created an organizational infrastructure. Finally, they focused on establishing trust with the security organizations with whom they collaborated.",
-   "authors": [
-    "Ben Kizel",
-    "Nissim Cohen"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70093",
-   "date": "2026-09-07",
-   "first_seen": "2026-09-07",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "當政治人物未直接參與政策過程時，政策創業家如何改變政策？儘管公共政策學者已探討政治人物避免直接參與政策設計的條件，但對於在政治行動者缺席時，政策創業家所採用的策略卻較少著墨。本研究以「Roim Rachok」（「展望未來」）計畫為案例，該計畫旨在促進自閉症類群人士納入以色列國防軍。透過文本分析以及對該計畫成員進行30份深度訪談，我們藉由探討政策創業家如何獨立推動政策變革，以彌補此一學術空白。研究結果顯示，政策創業家透過制度化的協作網絡進行運作。他們也善用以色列的安全挑戰作為一個結構化的框架，以推動他們的新政策。此外，他們創建了組織基礎設施。最後，他們致力於與其合作的安全組織建立信任。"
   },
   {
    "doi": "10.1080/14719037.2026.2725793",
@@ -3379,6 +3327,22 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "問責"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2772903",
+   "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+   "abstract": "",
+   "authors": [
+    "Laura Porta",
+    "Michela Arnaboldi"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2772903",
+   "date": "2026-12-06",
+   "first_seen": "2026-12-07",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
   }
  ]
 }
