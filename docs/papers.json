@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:55:50+00:00",
+ "updated": "2026-12-08T07:20:33+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -276,28 +276,6 @@
     "conjoint"
    ],
    "abstract_zh": "隨著政府在公共服務中部署人工智慧（AI）聊天機器人，共融性已成為一個核心關切，然而，哪些設計特徵會影響使用者偏好仍不明確。我們將人機互動介面中的共融性，概念化為文化、功能和認知三個維度。一項針對中國廣東省1,250名受訪者的聯合分析實驗，探討了這些特徵如何影響民眾使用政府聊天機器人的意願。結果顯示，認知共融性（即解釋性輸出）能持續提升偏好；文化共融性則有條件地發揮作用，主要是在設計能反映公民的語言認同（linguistic identity）時；而功能共融性則效果有限。本研究從組織層面的安排轉向公民與政府的互動，對人工智慧治理、數位共融以及共融的公共服務遞送等研究領域有所貢獻。"
-  },
-  {
-   "doi": "10.1111/padm.70090",
-   "title": "How Artificial Intelligence Facilitates Collaborative Governance? Research on Mechanisms and Multi‐Dimensional Effects Based on Triple Entities",
-   "abstract": "Collaborative governance is becoming a practical imperative. At the same time, resolving complex public affairs could offer opportunities to overcome bottlenecks, while Artificial Intelligence (AI) could help. This study draws on polycentric governance theory and multilayer network theory to explain why collaborative governance could occur and how it could be influenced by AI, respectively. Mathematical deductions from both micro and macro perspectives are employed to reinforce this theoretical viewpoint. Using Chinese cities as a case study, the impact of AI on collaborative governance has been tested in practice, supported by benchmark regression and subsequent tests for endogeneity and robustness. Mechanism tests demonstrate AI's functions by advancing digital government, lifting corporate transparency, and improving public knowledge. Moreover, econometric evidence from difference‐in‐differences, threshold regressions, and spatial econometric models robustly addresses concerns about AI. This study offers a quantifiable multi‐stakeholder governance framework and actionable policy insights for China and the Global South.",
-   "authors": [
-    "Zhuocheng Lu",
-    "Fei Fan",
-    "Zhennan Yang",
-    "Song Wang"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70090",
-   "date": "2026-09-08",
-   "first_seen": "2026-09-08",
-   "score": 35.0,
-   "matched": [
-    "artificial intelligence",
-    "ai",
-    "transparency"
-   ],
-   "abstract_zh": "協同治理正日益成為實務上的必要。同時，解決複雜的公共事務可提供克服瓶頸的機會，而人工智慧（AI）則能提供協助。本研究借鑒多中心治理理論與多層次網絡理論，分別解釋協同治理為何會發生以及其如何受AI影響。本研究運用從微觀與宏觀兩個視角進行的數學推導，以強化此一理論觀點。本研究以中國城市為案例，在實踐中檢驗了AI對協同治理的影響，並輔以基準迴歸以及後續的內生性與穩健性檢定。機制檢定闡明了AI透過推動數位政府、提升企業透明度以及增進公眾知識來發揮其功能。此外，來自雙重差分、門檻迴歸與空間計量經濟模型的計量經濟學證據，有力地解決了對AI的疑慮。本研究為中國與全球南方提供了可量化的多方利害關係人治理框架以及具實用價值的政策啟示。"
   },
   {
    "doi": "10.1111/padm.70079",
@@ -1168,6 +1146,28 @@
    "abstract_zh": "儘管對行政負擔的研究主要關注於服務對象的經驗，但這些負擔對公共行政機關的員工而言亦相當重要。本研究探討負擔如何形塑公部門員工的經驗，尤其著重於他們如何感知行政負擔與績效之間的關係。本研究運用針對21,301名公部門醫護專業人員的選擇實驗，估計內嵌於工作程序中的不同成本，對於特定工作情境下感知績效的相對因果影響。心理成本對感知績效產生最強的因果影響，其中，壓力大的程序具有最大的負面影響，其次是削弱自主性的程序。學習成本（源於複雜或令人困惑的程序）和遵循成本（源於耗時或費力的任務）也會導致較低的感知績效，儘管影響程度較輕。異質性效應顯示，行政負擔對績效的負面影響對於醫師、五十歲以下的專業人員以及男性專業人員而言較大，而對於護理師而言則較小。"
   },
   {
+   "doi": "10.1111/padm.70101",
+   "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+   "abstract": "This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and leads citizens to attach more blame to the government for its original contracting decision. These findings extend blame avoidance theory by revealing how blame‐shifting tactics in authoritarian public service governance can produce counterintuitive legitimacy outcomes.",
+   "authors": [
+    "Binzizi Dong",
+    "Richard M. Walker",
+    "Dongshu Liu"
+   ],
+   "journal": "Public Administration",
+   "url": "https://doi.org/10.1111/padm.70101",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 14.0,
+   "matched": [
+    "trust in government",
+    "citizen trust",
+    "causal",
+    "survey experiment"
+   ],
+   "abstract_zh": "本研究透過探討在威權治理脈絡下，部署承包商作為公共服務傳遞中的制度代罪羔羊所帶來的矛盾後果，推進了責任規避理論（blame avoidance theory）。本研究採用序列混合方法（sequential mixed methods approach），交叉驗證了從社群媒體言論之計算文本分析（$n = 12,035$ 則貼文）、檢驗危機與常規醫療情境下因果機制的兩項全國具代表性調查實驗（$n = 1,200$；$n = 2,080$），以及透過大規模計算驗證（$n = 96,037$ 則貼文）所得之證據。研究結果顯示，儘管外包策略成功轉移了責任，但它同時也削弱了公民對政府及整體政治體系的信任。此外，重複部署表現不佳的承包商會降低責任轉移的效果，並導致公民將更多責任歸咎於政府最初的外包決策。這些發現揭示了威權公共服務治理中的責任轉移策略如何產生反直覺的合法性結果，從而拓展了責任規避理論。"
+  },
+  {
    "doi": "10.1111/puar.70225",
    "title": "Is Public Sector a Better Place for Moms to Work? Exploring Sector Difference in Child Penalties on Women",
    "abstract": "With commonly stabler and more flexible working environment, is public sector a better place for moms to work? Theorizing child penalties from sector difference perspective, we argue that childbirth may cause less gender gaps in unemployment and earnings but greater gender disparities in working time commitments in the public sector since job stability and family‐friendliness may form gender norms that depreciate women's work in the public sector. We test our hypotheses by employing event study designs using data from China Family Panel Studies (2010–2022). We found that women public employees experienced smaller child penalties in unemployment and earnings while greater child penalties in working hours than private counterparts, which can be explained by greater family responsibilities and spousal depreciation of women's jobs after childbirth. This paper advances theories of gender equity in public administration by proposing distinct child penalties in the public sector that challenges conventional beliefs.",
@@ -1658,23 +1658,6 @@
     "discretion"
    ],
    "abstract_zh": "公民參與被廣泛認可為民主治理的重要環節，然而實證研究往往根據所採用的方法來評估參與，而非其在行政程序中被組織的制度結構。本研究基於對289個接受聯邦區塊補助金的地方行政區的分析，將參與視為一種結構化的行政實踐，而非僅僅是各種參與方法的集合。透過對「綜合計畫」的歸納分析，本研究發展出四種參與結構的類型學：「最低限度合規」、「結構化諮詢」、「制度化諮詢」和「嵌入式參與」。"
-  },
-  {
-   "doi": "10.1093/jopart/muag028",
-   "title": "A model of agency behavior in participatory budgeting: a resource dependence perspective",
-   "abstract": "Based on resource dependence theory, this article theorizes why government agencies adopt citizen proposals in participatory budgeting (PB). Agencies depend on the executive budget office and the legislature for budget approval, which makes them face uncertainty in securing budgets from these political principals. In this context, agencies can adopt citizen proposals to present their requests as reflecting citizen demands, thereby increasing the probability of approval. Building on this logic, this study argues that the greater the uncertainty agencies face in their dependencies on principals, the more likely they are to depend on proposals. This argument is tested using multilevel mixed-effects logistic regression based on citizen proposals (N = 3,609) submitted through Korea’s national PB initiative from 2020 through 2023. The results show that agencies with less financial support from the legislature or those with smaller budgets are more likely to adopt proposals, as they face greater uncertainty due to unstable budgetary flows or fewer response options to manage resource instability. Agencies are also more likely to adopt proposals when they previously secured greater funding through proposal adoption, but this effect weakens for larger-budget agencies or those receiving greater legislative support. These findings emphasize the strategic nature of proposal adoption and the role of resource dependence in agency responses to proposals.",
-   "authors": [
-    "Seunghyun Kim"
-   ],
-   "journal": "Journal of Public Administration Research and Theory",
-   "url": "https://doi.org/10.1093/jopart/muag028",
-   "date": "2026-09-06",
-   "first_seen": "2026-09-08",
-   "score": 4.0,
-   "matched": [
-    "legislative"
-   ],
-   "abstract_zh": "本文基於資源依賴理論，探討政府機關在參與式預算中採納公民提案的原因。機關仰賴行政預算機關與立法機關核准預算，這使其在從這些政治上級機關取得預算時面臨不確定性。在此背景下，機關可採納公民提案，將其請求呈現為反映公民需求，從而增加預算核准的可能性。基於此邏輯，本研究主張機關在對上級機關的依賴中面臨的不確定性越大，其越可能仰賴公民提案。\n\n本研究利用多層次混合效應邏輯迴歸，檢驗此論點，資料來源為2020年至2023年間透過韓國國家參與式預算倡議提交的公民提案（N = 3,609）。結果顯示，從立法機關獲得較少經費支持或預算規模較小的機關，更可能採納提案，因為其預算流動不穩定，或管理資源不穩定性的回應選項較少，因而面臨更大的不確定性。機關若先前透過採納提案獲得更多經費，也更可能採納提案，但此效應對於預算規模較大的機關或獲得較多立法機關支持的機關而言會減弱。這些發現強調了提案採納的策略性，以及資源依賴在機關回應提案中的作用。"
   },
   {
    "doi": "10.1080/14719037.2026.2729794",
@@ -2304,19 +2287,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.1111/puar.70229",
-   "title": "Issue Information",
-   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70229",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
-  },
-  {
    "doi": "10.1111/puar.70228",
    "title": "American Society for Public Administration Code of Ethics",
    "abstract": "",
@@ -2328,6 +2298,19 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": ""
+  },
+  {
+   "doi": "10.1111/puar.70229",
+   "title": "Issue Information",
+   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
+   "authors": [],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70229",
+   "date": "2026-11-09",
+   "first_seen": "2026-11-10",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
   },
   {
    "doi": "10.1093/jopart/muag034",
@@ -2412,43 +2395,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "丹麥三方協議為基於共同創造（cocreated）政策制定的成功農業改革樹立了深具啟發性的典範。當前世界各國政府在推動轉型至永續農業的改革時，儘管面臨利益團體的反對，往往難以成局與落實，丹麥的經驗則提供了突破口。為了促進跨國借鏡，本文描述了丹麥三方協議的背景、過程與成果，以及在地方層級落實該國家政策協議的初期努力。本研究基於質性案例研究，並運用第一手知識，指出了支持此一協作策略的關鍵情境與制度設計條件；該策略納入了相關且受影響的行動者參與談判，從而促進知識共享、相互學習與妥協方案的形成。一項重要的發現是，國家層級的協作式政策制定能夠驅動志願性區域規劃，以落實地方層級的改革。結論部分將關鍵要點轉化為實務建議。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2725793",
-   "title": "When tasks feel unjustified: effects of illegitimate tasks on public servants’ citizen-oriented boundary-spanning behaviours",
-   "abstract": "",
-   "authors": [
-    "Nhung Nguyen",
-    "Luu Trong Tuan",
-    "Diep Nguyen",
-    "Dinh Cong Khai",
-    "Tuyen Nguyen"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2725793",
-   "date": "2026-09-08",
-   "first_seen": "2026-09-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1111/padm.70088",
-   "title": "Strategies for Public Administration Research: Insights From the Scholarship of Christopher Hood",
-   "abstract": "In an era of time constraints and publication pressures, scholars risk becoming entrenched in familiar approaches. Christopher Hood's public administration scholarship reminds us that excellence often arises from a broad exploration of ideas. This paper identifies three core elements of Hood's research practice. First, a deep skepticism toward dominant narratives, which often revealed hidden complexities. Second, careful selection of temporal frames: this often meant adopting remarkably long time‐horizons to reveal patterns in administrative and policy reform. Third, genuine interdisciplinarity. While firmly rooted in public administration, Hood drew on concepts, evidence, and methods from a wide range of disciplines. Analyzing how these three elements interacted in Hood's work, the paper reflects on how adopting aspects of his approach can help scholars produce work of lasting value. Hood's legacy is therefore not only a record of past achievement but also a practical guide to navigating the contemporary academic environment.",
-   "authors": [
-    "Ruth Dixon",
-    "Rozana Himaz",
-    "Maia King",
-    "Barbara Maria Piotrowska"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70088",
-   "date": "2026-09-08",
-   "first_seen": "2026-09-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "在時間限制與出版壓力日益嚴峻的時代，學者容易固守既有方法。克里斯多福·胡德 (Christopher Hood) 的公共行政學術研究提醒我們，卓越往往源於對思想的廣泛探索。本文指出胡德研究實踐的三個核心要素。首先，他對主流論述抱持深刻懷疑，這往往揭示了隱藏的複雜性。其次，他精心選擇時間視角：這通常代表他會採納極長的時間尺度，以揭露行政與政策改革中的規律。第三，真正的跨學科性。儘管他深耕公共行政領域，胡德仍從廣泛的學科中汲取概念、證據和方法。本文分析了這三個要素在胡德研究中的互動方式，並反思了採納其部分方法如何能幫助學者產出具有持久價值的作品。因此，胡德的遺產不僅是過去成就的記錄，更是一個應對當代學術環境的實用指南。"
   },
   {
    "doi": "10.1080/14719037.2026.2731444",
@@ -3331,7 +3277,7 @@
   {
    "doi": "10.1080/14719037.2026.2772903",
    "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
-   "abstract": "",
+   "abstract": "Public organizations are increasingly committed to help transform society and create long-term public value through their strategic work. Research and innovation (R&I), as a prime example of strategic activity, is gaining prominence in these organizations as a key function extending beyond traditional mandates. R&I is broadly considered beneficial, but its distance, uncertain outcomes and long-time horizons make it particularly dependent on legitimation. While previous perspectives highlight how R&I legitimation can be achieved externally, this paper explores how R&I is legitimated internally in a public organization operating in the field of welfare and social security. Building on a discursive understanding of legitimation as a process that is both dynamic and negotiated, our study shows how discursive strategies unfold over time and have effects on organizational alignment and coordination.",
    "authors": [
     "Laura Porta",
     "Michela Arnaboldi"
@@ -3342,7 +3288,7 @@
    "first_seen": "2026-12-07",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "公共組織日益致力於透過其策略性工作來協助轉型社會並創造長期的公共價值。研究與創新（R&I）作為策略活動的典型範例，在這些組織中日益受到重視，成為一項超越傳統職責的關鍵功能。研究與創新被普遍認為是有益的，但由於其具前瞻性、結果的不確定性以及較長的時程，使其特別依賴合法化（legitimation）。先前的觀點多著重於如何自外部達成研究與創新的合法化，本文則探討在一個運作於福利與社會安全領域的公共組織中，研究與創新如何在內部獲得合法化。本研究基於對合法化作為一個動態且經協商之過程的話語理解（discursive understanding），展示了話語策略如何隨時間展開，並對組織的一致性與協調產生影響。"
   }
  ]
 }
