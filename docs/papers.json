@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:20:33+00:00",
+ "updated": "2026-12-09T06:15:27+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -1660,26 +1660,6 @@
    "abstract_zh": "公民參與被廣泛認可為民主治理的重要環節，然而實證研究往往根據所採用的方法來評估參與，而非其在行政程序中被組織的制度結構。本研究基於對289個接受聯邦區塊補助金的地方行政區的分析，將參與視為一種結構化的行政實踐，而非僅僅是各種參與方法的集合。透過對「綜合計畫」的歸納分析，本研究發展出四種參與結構的類型學：「最低限度合規」、「結構化諮詢」、「制度化諮詢」和「嵌入式參與」。"
   },
   {
-   "doi": "10.1080/14719037.2026.2729794",
-   "title": "A fish rots from the head down: unpacking the trickle-down effect of leaders’ unethical pro-organizational behaviour (UPB) in the Chinese public sector",
-   "abstract": "",
-   "authors": [
-    "Cheng Chen",
-    "Shuwei Zhang",
-    "Peng Wen",
-    "Yiting Zhang"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2729794",
-   "date": "2026-09-09",
-   "first_seen": "2026-09-09",
-   "score": 4.0,
-   "matched": [
-    "unethical"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1080/10967494.2026.2710326",
    "title": "Differentiating distributed leadership: introducing distributed professional development leadership and its motivational consequences",
    "abstract": "Traditional hierarchical approaches to governing and leading public professionals have not always proven successful, and integrative and hybrid perspectives on professionalism are therefore receiving increasing attention. This study integrates professional development leadership (PDL) and distributed leadership (DL) theory and introduces the concept of distributed professional development leadership (D-PDL). D-PDL implies that employees without formal leadership responsibilities are engaged in core PDL activities focused on facilitating and realizing a shared understanding of professionalism within the scope of organizational goals. The study theorizes that professionals’ engagement in D-PDL leads to more autonomous motivation than engagement in generic DL, which covers a broad range of leadership activities that are disconnected from the professional core task. Survey data from approximately 2,400 Danish medical doctors support the theoretical framework and show that doctors’ engagement in D-PDL is associated with more intrinsic motivation and public service motivation, whereas their engagement in generic DL is primarily associated with extrinsic motivation. The study emphasizes the relevance of moving PDL beyond a leader-centric concept and of distinguishing between different types of DL activities.",
@@ -2274,6 +2254,19 @@
    "abstract_zh": "英格蘭內戰時期政治論述中所使用的政治虛構，至今仍對當代公共政策與公共行政具有重要意義。主流公共行政論述過於頻繁地採用於此時期興起的單一且無限主權在民的虛構，使得公共行政在應對當代民粹政府的威權衝動時，顯得準備不足。為應對這些威權衝動，公共行政論述所需要的，並非傳統上主導本領域甚鉅的行政中立倫理，而是憲政主義倫理，此倫理借鑒了英格蘭平等派在英格蘭內戰時期，以及隨後由美國憲法制定者所闡述的個人虛構。"
   },
   {
+   "doi": "10.1111/puar.70229",
+   "title": "Issue Information",
+   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
+   "authors": [],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70229",
+   "date": "2026-11-09",
+   "first_seen": "2026-11-10",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
+  },
+  {
    "doi": "10.1111/puar.70227",
    "title": "Celebrating 86 Years",
    "abstract": "",
@@ -2298,19 +2291,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": ""
-  },
-  {
-   "doi": "10.1111/puar.70229",
-   "title": "Issue Information",
-   "abstract": "The American Society for Public Administration (ASPA) is a nonpartisan organization of more than 9,000 scholars, administrators, public managers, and students in the United States, and abroad.ASPA is committed to the advancement of excellence in",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70229",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "美國公共行政學會 (ASPA) 是一個無黨派組織，擁有超過九千名來自美國及海外的學者、行政人員、公共管理者及學生。ASPA 致力於促進卓越的發展，在"
   },
   {
    "doi": "10.1093/jopart/muag034",
@@ -2395,25 +2375,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "丹麥三方協議為基於共同創造（cocreated）政策制定的成功農業改革樹立了深具啟發性的典範。當前世界各國政府在推動轉型至永續農業的改革時，儘管面臨利益團體的反對，往往難以成局與落實，丹麥的經驗則提供了突破口。為了促進跨國借鏡，本文描述了丹麥三方協議的背景、過程與成果，以及在地方層級落實該國家政策協議的初期努力。本研究基於質性案例研究，並運用第一手知識，指出了支持此一協作策略的關鍵情境與制度設計條件；該策略納入了相關且受影響的行動者參與談判，從而促進知識共享、相互學習與妥協方案的形成。一項重要的發現是，國家層級的協作式政策制定能夠驅動志願性區域規劃，以落實地方層級的改革。結論部分將關鍵要點轉化為實務建議。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2731444",
-   "title": "Unlocking the transformative potential of design: reflections from practice on navigating barriers to designing for societal transformation",
-   "abstract": "Design is increasingly recognized as a promising approach to foster societal transformation, yet its transformative potential is rarely realized. Empirical guidance on how to unlock this potential remains limited. To address this gap, we first conceptualize design for societal transformation as operating across three levels of design activity – i.e. design within context, designing context, and design of context – in mutually reinforcing ways to enable broad, deep, and lasting change. Using this lens, we then examine three cases from our own design practice to identify (1) key barriers constraining design’s transformative potential, and (2) main strategies that can be employed to navigate them. Our analysis reveals that barriers interrelate across the three levels of design activity, and that design’s inherent transformative qualities can be leveraged to navigate them. Together, these insights suggest that design can function as a mode of transformative governance that operates through a small wins logic.",
-   "authors": [
-    "Geert Brinkman",
-    "Arwin van Buuren",
-    "Suzan Christiaanse",
-    "Irene Fierloos",
-    "Wiesje Korf"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2731444",
-   "date": "2026-09-09",
-   "first_seen": "2026-09-09",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "設計逐漸被視為促進社會轉型的一種有潛力的方法，然而其轉型潛力卻鮮少被實現。關於如何釋放此潛力的實證指引仍然有限。為彌補此一不足，我們首先將社會轉型設計概念化為涵蓋三個設計活動層次——亦即「情境內設計」、「設計情境」與「情境本體設計」——並以相互強化之方式運作，以促成廣泛、深入且持久的變革。透過此一視角，我們接著檢視了三個源自我們自身設計實踐的案例，以識別 (1) 限制設計轉型潛力的關鍵障礙，以及 (2) 可用於應對這些障礙的主要策略。我們的分析顯示，障礙在三個設計活動層次之間相互關聯，且設計本身固有的轉型特質可被運用來克服這些障礙。綜合這些見解，我們認為設計能發揮轉型治理模式的功能，並遵循「小勝利邏輯」運作。"
   },
   {
    "doi": "10.1111/padm.70089",
@@ -3289,6 +3250,39 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "公共組織日益致力於透過其策略性工作來協助轉型社會並創造長期的公共價值。研究與創新（R&I）作為策略活動的典型範例，在這些組織中日益受到重視，成為一項超越傳統職責的關鍵功能。研究與創新被普遍認為是有益的，但由於其具前瞻性、結果的不確定性以及較長的時程，使其特別依賴合法化（legitimation）。先前的觀點多著重於如何自外部達成研究與創新的合法化，本文則探討在一個運作於福利與社會安全領域的公共組織中，研究與創新如何在內部獲得合法化。本研究基於對合法化作為一個動態且經協商之過程的話語理解（discursive understanding），展示了話語策略如何隨時間展開，並對組織的一致性與協調產生影響。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2771991",
+   "title": "Shared leadership and innovation performance in public sector intrapreneurial projects: evidence from a Brazilian Development Bank",
+   "abstract": "",
+   "authors": [
+    "Flavia Cavazotte",
+    "Tereza Xavier"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2771991",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/14719037.2026.2776081",
+   "title": "Key performance indicators for municipal management: Israel as a case study",
+   "abstract": "",
+   "authors": [
+    "Yaniv Reingewertz",
+    "Alexander Zablotsky",
+    "Adi Arad"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2776081",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
   }
  ]
 }
