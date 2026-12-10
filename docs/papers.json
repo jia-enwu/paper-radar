@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:15:27+00:00",
+ "updated": "2026-12-10T10:02:36+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -392,6 +392,27 @@
     "psm"
    ],
    "abstract_zh": "公職服務動機 (PSM) 被廣泛認為是正向結果的預測因子，然而對於如何刻意培養它卻知之甚少。本研究借鑒資源保存理論 (COR)，探討公部門訓練中融入道德典範的接觸，是否以及如何提升公職服務動機 (PSM)。採用結合回憶實驗與實地調查的多重方法設計，我們發現接觸不尋常的道德典範會引發道德昇華，其作用是補充心理資源，進而強化公務員的 PSM。此外，此中介機制受到認知負荷的調節，使得經歷較大認知需求的公務員能從道德昇華中獲得更強的動機效益。透過將道德昇華識別為一種心理資源機制，並將認知負荷識別為邊界條件，本研究開啟了 PSM 發展的「黑盒子」。本研究強調訓練如何能作為一個制度性平台，用於傳遞特定的道德內容，以培養並維持公務員的服務動機。"
+  },
+  {
+   "doi": "10.1111/padm.70100",
+   "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+   "abstract": "Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community responsibility, political trust, and sense of community. These findings provide new insights into the underlying theories of PSM, trickle effects, and bureaucrat–citizen interactions.",
+   "authors": [
+    "Pucheng Lan",
+    "Yahua Wang",
+    "Quanfeng Shu"
+   ],
+   "journal": "Public Administration",
+   "url": "https://doi.org/10.1111/padm.70100",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "score": 29.0,
+   "matched": [
+    "bureaucra",
+    "public service motivation",
+    "psm"
+   ],
+   "abstract_zh": "公共行政研究已確立組織內部存在公共服務動機（PSM）的向下滲漏效應（trickle‐down effects），然而對於PSM是否能延伸至組織邊界之外以影響外部利害關係人（即向外滲漏效應，trickle‐out effects），所知仍屬有限。為填補此一研究空白，本研究透過檢視第一線官僚的PSM是否能塑造公民的親社會行為，建構了一個PSM的向外滲漏模型。基於對中國465名第一線官僚與6,884名公民的大規模配對調查，我們發現第一線官僚的PSM與公民的親社會行為呈正向相關，從而為PSM的向外滲漏效應提供了實證支持。此外，此效應透過三種理論機制（即學習、互惠與認同）發揮作用，社區責任感、政治信任感與社區歸屬感的中介角色即證明瞭這一點。這些發現為PSM、滲漏效應以及官僚與公民互動的底層理論提供了新的見解。"
   },
   {
    "doi": "10.1093/jopart/muag024",
@@ -1438,26 +1459,6 @@
    "abstract_zh": "2018年，佛羅里達州議會通過了第7026號參議院法案——「教練亞倫·費斯守衛計畫」（Coach Aaron Feis Guardian Program），作為《馬喬麗·斯通曼·道格拉斯高中公共安全法》（Marjory Stoneman Douglas High School Public Safety Act）的一部分。該計畫創設了一類全新的武裝人員即「守衛」（Guardians），從而允許學校及非學校人員在校園內攜帶槍械。該法案還要求佛羅里達州的學區增加校園內武裝人員的駐點，並賦予學區自主權，以決定是雇用更多學校資源警官（SRO）、採納守衛計畫，抑或是兩者並行。我們檢視了學區委員會的決策如何影響其轄區內的少年司法結果。具體而言，我們分析了佛羅里達州67個學區中所有青少年（以及不同社會群體青少年）的逮捕與起訴情況。雙差分模型（Difference-in-differences）的結果顯示，採納守衛計畫的學區，其青少年被逮捕與起訴的數量有所減少，對所有青少年皆然，且在非裔青少年中尤為顯著。在研究期間，依賴學校資源警官的學區在青少年逮捕與起訴方面則未顯示出明顯差異。我們的研究結果表明，學區若透過部署不具備逮捕權力的武裝人員來滿足安全要求，有助於減少導致「從學校到監獄管道」（school-to-prison pipeline）的現象。"
   },
   {
-   "doi": "10.1111/puar.70186",
-   "title": "Restoring the Deformed Administrative State? Bureaucratic Repair After Illiberal Rule",
-   "abstract": "While scholarship has documented how populist and authoritarian‐leaning executives deform bureaucratic institutions, post‐illiberal reconstruction has only begun to receive attention. This paper develops an exploratory framework distinguishing four repair strategies (neutralizing, rectifying, balancing, and democratic hardening) and two repair modes (formal‐institutional and normative‐capacity repair). Applying the heuristic to Poland, Brazil, and Hungary, we posit that the selection and limits of repair strategies follow the gap between the depth of illiberal entrenchment and the legal‐political capacity of successor governments to overcome veto players and enact rectifying reforms. Within the periods observed, formal‐institutional repair has outpaced the reconstruction of professional norms, expertise, and trust, and repair has produced layered administrative orders in which illiberal‐era instruments partly persist and thus remain available to future governments. Administrative repair is thus structurally asymmetric. Democratic successors can rebuild the administrative state, but they are unlikely to restore it to the status quo ante.",
-   "authors": [
-    "Michael W. Bauer",
-    "Daniel Kovarek",
-    "Bárbara Motta",
-    "Andrzej Schultz"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70186",
-   "date": "2026-09-10",
-   "first_seen": "2026-09-10",
-   "score": 8.0,
-   "matched": [
-    "bureaucra"
-   ],
-   "abstract_zh": "儘管學術研究已記錄民粹主義和威權傾向的行政首長如何扭曲官僚機構，但非自由主義後的重建才剛開始受到關注。本文提出一個探索性框架，區分四種修復策略（中和化、糾正化、平衡化和民主強化）以及兩種修復模式（形式制度性修復和規範能力修復）。將此啟發式方法應用於波蘭、巴西和匈牙利，我們主張修復策略的選擇與其限制，取決於非自由主義根深蒂固的程度，以及繼任政府克服否決者並實施糾正性改革的法律政治能力之間的落差。在所觀察的時期內，形式制度性修復已超越專業規範、專業知識和信任的重建；修復也產生了分層的行政秩序，其中非自由主義時期的工具部分持續存在，並因此仍可供未來政府使用。行政修復因此具有結構上的不對稱性。民主繼任者可以重建行政國家，但不太可能將其恢復到原狀。"
-  },
-  {
    "doi": "10.1080/14719037.2026.2738179",
    "title": "Does level of government and messaging influence public evacuations? Examining public compliance and agency trust",
    "abstract": "Extreme weather events are increasing globally, yet research on how public leadership messaging and the level of government delivering crisis communications influence public compliance and institutional trust remains limited. Drawing on public leadership theory and federalism research, we employ a 2 × 3 survey experiment embedded in the 2023 US Cooperative Election Study (N = 409) to examine how messaging style (authoritarian versus democratic) and the level of government agency (federal, state, or local) influence evacuation intent and agency trust. We find that messaging from the Federal Emergency Management Agency (FEMA) increases evacuation intent, despite local governments being legally responsible for issuing evacuation orders. Democratic, or collective, messaging is associated with greater trust in agency. However, trust is more strongly associated with pre-existing individual orientations, public service motivation, and political ideology, than with one-time communication cues. Findings have implications for crisis communication strategy, public leadership, and intergovernmental coordination in emergency management.",
@@ -1825,19 +1826,24 @@
    "abstract_zh": "災害管理仰賴一支能夠在極端條件下維持基本服務的人力，然而，鮮少有研究探討人力資源管理（HRM）如何在長期危機期間支持這支人力。本研究借鑒永續人力資源管理理論，檢視前線災害管理專業人員（EMPs）在COVID-19疫情期間及之後的經驗。根據2021年至2024年間在美國12個州進行的87次訪談，研究結果揭示政府機關和大學普遍存在嚴重工作量、職業倦怠、工作與生活衝突、人力短缺以及人員流失等問題。人力資源管理實務側重於即時人力配置和服務連續性，而員工發展、福祉、薪酬和長期人力規劃在需求高峰期則較少受到關注。這些研究結果揭示了公共人力資源管理中的一個永續性悖論：組織可能在長期危機期間創造巨大的公共價值，卻同時耗竭了負責創造這些價值的人力。本研究將永續人力資源管理延伸至公共部門危機情境，並識別出維持災害管理人力永續性的人力資源管理策略。"
   },
   {
-   "doi": "10.1093/jopart/muag029",
-   "title": "Institutional conversion and digital transformation in local governments: a longitudinal analysis of trajectories",
-   "abstract": "This article asks a central question in digital government research: why do local governments operating under similar institutional conditions follow sharply different digital transformation trajectories over time? Drawing on theories of gradual institutional change, the study conceptualizes digital transformation not as a discrete adoption outcome, but as a process of institutional conversion through which technological capacity is translated into sustained digital service provision. Information governance is theorized as the key conditioning mechanism linking technological resources to durable organizational outcomes. The analysis combines longitudinal panel models, fixed-effects estimators, and trajectory-based clustering using a panel of all Brazilian municipalities (MUNIC/IBGE; N = 5,569) across seven waves between 2004 and 2024. Results show that increases in technological capacity are associated with subsequent gains in digital services, but these effects are gradual and conditional. Information governance significantly shapes how municipalities mobilize and stabilize technological resources over time, while interaction models reveal nonlinear and diminishing returns consistent with institutional coordination limits. Trajectory analyses identify four distinct patterns of digital transformation, ranging from “institutionalized pioneers” to “persistent stagnation,” demonstrating that digital development unfolds through path-dependent and institutionally anchored trajectories rather than through simple convergence. The article contributes to public administration research in three ways: provides rare longitudinal evidence on local digital transformation over two decades; integrates institutional change theory into digital government research by conceptualizing governance as a mechanism of institutional conversion; and advances a trajectory-based explanation of digital transformation that shifts attention from episodic technological adoption to cumulative institutional processes shaping long-run administrative performance.",
+   "doi": "10.1111/padm.70103",
+   "title": "Structured Diversification in Public Administration and Public Management: A Century of Topics, 1926–2025",
+   "abstract": "Scholarship on public administration has long treated widening interdisciplinarity as a possible sign of fragmentation. This article revisits that diagnosis using 89,994 articles from 48 journals published over a century. It decomposes diversity into variety, balance, and disparity, benchmarks semantic dispersion against a pooled‐embedding null model, and tests integration with mutual‐KNN and threshold‐percolation checks. Across the century, more topics become visible, attention is less concentrated, and articles occupy a wider semantic space. At the same time, the topic structure continues to contain a dominant connected backbone and a stable half‐percolation threshold. We describe this combination as structured diversification. The results suggest that topical differentiation and rising modularity do not, by themselves, establish structural disintegration. They also describe a field that absorbs new problems while keeping its links to recurring concerns of state capacity, accountability, service provision, and democratic control.",
    "authors": [
-    "Adalmir de Oliveira Gomes"
+    "Zheng Dai",
+    "Yi Zhang",
+    "Guoxian Bao",
+    "Yapeng Zhao"
    ],
-   "journal": "Journal of Public Administration Research and Theory",
-   "url": "https://doi.org/10.1093/jopart/muag029",
-   "date": "2026-09-09",
-   "first_seen": "2026-09-10",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "本文探討數位政府研究中的一個核心問題：為何在相似制度條件下運作的地方政府，其數位轉型軌跡會隨著時間推移而呈現顯著差異？本研究借鑒漸進式制度變革理論，將數位轉型概念化為一個制度轉化過程，而非單次的採納結果，此過程將技術能力轉化為持續的數位服務提供。資訊治理被視為連結技術資源與持久組織成果的關鍵條件機制。本分析結合縱向面板模型、固定效果估計量以及基於軌跡的聚類分析，使用2004年至2024年間七個波次的所有巴西市鎮（MUNIC/IBGE；N = 5,569）面板資料。結果顯示，技術能力的提升與隨後數位服務的增長相關，但這些影響是漸進且有條件的。資訊治理顯著影響市鎮如何隨著時間推移動員和穩定技術資源，而交互作用模型揭示了與制度協調限制一致的非線性且遞減的報酬。軌跡分析識別出四種不同的數位轉型模式，從「制度化先驅」到「持續停滯」不等，表明數位發展是透過路徑依賴且制度錨定的軌跡展開，而非簡單的趨同。本文從三個方面對公共行政研究做出貢獻：首先，提供了關於地方數位轉型跨越二十年的珍貴縱向證據；其次，透過將治理概念化為制度轉化機制，將制度變革理論整合到數位政府研究中；最後，提出一種基於軌跡的數位轉型解釋，將注意力從偶發的技術採納轉向塑造長期行政績效的累積性制度過程。"
+   "journal": "Public Administration",
+   "url": "https://doi.org/10.1111/padm.70103",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "score": 3.0,
+   "matched": [
+    "diversity"
+   ],
+   "abstract_zh": "公共行政學界長期以來將日益擴大的跨學科性視為學科可能走向破碎化的徵兆。本文利用跨越一個世紀、來自48份期刊的89,994篇文章，重新審視了這項診斷。本研究將多樣性分解為種類數（variety）、均衡度（balance）與差異度（disparity），以合併嵌入（pooled-embedding）虛擬模型作為語意離散度的基準，並透過互為k近鄰（mutual-KNN）與閾值滲透（threshold-percolation）檢驗來測試整合性。在這一個世紀中，更多的議題變得清晰可見，注意力較不集中，且文章占據了更廣闊的語意空間。與此同時，議題結構持續包含一個佔主導地位的相連主幹以及一個穩定的半滲透閾值。我們將這種結合描述為結構化多元化（structured diversification）。研究結果顯示，主題分化與日益增加的模組化本身並不構成結構性解體。這也描繪出這樣一個領域：它吸收了新的問題，同時保持了與國家能力、課責性、公共服務提供與民主控制等長遠關注之間的聯繫。"
   },
   {
    "doi": "10.1111/puar.70193",
@@ -2377,20 +2383,22 @@
    "abstract_zh": "丹麥三方協議為基於共同創造（cocreated）政策制定的成功農業改革樹立了深具啟發性的典範。當前世界各國政府在推動轉型至永續農業的改革時，儘管面臨利益團體的反對，往往難以成局與落實，丹麥的經驗則提供了突破口。為了促進跨國借鏡，本文描述了丹麥三方協議的背景、過程與成果，以及在地方層級落實該國家政策協議的初期努力。本研究基於質性案例研究，並運用第一手知識，指出了支持此一協作策略的關鍵情境與制度設計條件；該策略納入了相關且受影響的行動者參與談判，從而促進知識共享、相互學習與妥協方案的形成。一項重要的發現是，國家層級的協作式政策制定能夠驅動志願性區域規劃，以落實地方層級的改革。結論部分將關鍵要點轉化為實務建議。"
   },
   {
-   "doi": "10.1111/padm.70089",
-   "title": "How Were Governance Pathways Formed for Public Service Co‐Production? A Contingency Perspective",
-   "abstract": "This study addresses the under‐theorized formation of specific co‐production arrangements by exploring governance pathway formation. Using 76 community regeneration projects in Shanghai, we identify a parsimonious two‐level typology: State‐led co‐production (comprising sub‐type A: state as operator and sub‐type B: non‐state as operator ) and Citizen‐led co‐production (comprising sub‐type C: volunteers as operator and sub‐type D: users as operator ). Findings reveal pathway emergence is contingent upon configurations of providers' capabilities, citizen empowerment, political leadership, and public service characteristics, reflecting logics associated with Neo‐Weberian State, New Public Management, and New Public Governance paradigms. The study shifts focus from static lists to dynamic governance pathways by proposing a configurational contingency framework that explains how governance logics are activated by specific contextual conditions.",
+   "doi": "10.1080/14719037.2026.2771991",
+   "title": "Shared leadership and innovation performance in public sector intrapreneurial projects: evidence from a Brazilian Development Bank",
+   "abstract": "This article examines how shared leadership emerges within intrapreneurial teams and how it conditions innovation capacity in public sector organizations. The empirical setting is ideiaLab, an internal initiative at the Brazilian Development Bank (BNDES) designed to mobilize employee-driven innovation. Drawing on an in-depth case study combining semi-structured interviews with team members and documentary analysis, the study applies grounded theory to trace the development of distinct leadership configurations. The study advances a process framework connecting team motivation, relational bonding, and distributed expertise to distinct patterns of shared leadership, highlighting the enabling role of boundary-spanning practices and executive sponsorship in innovation outcomes fostered by the initiative. By clarifying the mechanisms linking shared leadership dynamics to organizational problem-solving capacity, the article contributes to theoretical debates on public sector innovation, leadership, and innovation governance, while informing the design of intrapreneurial initiatives within rule bound, hierarchical, and bureaucratic settings.",
    "authors": [
-    "Huanming Wang",
-    "Bing Ran"
+    "Flavia Cavazotte",
+    "Tereza Xavier"
    ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70089",
-   "date": "2026-09-09",
-   "first_seen": "2026-09-10",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "本研究旨在透過探索治理路徑的形成，處理特定協同生產安排在理論化方面的不足。本研究以上海76個社區再生計畫為研究對象，歸納出一個精簡的兩層次類型學：政府主導的協同生產（包含子類型A：政府作為執行者，以及子類型B：非政府作為執行者）與公民主導的協同生產（包含子類型C：志工作為執行者，以及子類型D：使用者作為執行者）。研究結果顯示，路徑的形成取決於提供者能力、公民賦權、政治領導和公共服務特性的配置，並反映了與新韋伯國家、新公共管理和新公共治理典範相關的邏輯。本研究透過提出一個配置權變架構，將焦點從靜態清單轉向動態治理路徑，該架構解釋了治理邏輯如何被特定的情境條件所啟動。"
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2771991",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "score": 2.0,
+   "matched": [
+    "bureaucra"
+   ],
+   "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
   },
   {
    "doi": "10.1080/10967494.2026.2711773",
@@ -3250,22 +3258,6 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "公共組織日益致力於透過其策略性工作來協助轉型社會並創造長期的公共價值。研究與創新（R&I）作為策略活動的典型範例，在這些組織中日益受到重視，成為一項超越傳統職責的關鍵功能。研究與創新被普遍認為是有益的，但由於其具前瞻性、結果的不確定性以及較長的時程，使其特別依賴合法化（legitimation）。先前的觀點多著重於如何自外部達成研究與創新的合法化，本文則探討在一個運作於福利與社會安全領域的公共組織中，研究與創新如何在內部獲得合法化。本研究基於對合法化作為一個動態且經協商之過程的話語理解（discursive understanding），展示了話語策略如何隨時間展開，並對組織的一致性與協調產生影響。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2771991",
-   "title": "Shared leadership and innovation performance in public sector intrapreneurial projects: evidence from a Brazilian Development Bank",
-   "abstract": "",
-   "authors": [
-    "Flavia Cavazotte",
-    "Tereza Xavier"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2771991",
-   "date": "2026-12-08",
-   "first_seen": "2026-12-09",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
   },
   {
    "doi": "10.1080/14719037.2026.2776081",
