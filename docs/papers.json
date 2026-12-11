@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:02:36+00:00",
+ "updated": "2026-12-11T11:13:38+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -278,27 +278,6 @@
    "abstract_zh": "隨著政府在公共服務中部署人工智慧（AI）聊天機器人，共融性已成為一個核心關切，然而，哪些設計特徵會影響使用者偏好仍不明確。我們將人機互動介面中的共融性，概念化為文化、功能和認知三個維度。一項針對中國廣東省1,250名受訪者的聯合分析實驗，探討了這些特徵如何影響民眾使用政府聊天機器人的意願。結果顯示，認知共融性（即解釋性輸出）能持續提升偏好；文化共融性則有條件地發揮作用，主要是在設計能反映公民的語言認同（linguistic identity）時；而功能共融性則效果有限。本研究從組織層面的安排轉向公民與政府的互動，對人工智慧治理、數位共融以及共融的公共服務遞送等研究領域有所貢獻。"
   },
   {
-   "doi": "10.1111/padm.70079",
-   "title": "A Public Values Framework for AI Governance: Evidence From US Federal AI Policymaking",
-   "abstract": "Governments at all levels are grappling with AI's implications for public administration. Because federal actions often establish the principles guiding wider governance efforts, this study asks how US federal AI policies reflect—or fail to reflect—core public values. Drawing on a dataset of US federal AI policies from 2020 to 2023, we systematically analyze the risks, harms, and governance strategies employed across government‐issued and enacted policy documents. Specifically, we analyze 120 discrete policy sections or subsections of federal laws and regulations, utilizing the parsing approach of the AI Governance and Regulatory Archive (AGORA), all of which regulate the operation of the government itself rather than private sector behavior. We develop a theoretical and empirical crosswalk linking AI‐related risks and harms to prominent public values. Results indicate that while values such as individual rights, the common good, and accountability are regularly invoked, additional guidance around public values like citizen engagement, workplace standards, and responsiveness may be necessary to prevent public value failure. The study further categorizes governance strategies in AI policy documents into regulatory, service‐based, and informational instruments, and finds that regulatory policies are most likely to engage with public values.",
-   "authors": [
-    "Ogadinma Enwereazu",
-    "Kaylyn Jackson Schiff",
-    "Tyler Girard",
-    "Alexander Wilhelm",
-    "Daniel S. Schiff"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70079",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 35.0,
-   "matched": [
-    "ai"
-   ],
-   "abstract_zh": "各級政府正努力應對人工智慧（AI）對公共行政的影響。由於聯邦行動常為更廣泛的治理工作確立指導原則，本研究旨在探討美國聯邦AI政策如何反映—或未能反映—核心公共價值。本研究基於2020年至2023年間的美國聯邦AI政策資料集，系統性分析了政府發布和實施的政策文件中所採用的風險、損害和治理策略。具體而言，我們運用AI治理與監管檔案庫（AGORA）的解析方法，分析了120個獨立的聯邦法律和法規政策條款或子條款，這些條款均規範政府自身的運作，而非私營部門的行為。我們建立了一個理論與實證的對應關係，將AI相關風險和損害與重要的公共價值連結起來。結果顯示，儘管個人權利、公共利益和問責制等價值觀經常被提及，但可能需要就公民參與、工作場所標準和回應性等公共價值提供額外指導，以防止公共價值失靈。本研究進一步將AI政策文件中的治理策略分為監管型、服務導向型和資訊型工具，並發現監管政策最有可能與公共價值產生關聯。"
-  },
-  {
    "doi": "10.1080/14719037.2026.2748381",
    "title": "One size does not fit all: management strategies to reduce turnover intention among public sector employees",
    "abstract": "Public sector organizations face persistent challenges in retaining a diverse workforce, as systemic barriers continue to shape the experiences of female and minority employees. This study examines how workplace practices – specifically, organizational justice, management support, and leadership representation – are associated with turnover intention in public sector agencies. Using survey data from 1,572 procurement professionals in the United States, we assess both overall effects and subgroup differences. Results show that management support is associated with turnover intention across all groups, and organizational justice is associated with lower turnover intention among female and minority employees. In contrast, diversity and representation alone do not reduce turnover intention and, in some cases, are associated with higher turnover intention among minority employees. These findings suggest that representation without fair and supportive organizational systems is insufficient for retention. The study offers practical recommendations for public managers and contributes to ongoing theoretical discourse in public administration and human resource management.",
@@ -490,26 +469,6 @@
     "discretion"
    ],
    "abstract_zh": "街頭層級的裁量權，在行政機關面對一個帶有殖民歷史印記的社會時，是如何運作的？本文根據對留尼旺（一個受奴役制度與殖民併入形塑的法國海外屬地）的38位第一線公務員的訪談，發展出「後殖民裁量權」的概念。位置裁量權關乎誰的權威被預設，以及誰的權威必須被確立。語言裁量權決定了互動以何種語言進行，並藉此影響機構所能獲取的資訊。轉譯裁量權則恢復了行政類別所蘊含，但未隨規則一同轉移的假設。這些形式之所以屬於後殖民，是因為該場域本身是透過殖民國家建構而成的。本文主張，裁量權的某些條件是歷史繼承而來的，而非由組織所產生的。"
-  },
-  {
-   "doi": "10.1111/padm.70092",
-   "title": "Responsible Algorithmization in the Public Sector: A “Natural Perspective” Based on Ethnographic Research in Regulation, Policing, and Healthcare",
-   "abstract": "Responsible algorithmization refers to the use of algorithms in the public sector while safeguarding public values. Approaches to responsible algorithmization suggested by the EU, OECD, and others depart from a rational perspective and highlight formal structures and procedures. This paper complements this perspective by adding a “natural perspective,” which emphasizes sense‐making and actual practices. This natural perspective is used for a set of ethnographic studies of algorithmization in three domains in the Netherlands: regulation, policing, and healthcare. Our findings show that algorithmization of government organizations is an emergent, political, open, and fragmented process, rather than, as assumed by rational approaches to responsible algorithmization, pre‐structured, neutral, closed, and simple. This means that rational approaches fall short of providing a comprehensive basis for establishing responsible algorithmization. We conclude that not only passive responsibility but also active responsibility for algorithmization in the public sector needs to be addressed to safeguard public values.",
-   "authors": [
-    "Albert Meijer",
-    "Lukas Lorenz",
-    "Isabelle Donatz‐Fest",
-    "Jan‐Luuk Hoff"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70092",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 25.0,
-   "matched": [
-    "algorithm"
-   ],
-   "abstract_zh": "負責任的演算法化指的是在公共部門應用演算法時，同時維護公共價值。歐盟、經濟合作暨發展組織（OECD）及其他機構所提出的負責任演算法化途徑，均從理性視角出發，並強調形式化的結構與程序。本文透過補充「自然視角」來完善此一觀點，該視角強調意義建構與實際實踐。本文運用此一自然視角，對荷蘭三個領域（監管、警務和醫療保健）的演算法化進行了一系列民族誌研究。我們的研究結果顯示，政府組織的演算法化是一個新興、政治性、開放且碎片化的過程，而非如負責任演算法化的理性途徑所假設的，是預先結構化、中立、封閉且簡單的。這意味著理性途徑未能為建立負責任的演算法化提供一個全面的基礎。我們總結認為，為維護公共價值，公共部門的演算法化不僅需要正視被動責任，也需要正視主動責任。"
   },
   {
    "doi": "10.1080/10967494.2026.2714943",
@@ -974,25 +933,6 @@
    "abstract_zh": "公務員在提供公共服務時，常會便宜行事。當這些便宜行事的決策受到刻板印象或偏見影響時，公民可能會遭受不平等待遇。本研究探討美國住宅管理機構和公園管理處的官僚，是否會根據公民的政治意識形態進行歧視。本研究採用一項預先註冊的 2 × 3 電子郵件審計實驗（樣本數為 974），檢驗當公民表達保守觀點、自由派觀點或未表明政治觀點時，官僚的回應程度是否有所不同。結果顯示，街頭官僚對表達保守觀點的公民，比對未表明政治觀點的公民，更有可能做出回應。然而，對表達自由派觀點的公民與未表明政治觀點的公民，其回應程度並無差異。然而，當官僚提供回覆時，表達自由派觀點的公民會收到更具幫助的回覆。交互作用模型表明，對於表達自由派觀點公民的回應程度，在公共住宅管理機構和公園管理處之間存在差異。這些研究結果表明，政治意識形態可能會影響官僚的回應程度，進而對公共服務提供的公平性產生影響。"
   },
   {
-   "doi": "10.1177/0734371x261479231",
-   "title": "Absenteeism and Presenteeism in Times of Change: The Role of Stress and Job Satisfaction",
-   "abstract": "This study investigates sickness absenteeism and sickness presenteeism in the context of organizational development (OD) changes in the police force, focusing on health-related and motivational pathways. Using panel data from 407 employees from 36 Danish police units (1,021 observations), we analyze attendance patterns before the change, immediately after, and 1 year later. Findings reveal that sickness absenteeism is primarily influenced by the type of OD change rather than by job satisfaction or stress, while sickness presenteeism decreases with higher job satisfaction independent of the change type. Notably, employees experiencing an OD change aimed at supporting a long-term vision exhibit reduced sickness absence in the change period. OD changes focused on distributed leadership and enhancing employee motivation did not have the same effect on sickness absenteeism. These results underscore the importance of considering both motivational and health-related dynamics, as well as the type of change, in understanding attendance during OD change.",
-   "authors": [
-    "Ann-Kristina Løkke",
-    "Daniel Skov Gregersen",
-    "Lotte Bøgh Andersen"
-   ],
-   "journal": "Review of Public Personnel Administration",
-   "url": "https://doi.org/10.1177/0734371x261479231",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 16.0,
-   "matched": [
-    "job satisfaction"
-   ],
-   "abstract_zh": "本研究探討警察機關中組織發展 (OD) 變革背景下的病假缺勤與帶病工作現象，並著重於健康相關與動機相關的途徑。本研究採用來自36個丹麥警政單位共407名員工的追蹤資料 (共1,021筆觀察值)，分析其在變革前、變革後立即以及變革後一年的出勤模式。研究結果顯示，病假缺勤主要受組織發展變革的類型影響，而非工作滿意度或壓力；而帶病工作則隨工作滿意度提高而降低，且與變革類型無關。值得注意的是，經歷旨在支持長期願景的組織發展變革的員工，在變革期間呈現較低的病假缺勤。聚焦於分散式領導和提升員工動機的組織發展變革，則未對病假缺勤產生相同效果。這些結果突顯了在理解組織發展變革期間的出勤行為時，考量動機相關與健康相關的動態，以及變革類型的重要性。"
-  },
-  {
    "doi": "10.1111/puar.70199",
    "title": "Citizens' Expectations vs. Recruitment Signals: Are Public Administrations Trying to Attract the Ideal Public Servant?",
    "abstract": "Job advertisements play a crucial role in attracting applicants, yet little is known about how closely they reflect the values citizens expect from public servants. Drawing on signaling theory and prior research on citizens' normative expectations of ideal public servants, this study employs a large language model to analyze 1825 job advertisements from health and transportation departments across seven U.S. states. Compared to the values citizens associate with ideal public servants in previous research, job advertisements predominantly emphasize values, such as expertise and dedication, while undersignaling relational values like serviceability, responsiveness, and honesty. Our findings suggest a misalignment between the values signaled in recruitment practices and those citizens associate with the ideal public servant. By adopting a citizen‐driven perspective, this study prompts scholars and public managers to question recruitment practices that may underemphasize values citizens prioritize in public servants, potentially limiting public administrations' ability to attract qualified candidates.",
@@ -1048,25 +988,6 @@
     "turnover"
    ],
    "abstract_zh": "矯正工作艱鉅、危險且炎熱。美國許多監獄缺乏空調，導致受刑人與負責監督他們的基層官僚皆身處酷熱環境。本文探討在夏季酷熱無空調的環境下工作，對矯正人員離職率的影響，研究資料來自 2010 年至 2023 年間德州刑事司法廳 (TDCJ) 68 所監獄近六萬名員工的人事紀錄。研究結果顯示，在 COVID-19 疫情爆發前，經驗最少的基層員工中，於沒有空調與有空調的監獄工作者之間，離職機率的差異在最炎熱的月份比最涼爽的月份平均高出 0.33 個百分點，這相較於基準離職率約有 12% 的變化。粗略估計顯示，安裝空調以解決人力不足問題，其成本與德州刑事司法廳 (TDCJ) 應對高離職率的標準做法——提高薪資——相當。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2691398",
-   "title": "When police officers surrender: the effect of citizen incivility on withdrawal and turnover",
-   "abstract": "Why do seemingly minor acts of citizen disrespect matter for police retention? Drawing on Conservation of Resources (COR) theory and sociometer theory, this study examines how citizen incivility shapes officers’ withdrawal processes over time. Using a three-wave longitudinal survey of 1,397 police officers, we test whether baseline exposure to citizen incivility predicts subsequent trajectories of work disengagement and turnover intention. We argue that citizen incivility functions as a low intensity but psychologically consequential interpersonal cue that subtly threatens officers’ perceived social standing, depleting psychological resources, fostering disengagement, and ultimately increasing turnover intention. We further propose that perceived organizational support (POS), as a valued resource and a signal of institutional recognition, buffers these adverse effects. Results confirm that citizen incivility indirectly predicts turnover intention through disengagement, and that POS attenuates this pathway. These findings advance understanding of resource-loss dynamics in public service contexts and highlight the protective role of organizational support in sustaining frontline engagement and retention.",
-   "authors": [
-    "Mathieu Molines",
-    "Martin Storme",
-    "Cathy Y. Guo"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2691398",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 15.0,
-   "matched": [
-    "turnover"
-   ],
-   "abstract_zh": "公民看似輕微的無禮行為為何會影響警察的留任？本研究援引資源保存理論（COR）與社會測量理論，探討公民的無禮行為如何隨著時間推移影響警察的離職過程。本研究採用針對1,397名警察進行的三波追蹤調查，檢驗初始接觸公民無禮行為的程度是否能預測後續工作疏離與離職意圖的發展軌跡。我們主張，公民的無禮行為是一種強度不高但具有心理影響的人際線索，它微妙地威脅警察感知到的社會地位，耗盡其心理資源，助長工作疏離，並最終增加離職意圖。我們進一步提出，感知組織支持（POS）作為一種有價值的資源和機構認可的訊號，能緩衝這些不利影響。結果證實，公民的無禮行為透過工作疏離間接預測離職意圖，且感知組織支持能減弱此路徑。這些研究結果增進了對公共服務情境中資源流失動態的理解，並突顯組織支持在維持第一線人員投入與留任方面的保護作用。"
   },
   {
    "doi": "10.1177/0734371x261486652",
@@ -1225,25 +1146,6 @@
     "vignette"
    ],
    "abstract_zh": "共同生產的公共服務與一般公共服務相比，是否會對公民的結果認知產生不同的影響？透過兩項大型隨機情境實驗，本研究顯示，無論是在與服務本身相關的公共價值、公民與政府之間的關係、公民之間的互動，或是治理的民主品質等方面，公民對共同生產公共服務之結果的認知，始終優於一般公共服務。本研究將共同生產操作化為共同設計與共同傳遞，結果顯示，在共同生產發生的階段方面，存在著微幅不同的動態。公民參與經驗對共同設計的結果認知具有正向調節效果，同時也對公民對一般服務設計的結果認知產生負面影響。然而，經驗對於共同傳遞或一般服務傳遞的結果認知則沒有影響。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2718926",
-   "title": "Public service equity and stakeholder satisfaction: evidence from 56 countries on how parents, teachers, and students respond to gender gaps in education",
-   "abstract": "This study examines how gender equity in educational achievement relates to the satisfaction of three key stakeholders: students, parents, and teachers. Using cross-national panel data from the Trends in International Mathematics and Science Study (TIMSS), covering 56 countries from 2011 to 2019, we link gender gaps in student math and science performance to student and parent satisfaction with schooling, as well as teacher satisfaction with their jobs. We find that gender inequity is associated with lower satisfaction, but parents with a female student and higher SES respond to the gender inequity the most. These findings extend the citizen satisfaction and public service equity literatures by showing that different stakeholders in the same public service system can respond quite differently to inequities, with implications for how governments communicate about and address performance gaps and equity concerns.",
-   "authors": [
-    "Seung-Ho An",
-    "Suyeon Jo",
-    "Kenneth J Meier"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2718926",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 10.0,
-   "matched": [
-    "gender"
-   ],
-   "abstract_zh": "本研究探討教育成就中的性別平等如何關聯到三個主要利害關係人（學生、家長和教師）的滿意度。本研究利用來自「國際數學與科學教育成就趨勢調查」（TIMSS）的跨國追蹤資料，涵蓋2011年至2019年間的56個國家，將學生在數學和科學表現上的性別差距，連結到學生和家長對學校教育的滿意度，以及教師對其工作的滿意度。研究結果顯示，性別不平等與較低的滿意度相關，但擁有女學生且社經地位較高的家長對性別不平等的反應最為顯著。這些研究結果透過揭示同一公共服務系統中不同利害關係人對不平等的反應可能大相逕庭，從而擴展了公民滿意度與公共服務公平性相關文獻，並對政府如何溝通並處理績效差距和公平性問題具有啟示。"
   },
   {
    "doi": "10.1080/14719037.2026.2731445",
@@ -1749,6 +1651,25 @@
    "abstract_zh": "本研究將巴基斯坦的公共行政教育概念化為一個複雜系統，其中包含師資研究、課程設計、倫理培訓以及數位治理能力等教育投入，並透過由政治影響力、基於終身職的人力資源實踐以及精英主義文官傳統所形成的招募機制進行發展與轉化。本論文借鑑複雜系統理論，探討課程修訂、學術研究與政府實務之間微弱的回饋迴路（作為中介變項）如何助長持續存在的學用落差，並限制機構學習。此外，諸如體制僵化、後殖民行政文化、政治不穩定與國際影響等情境調節變項，與社會經濟及區域干擾變項相互交織，共同塑造了公共行政教育的成果。透過將巴基斯坦置於後殖民且具比較性的全球南方脈絡中，本研究為超越自由民主國家的公共行政學術研究做出貢獻，並提出一項系統導向的研究議程，以使公共行政教育能與開發中國家脈絡中的當代治理挑戰相契合。"
   },
   {
+   "doi": "10.1080/14719037.2026.2760461",
+   "title": "Hiring refugees: public and private employer responses to integration programmes",
+   "abstract": "",
+   "authors": [
+    "Sheeling Neo",
+    "Agnieszka Kanas",
+    "Menno Fenger"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2760461",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "score": 4.0,
+   "matched": [
+    "hiring"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/14719037.2026.2748382",
    "title": "How collaborative platforms shape power dynamics and outcomes in local collaboration: evidence from disaster mitigation planning",
    "abstract": "Federal and state governments increasingly adopt collaborative governance as a policy instrument, using collaborative platforms to foster multiple local collaborations. While collaborative platforms provide design rules and resources to facilitate collaborations, it remains unclear whether they promote equitable distribution of outputs within local collaborations. This study examines how following collaborative platforms’ membership rules and support mechanisms shape power asymmetries and equitable distribution of benefits among participants. We focus on local disaster mitigation planning in Florida, where the Florida Division of Emergency Management serves as a state-level collaborative platform supporting local collaborative planning. Drawing on quantitative and qualitative data, we find that membership rules provide a foundation for initiating collaboration. Specifically, collaborative groups following rules recommending department representation with specialized knowledge are more likely to prioritize projects from smaller jurisdictions. In addition, including platform representatives to provide personnel support serves as an effective mechanism for ensuring equitable collaboration.",
@@ -1844,24 +1765,6 @@
     "diversity"
    ],
    "abstract_zh": "公共行政學界長期以來將日益擴大的跨學科性視為學科可能走向破碎化的徵兆。本文利用跨越一個世紀、來自48份期刊的89,994篇文章，重新審視了這項診斷。本研究將多樣性分解為種類數（variety）、均衡度（balance）與差異度（disparity），以合併嵌入（pooled-embedding）虛擬模型作為語意離散度的基準，並透過互為k近鄰（mutual-KNN）與閾值滲透（threshold-percolation）檢驗來測試整合性。在這一個世紀中，更多的議題變得清晰可見，注意力較不集中，且文章占據了更廣闊的語意空間。與此同時，議題結構持續包含一個佔主導地位的相連主幹以及一個穩定的半滲透閾值。我們將這種結合描述為結構化多元化（structured diversification）。研究結果顯示，主題分化與日益增加的模組化本身並不構成結構性解體。這也描繪出這樣一個領域：它吸收了新的問題，同時保持了與國家能力、課責性、公共服務提供與民主控制等長遠關注之間的聯繫。"
-  },
-  {
-   "doi": "10.1111/puar.70193",
-   "title": "Investor Orientation and Commitment in Outcomes‐Based Public Service Contracts",
-   "abstract": "Outcomes‐based contracts (OBCs) organize public service delivery around measurable results, yet little is known about how different investors engage with these instruments. This article examines how investor orientation (social, financial, or dual‐purpose) shapes investor commitment in OBCs worldwide. Drawing on a global dataset of 338 contracts, we combine descriptive analyses, regression models, and qualitative interviews to investigate how investor orientation relates to investment scale. We hypothesize that OBCs involving socially oriented investors are associated with higher levels of investment than those involving financially or dual‐purpose investors. Consistent with this prediction, socially oriented investors consistently commit larger amounts, whereas financially oriented and dual‐purpose investors typically participate with smaller contributions. These patterns challenge a central premise of OBCs: that such instruments would mobilize significant mainstream private capital for public services. Interview evidence points to reputational risks, limited familiarity with local conditions, and outcome measurement complexity as key deterrents.",
-   "authors": [
-    "Fernando D. Domingos",
-    "Antonio D. R. E. Caluz",
-    "Michael Gibson",
-    "Vinícius M. Magnani"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70193",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "成果導向合約（OBCs）圍繞可衡量成果組織公共服務提供，然而對於不同投資者如何參與這些工具，目前所知甚少。本文探討投資者導向（社會導向、財務導向或雙重目的導向）如何形塑全球OBCs中的投資者承諾。本文運用包含全球338份合約的資料集，結合描述性分析、迴歸模型和質性訪談，以探討投資者導向與投資規模之間的關係。我們假設涉及社會導向投資者的OBCs，其投資水準高於涉及財務導向或雙重目的導向投資者的OBCs。與此預測一致，社會導向投資者持續投入較大的金額，而財務導向和雙重目的導向投資者通常投入較少的資金。這些模式挑戰了OBCs的一個核心前提：即這類工具將為公共服務動員大量主流私人資本。訪談證據指出聲譽風險、對當地情況了解有限以及成果衡量複雜性為關鍵阻礙。"
   },
   {
    "doi": "10.1093/jopart/muag030",
@@ -2399,67 +2302,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2711773",
-   "title": "How and When Does Negative Beneficiary Contact Relate to Service Behaviors? Unpacking the Roles of Prosocial Impact and Service-Oriented High-Performance Work Systems in Public Healthcare",
-   "abstract": "",
-   "authors": [
-    "Ahmed Mohammed Sayed Mostafa"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2711773",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1080/10967494.2026.2712553",
-   "title": "Collaborative platforms in digital government: structural and cultural barriers to coordination",
-   "abstract": "Collaborative platforms are increasingly used to coordinate digital public services across organizational boundaries, yet how they function in practice remains poorly understood. This study examines the coordination challenges such platforms face, drawing on Norway’s “life event” initiatives—programs designed to deliver integrated, user-centered digital services across government sectors. Based on document analysis and semi-structured interviews with 22 government actors and platform coordinators, the study finds that while collaborative platforms are designed to enable cross-sectoral interaction and co-creation, their effectiveness is constrained by structural barriers—including limited resources, unclear roles, and unsupportive regulatory frameworks—and by cultural tensions over norms, expectations, and interpretations of responsibility. These findings clarify the concept of collaborative platforms in public management research, showing how coordination challenges shape their operation and outcomes. The study contributes to digital governance scholarship by identifying the difficulties public managers face in steering and sustaining scalable collaborative arrangements for digital transformation and public service delivery.",
-   "authors": [
-    "Barbara Zyzak"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2712553",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "協作平台日益被用於協調跨組織界線的數位公共服務，然而其在實務上的運作方式仍鮮為人知。本研究借鑒挪威的「生命事件」倡議（旨在跨政府部門提供整合性、以使用者為中心的數位服務之計畫），探討此類平台所面臨的協調挑戰。本研究透過文件分析以及對22位政府官員和平台協調者的半結構式訪談，發現協作平台雖旨在促進跨部門互動與共創，其成效卻受到結構性障礙（包括資源有限、角色不明確以及缺乏支持性的法規框架）以及因規範、期望和責任詮釋所產生的文化張力所限制。這些發現闡明了公共管理研究中協作平台的概念，揭示了協調挑戰如何影響其運作與成果。本研究透過識別公共管理者在引導和維持數位轉型與公共服務提供之可擴展協作安排方面所面臨的困難，對數位治理學術領域有所貢獻。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2711769",
-   "title": "How context and tensions shape public values assessment: findings from a case study of a Dutch agency",
-   "abstract": "",
-   "authors": [
-    "Rowie Huijbregts",
-    "Ellen van Bueren",
-    "Wouter Jan Verheul",
-    "Bert George"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2711769",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1111/padm.70069",
-   "title": "Issue Information",
-   "abstract": "",
-   "authors": [],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70069",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
   },
   {
    "doi": "10.1080/14719037.2026.2725790",
@@ -3262,7 +3104,7 @@
   {
    "doi": "10.1080/14719037.2026.2776081",
    "title": "Key performance indicators for municipal management: Israel as a case study",
-   "abstract": "",
+   "abstract": "Can standardized performance measurement fairly compare municipalities serving diverse populations? Drawing on expert input and international literature, we developed a benchmarking framework of 36 key performance indicators across eight domains and applied it to Israel’s local authorities. Performance disparities track socioeconomic status and ethnicity, most sharply in education and tax collection. Principal component analysis further reveals that indicators cluster differently in Jewish and Arab municipalities. These findings challenge New Public Management’s universalism, supporting ‘contextual standardization’: common metrics interpreted in light of institutional context. The study’s reliance on input indicators and publicly available data limits its comprehensiveness.",
    "authors": [
     "Yaniv Reingewertz",
     "Alexander Zablotsky",
@@ -3272,6 +3114,35 @@
    "url": "https://doi.org/10.1080/14719037.2026.2776081",
    "date": "2026-12-09",
    "first_seen": "2026-12-09",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "標準化績效衡量能夠公平比較服務於多元人口的自治市嗎？本研究藉由專家意見與國際文獻，發展出包含八大領域、共36個關鍵績效指標的標竿管理框架，並將其應用於以色列的地方政府。績效落差反映了社會經濟地位與族群身分的差異，在教育和稅收方面尤為顯著。主成分分析進一步顯示，指標在猶太人與阿拉伯人自治市群聚的方式有所不同。這些發現挑戰了新公共管理的普遍主義，支持「情境化標準化」：即在制度情境的光照下解讀通用指標。本研究對投入指標與公開可用數據的依賴，限制了其全面性。"
+  },
+  {
+   "doi": "10.1111/padm.70102",
+   "title": "Issue Information",
+   "abstract": "",
+   "authors": [],
+   "journal": "Public Administration",
+   "url": "https://doi.org/10.1111/padm.70102",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/14719037.2026.2774336",
+   "title": "How social media exposure affects ethnic minorities’ engagement with different digital public services: a mixed-methods study in Hong Kong",
+   "abstract": "",
+   "authors": [
+    "Fangda Ding",
+    "Yifan Chen"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2774336",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
