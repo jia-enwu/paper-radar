@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:13:38+00:00",
+ "updated": "2026-12-12T11:34:20+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -350,29 +350,6 @@
    "abstract_zh": "本研究基於對中國上海87位專責社會救助服務的第一線工作者的深度訪談，旨在探討數位化如何重塑街頭層級官僚體制。整合角色理論與工作塑造理論，我們發現數位平台可能產生多種形式的角色壓力：冗餘勞動與碎片化系統導致角色負荷過重；演算法規則與服務對象生活處境之間的不一致引發角色衝突；以及情感耗竭與職業認同的侵蝕導致角色異化。為確保有效的基層運作，第一線工作者主動從事任務塑造、關係塑造與認知塑造，儘管自主性受限，仍維持專業韌性。本研究批判數位系統設計忽視了第一線的隱性知識，並指出街頭層級官僚體制中的數位化是一個持續的社會技術調適過程。研究結果顯示，數位福利改革中的設計與現實落差，可透過系統性地納入第一線知識來彌合。"
   },
   {
-   "doi": "10.1111/padm.70091",
-   "title": "Inspired to Serve: Exposure to Moral Models to Enhance Public Service Motivation",
-   "abstract": "Public service motivation (PSM) is widely recognized as a predictor of positive outcomes, yet relatively little is known about how it can be deliberately cultivated. Drawing on conservation of resources (COR) theory, the present research investigates whether and how exposure to moral exemplars embedded in public‐sector training enhances PSM. Employing a multi‐method design that combines a recall experiment with a field survey, we find that exposure to uncommon moral exemplars elicits moral elevation, which functions as a replenishment of psychological resources and, in turn, strengthens public employees' PSM. Moreover, this mediating mechanism is moderated by cognitive load, such that public employees experiencing greater cognitive demands derive stronger motivational benefits from moral elevation. By identifying moral elevation as a psychological resource mechanism and cognitive load as a boundary condition, this research opens the “black box” of PSM development. It highlights how training can serve as an institutional platform for delivering specific moral content that cultivates and sustains public employees' motivation to serve.",
-   "authors": [
-    "Xiaoyu Wang",
-    "James L. Perry",
-    "Yuming Wang",
-    "Dingxiang Chen",
-    "Bangcheng Liu"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70091",
-   "date": "2026-09-11",
-   "first_seen": "2026-09-12",
-   "score": 30.0,
-   "matched": [
-    "public employee",
-    "public service motivation",
-    "psm"
-   ],
-   "abstract_zh": "公職服務動機 (PSM) 被廣泛認為是正向結果的預測因子，然而對於如何刻意培養它卻知之甚少。本研究借鑒資源保存理論 (COR)，探討公部門訓練中融入道德典範的接觸，是否以及如何提升公職服務動機 (PSM)。採用結合回憶實驗與實地調查的多重方法設計，我們發現接觸不尋常的道德典範會引發道德昇華，其作用是補充心理資源，進而強化公務員的 PSM。此外，此中介機制受到認知負荷的調節，使得經歷較大認知需求的公務員能從道德昇華中獲得更強的動機效益。透過將道德昇華識別為一種心理資源機制，並將認知負荷識別為邊界條件，本研究開啟了 PSM 發展的「黑盒子」。本研究強調訓練如何能作為一個制度性平台，用於傳遞特定的道德內容，以培養並維持公務員的服務動機。"
-  },
-  {
    "doi": "10.1111/padm.70100",
    "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
    "abstract": "Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community responsibility, political trust, and sense of community. These findings provide new insights into the underlying theories of PSM, trickle effects, and bureaucrat–citizen interactions.",
@@ -469,6 +446,29 @@
     "discretion"
    ],
    "abstract_zh": "街頭層級的裁量權，在行政機關面對一個帶有殖民歷史印記的社會時，是如何運作的？本文根據對留尼旺（一個受奴役制度與殖民併入形塑的法國海外屬地）的38位第一線公務員的訪談，發展出「後殖民裁量權」的概念。位置裁量權關乎誰的權威被預設，以及誰的權威必須被確立。語言裁量權決定了互動以何種語言進行，並藉此影響機構所能獲取的資訊。轉譯裁量權則恢復了行政類別所蘊含，但未隨規則一同轉移的假設。這些形式之所以屬於後殖民，是因為該場域本身是透過殖民國家建構而成的。本文主張，裁量權的某些條件是歷史繼承而來的，而非由組織所產生的。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2771990",
+   "title": "Pro-social rule-breaking in public healthcare: ‘upcoding’ as a strategy to cope with institutional complexity by professional street-level bureaucrats",
+   "abstract": "This study examines Pro-Social Rule Breaking (PSRB) behaviours by Street-Level Bureaucrats (SLBs) and by the management actors controlling their behaviour in professional organizations as they respond to the tensions and competing logics in public healthcare. Using qualitative data from a case study in a French public hospital, the study investigates ‘upcoding’, a voluntary misreporting of medical data. The results indicate that PSRB serves as a coping mechanism for professionals navigating the paradoxes between professional and managerial logics. PSRB is sustained through interactions between physicians (SLBs) and the internal controllers, managerial actors and external auditors who tolerate or facilitate their behaviour. Findings suggest that public managers must acknowledge the influence of institutional complexity and conflicting logics to better understand how PSRB is used by front-line workers to maintain public service missions.",
+   "authors": [
+    "Irène Georgescu",
+    "François Grima",
+    "Marlène Barreda",
+    "Yvonne Brunetto",
+    "Giorgio Giacomelli"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2771990",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 27.0,
+   "matched": [
+    "street-level bureaucrat",
+    "street-level",
+    "bureaucra"
+   ],
+   "abstract_zh": "本研究探討基層官員（SLBs）以及在其專業組織中控制其行為的管理人員，如何透過親社會違規（PSRB）行為來回應公共醫療體系中的緊張關係與相互競爭的邏輯。本研究採用法國公立醫院個案研究的質性資料，探討「上碼」（upcoding）此一醫療數據的自願性虛報行為。研究結果顯示，PSRB 是專業人員應對專業邏輯與管理邏輯之間矛盾的因應機制。PSRB 的持續存在，有賴於醫師（SLBs）與內部稽核人員、管理人員以及外部審計員之間的互動，這些人員對其行為採取容忍或促成的態度。研究結果建議，公共管理者必須認知到制度複雜性與衝突邏輯的影響，以更好地理解前線工作人員如何利用 PSRB 來維持公共服務使命。"
   },
   {
    "doi": "10.1080/10967494.2026.2714943",
@@ -747,6 +747,24 @@
     "llm"
    ],
    "abstract_zh": "機器人與大型語言模型（LLM）代理程式現已能以足夠的說服力完成線上問卷調查，並冒充真實受訪者。此風險雖在其他領域早已被指出，但在公共管理研究中卻鮮少被探討。本研究筆記借鑒了先前驗證線上樣本庫問卷回應的努力中，所發現的令人沮喪的實證結果，描繪了旨在確保代表加拿大聯邦部會向公民進行問卷調查的公司所收集資料完整性的相關努力。此案例研究可能代表了各國及各級政府在線上問卷調查實務上所面臨的挑戰。"
+  },
+  {
+   "doi": "10.1111/puar.70246",
+   "title": "The American Idea of Self‐Government v. the Gerrymander: Nested Legislative and Administrative Districts and Representational Integrity",
+   "abstract": "Gerrymandering inverts the American Idea by allowing representatives to select their voters rather than voters selecting their representatives, a form of democratic backsliding. A fair alternative is a system of nested legislative and administrative districts built on political communities that demand and consume public services and investments. Nesting gives residents civic clarity about who represents them and secures representational integrity through a district pattern that fits the state's public administrative geography. Drawing on public administration, public finance, and political and economic geography, nine ordered rules connect the geography of public service provision and the economic geography of home and work to representation, replacing gerrymandering with a hierarchy that builds from municipal wards to US House districts. Building on Iowa's redistricting process, a nonpartisan agency, and a judicial backstop apply the rules. Nesting raises the political cost of gerrymandering by making legislators accountable brokers between public services and their constituents.",
+   "authors": [
+    "Edward (Ned) Hill"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70246",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "score": 20.0,
+   "matched": [
+    "representation",
+    "legislative"
+   ],
+   "abstract_zh": "選區劃分不公（gerrymandering）顛覆了美國精神，允許民意代表挑選選民，而非選民挑選民意代表，這是民主倒退的一種形式。一個公平的替代方案是建立在政治社群基礎上的巢狀立法與行政選區體系，這些社群需要並消耗公共服務與投資。巢狀結構讓居民對誰代表他們有明確的公民認知，並透過符合州政府公共行政地理的選區格局，確保代表性完整。借鏡公共行政、公共財政以及政治與經濟地理學，九項有序的規則將公共服務提供的地理學以及住家與工作的經濟地理學與民意代表職務連結起來，以一個從市議會選區（municipal wards）建立到美國眾議院選區的階層體系取代選區劃分不公。以愛荷華州的選區重劃程序為基礎，由無黨派機構和司法後盾來套用這些規則。巢狀結構透過讓議員成為公共服務與其選民之間具問責性的協調者，提高了選區劃分不公的政治成本。"
   },
   {
    "doi": "10.1111/puar.70205",
@@ -1065,6 +1083,26 @@
     "civil servant"
    ],
    "abstract_zh": "政治人物經常將公務員描繪成自私且危險的非經民選人員，以此為將官僚體系政治化尋找正當理由，儘管許多公務員致力於擔任公共利益的管理者。我們主張，公務員具備管理者動機（stewardship motivation）的訊號，可以抵消此類言論所導致的公眾對文官體系支持度的侵蝕。在此過程中，我們強調動機作為一種面向公眾的線索，能夠形塑公民對專業官僚體系的態度，這超越了其傳統上被視為組織內部能力與績效因素的角色。透過檢視旨在削弱聯邦雇員公務員保障的川普時期勞動力政策，我們發現，當提醒公民聯邦雇員是「非經民選」時，即使被警告這些政策有失去熟練與經驗豐富人員的風險，公民仍對這些政策表現出更高的支持度。然而，當同時提醒公民這些雇員「有強烈的動機為公眾服務」時，此類言論便不再能增加對這些政策的支持。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2760461",
+   "title": "Hiring refugees: public and private employer responses to integration programmes",
+   "abstract": "Public-sector organizations often rely on formalized, merit-based hiring procedures to ensure fair and competent selection, but these procedures may disadvantage refugees when foreign-acquired qualifications and experiences are difficult to recognize. Using a conjoint experiment with 641 Dutch hiring professionals, we investigate how labour market integration programs influence Dutch public- and private-sector HR professionals’ evaluations of refugee applicants. Refugee applicants face substantial discrimination in stated evaluations in both sectors. Participation in integration programs can mitigate these disadvantages. Importantly, public-sector professionals are more responsive to refugee applicants’ integration-related attributes than private-sector professionals, particularly in evaluations of further training after hiring. Our study bridges research on refugee labour market integration with public administration theory by showing how formalized, merit-based systems may disadvantage refugees when existing competencies are less readily legible. By focusing on integration activities, we expand the concept of merit in public administration and show how they provide recognizable evidence of competence.",
+   "authors": [
+    "Sheeling Neo",
+    "Agnieszka Kanas",
+    "Menno Fenger"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2760461",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "score": 15.0,
+   "matched": [
+    "hiring",
+    "conjoint"
+   ],
+   "abstract_zh": "公共部門組織通常依賴形式化、基於能力主義（merit-based）的招聘程序來確保公平且適任的選才，然而當外國取得的學歷與經驗難以被承認時，這些程序可能會對難民造成不利。本研究透過針對 641 名荷蘭招聘專業人員的聯合實驗（conjoint experiment），探討勞動市場融入計畫如何影響荷蘭公共與私部門的人資專業人員對難民求職者的評估。研究發現，難民求職者在兩個部門的表述評估中皆面臨顯著的歧視；參與融入計畫則能緩解這些劣勢。重要的是，相較於私部門專業人員，公共部門專業人員對難民求職者與融入相關的特質反應更為敏銳，特別是在評估錄用後的進階培訓時。本研究透過展示形式化、基於能力主義的系統如何在既有能力較不易被辨識時對難民不利，串聯了難民勞動市場融入研究與公共行政理論。藉由聚焦於融入活動，我們擴展了公共行政中「能力」（merit）的概念，並顯示這些活動如何提供可資辨識的能力證明。"
   },
   {
    "doi": "10.1080/10967494.2026.2642317",
@@ -1512,23 +1550,6 @@
    "abstract_zh": "儘管性別平權努力持續推動，女性在高等教育領導職位中的代表性仍然不足。本質性整合分析彙整了2020年至2025年間發表的57項研究證據，探討策略性人力資源管理 (SHRM) 如何支持公立高等教育機構中的女性領導力。本研究識別出四個主題：SHRM作為女性領導力的促成因素；女性領導力作為一種組織能力；組織與社會文化障礙；以及機構行動的策略性優先事項。證據顯示，當公平的招募、領導力發展、支持性的組織文化和課責機制作為一個整合性人資系統運作時，女性領導力會得到強化。然而，持續存在的結構性與社會文化障礙仍繼續限制其晉升。因此，本文提出一個連結SHRM、女性領導力、永續發展目標4 (優質教育) 和永續發展目標5 (性別平等) 的分析架構。"
   },
   {
-   "doi": "10.1111/puar.70200",
-   "title": "The “Professional Mortality” Problem in Early City Management: A Study of Organized Denial",
-   "abstract": "The early city management profession experienced appalling rates of attrition. This problem of “professional mortality” had been clearly recognized by the end of World War I: causes of attrition included threats and violence against managers, intense political interference in managers' work, and interpersonal missteps. Yet the organized management profession and advocates of the manager plan actively ignored threats and were unwilling to respond collectively or officially to political interference; leading scholars recognized but did not publicly discuss common interpersonal problems faced by managers. This silence on the underlying causes of turnover marked an effort to protect the manager plan's viability in the face of growing electoral opposition during the 1920s, placing the interests of the profession above its practicing members. The optimistic, rationalist discourses of advocates, scholars, and professional leaders rested on self‐conscious denial of uncomfortable realities; a full historical accounting may help avoid repeating these mistakes.",
-   "authors": [
-    "Ben Merriman"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70200",
-   "date": "2026-09-12",
-   "first_seen": "2026-09-12",
-   "score": 5.0,
-   "matched": [
-    "turnover"
-   ],
-   "abstract_zh": "早期市政管理專業面臨驚人的離職率。這種「專業死亡率」的問題在第一次世界大戰結束時已明確被認知：離職原因包括管理者遭受的威脅與暴力、對管理者工作的強烈政治干預，以及人際關係上的失誤。然而，組織化的管理專業和市經理制擁護者主動忽視威脅，且不願集體或官方地對政治干預做出回應；知名學者雖然認知到，卻未公開討論管理者普遍面臨的人際問題。這種對離職根本原因的沉默，顯示出在1920年代面對日益增長的選舉反對聲浪時，保護市經理制可行性的一種努力，將該專業的利益置於其執業成員之上。擁護者、學者和專業領導者的樂觀理性主義論述，建立在對令人不安現實的刻意否認之上；一個全面的歷史檢視或許有助於避免重蹈覆轍。"
-  },
-  {
    "doi": "10.1111/puar.70203",
    "title": "Routledge Handbook on Crisis, Polycrisis, and Public Administration. By KimMoloney, Gloria J.Billingsley, Bok GyoJeong, PabloSanabria‐Pulido, Tonya E.Thornton, and EricZeemering, New York, New York: Routledge, 2025. 390 pp. $280.00 (hardback) ( eBook $58.39). ISBN: 978‐1‐00‐333363‐0",
    "abstract": "The only constant in life is change, and for public administrators, responding to crisis and polycrisis has become the norm.Effective crisis management is now an essential skill for public managers, as even a slight delay in response, miscommunication, or insufficient skill can result in the loss of life or property.Recent scholarly discussions at the ASPA Conference highlighted that the last period of relative normalcy was in 2019, prior to the COVID-19 pandemic, and there is skepticism about whether life will ever feel normal again.While there may be different perspectives on this, it is evident that we will never go back, and while types of crises will change, they are here to stay.Therefore, we must plan, prepare, and respond to them better.The Routledge Handbook on Crisis, Polycrisis and Public Administration (Moloney et al. 2025) brings together research, reviews, reflections, and global perspectives on crises from around the world.This review begins with a summary of the book, outlines its main arguments, discusses its limitations, and assesses its contribution to public administration scholarship and practice.Although the conceptual birth of the book may be rooted in the global pandemic, make no mistake: this book is not all about COVID-19.The book starts with a broader-than-expected definition of crisis.Beyond the expected natural disasters, such as hurricanes, storms, earthquakes, and wildfires, the list of crises also includes an aging workforce, cybersecurity, debt, unemployment, rising crime rates, hunger, domestic violence, and so on.This expanded perspective is both refreshing and thoughtprovoking, as many of these persistent and complex issues have traditionally not been classified as crises.In public administration, these problems are called wicked problems (Rittel and Webber 1973), and there is a tendency to accept that they are here to stay and that we have to focus on managing rather than solving them, as they do not have a true or false solution but rather better or worse ones.The book places some of these issues under the umbrella of crisis and polycrisis and suggests analyzing them through the lens of crises.Furthermore, the book provides global perspectives by covering crises from around the world and has a wide and rich representation of the United States, Germany, Ireland, the United Kingdom, the Netherlands, Ghana, South Korea, South Africa, Colombia, El Salvador, Ecuador, Argentina, and Mexico, as well as islands such as Mauritius, Reunion Island, and Madagascar.Methodologically, the book employs qualitative, quantitative, and mixed-methods research, including single-case studies, comparative analyses across several countries, and multistate surveys.",
@@ -1649,25 +1670,6 @@
     "recruitment"
    ],
    "abstract_zh": "本研究將巴基斯坦的公共行政教育概念化為一個複雜系統，其中包含師資研究、課程設計、倫理培訓以及數位治理能力等教育投入，並透過由政治影響力、基於終身職的人力資源實踐以及精英主義文官傳統所形成的招募機制進行發展與轉化。本論文借鑑複雜系統理論，探討課程修訂、學術研究與政府實務之間微弱的回饋迴路（作為中介變項）如何助長持續存在的學用落差，並限制機構學習。此外，諸如體制僵化、後殖民行政文化、政治不穩定與國際影響等情境調節變項，與社會經濟及區域干擾變項相互交織，共同塑造了公共行政教育的成果。透過將巴基斯坦置於後殖民且具比較性的全球南方脈絡中，本研究為超越自由民主國家的公共行政學術研究做出貢獻，並提出一項系統導向的研究議程，以使公共行政教育能與開發中國家脈絡中的當代治理挑戰相契合。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2760461",
-   "title": "Hiring refugees: public and private employer responses to integration programmes",
-   "abstract": "",
-   "authors": [
-    "Sheeling Neo",
-    "Agnieszka Kanas",
-    "Menno Fenger"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2760461",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "score": 4.0,
-   "matched": [
-    "hiring"
-   ],
-   "abstract_zh": ""
   },
   {
    "doi": "10.1080/14719037.2026.2748382",
@@ -2302,23 +2304,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2725790",
-   "title": "Introducing public management and global sporting mega-events: public value, ecosystems, learning and temporality",
-   "abstract": "We are delighted to introduce this Special Issue which collects authors and studies from around the world; qualitative and quantitative, current, historic, and longitudinal. Each paper contributes ...",
-   "authors": [
-    "Alex G. Gillett",
-    "Kevin D. Tennent",
-    "Michael Macaulay"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2725790",
-   "date": "2026-09-12",
-   "first_seen": "2026-09-12",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "我們很榮幸推出本特刊，彙集了來自世界各地的作者與研究；內容涵蓋質性與量化、當代、歷史性及縱貫性研究。每篇論文皆貢獻..."
   },
   {
    "doi": "10.1080/14719037.2026.2733942",
@@ -3134,7 +3119,7 @@
   {
    "doi": "10.1080/14719037.2026.2774336",
    "title": "How social media exposure affects ethnic minorities’ engagement with different digital public services: a mixed-methods study in Hong Kong",
-   "abstract": "",
+   "abstract": "Ethnic minorities (EMs) often lack equitable access to digital public services. While social media may help bridge this divide, how it reconfigures the boundary between what governments provide and what EM communities prefer supplying for themselves remains understudied. Drawing on social identity and social capital theories, this study argues that social media exposure promotes EMs’ engagement with general digital public services while inhibiting their use of social-inclusion ones, mediated by network expansion and trust in online information. Our hypotheses are tested using a mixed-methods approach in Hong Kong combining a survey on non-Chinese EMs and focus groups of EMs and digital governance stakeholders. This study advances theoretical debates on social equity in digital governance by proposing that social media as informal civic infrastructure facilitates EMs’ engagement with general digital public services while substituting social-inclusion services formally designed for them, which guides inclusive digital public service delivery especially in non-Western contexts.",
    "authors": [
     "Fangda Ding",
     "Yifan Chen"
@@ -3145,7 +3130,7 @@
    "first_seen": "2026-12-11",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "族群少數往往缺乏公平取得數位公共服務的機會。儘管社群媒體有助於彌合此數位落差，但它如何重塑政府提供之服務與少數族群社群傾向自行提供之服務之間的界線，目前仍缺乏研究。本研究運用社會認同與社會資本理論，主張社群媒體接觸能促進少數族群參與一般數位公共服務，同時抑制其對社會包容型數位服務的使用，此過程受網路擴展與對網路資訊信任的中介作用影響。本研究採用混合研究方法，結合針對香港非華裔少數族群的問卷調查，以及針對少數族群與數位治理利害關係人的焦點團體座談，對研究假設進行檢驗。本研究提出社群媒體作為非正式公民基礎設施，能促進少數族群參與一般數位公共服務，同時替代專為其正式設計的社會包容服務，藉此推進關於數位治理中社會公平的理論辯論，並為包容性數位公共服務的提供提供指引，特別是在非西方情境下。"
   }
  ]
 }
