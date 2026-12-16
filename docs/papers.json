@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:50:56+00:00",
+ "updated": "2026-12-16T09:40:02+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -471,23 +471,6 @@
    "abstract_zh": "本研究探討基層官員（SLBs）以及在其專業組織中控制其行為的管理人員，如何透過親社會違規（PSRB）行為來回應公共醫療體系中的緊張關係與相互競爭的邏輯。本研究採用法國公立醫院個案研究的質性資料，探討「上碼」（upcoding）此一醫療數據的自願性虛報行為。研究結果顯示，PSRB 是專業人員應對專業邏輯與管理邏輯之間矛盾的因應機制。PSRB 的持續存在，有賴於醫師（SLBs）與內部稽核人員、管理人員以及外部審計員之間的互動，這些人員對其行為採取容忍或促成的態度。研究結果建議，公共管理者必須認知到制度複雜性與衝突邏輯的影響，以更好地理解前線工作人員如何利用 PSRB 來維持公共服務使命。"
   },
   {
-   "doi": "10.1080/10967494.2026.2714943",
-   "title": "The promises and pitfalls of AI in public service: a review of AI snake oil,",
-   "abstract": "In their recent and first coauthored book, computer science scholars, Arvind Narayanan and Sayash Kapoor address promises and pitfalls with the “dawn of AI” (Narayanan and Kapoor 2024:3) amid the e...",
-   "authors": [
-    "Julie Beasley"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2714943",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 25.0,
-   "matched": [
-    "ai"
-   ],
-   "abstract_zh": "資訊科學學者阿爾文德·納拉亞南和薩亞什·卡普爾在其近期首次合著的書中，探討了『人工智慧的黎明』（Narayanan and Kapoor 2024:3）所伴隨的承諾與陷阱，並在電子..."
-  },
-  {
    "doi": "10.1111/padm.70095",
    "title": "The Right Key for the Right Lock: How Government Response Methods and Demand Types Affect Citizen Satisfaction",
    "abstract": "Faced with diverse and complex demands from citizens, the government has consistently sought ways to enhance its ability to respond. Metaphorically, citizens' needs can be viewed as locks, and the government requires keys to unlock them. Artificial intelligence (AI) is an innovative new key offering a fresh paradigm for unlocking the door to high citizen satisfaction. Drawing on government responsiveness theory, this study applies a 2 × 3 between‐subjects survey experiment to explore the impact of government response methods (traditional responses, AI‐enabled responses) and citizen demand types (consultation, complaint/help‐seeking, suggestions) on citizen satisfaction. Findings show that AI‐enabled government responses significantly increase citizen satisfaction compared to traditional approaches. Among demand types, consultation yields the highest satisfaction, while suggestion results in the lowest. Further, the satisfaction level is significantly influenced by the interaction effect between response method and demand type. Perceived fairness mediates the relationship between government responses and citizen satisfaction, with citizen participation experience having a moderating effect. This study offers new insights into increasing citizen satisfaction from the perspective of government responses. It reveals the content‐dependent nature of AI‐enabled government responses, helping the government create unique AI response strategies and enhance digital interaction with citizens.",
@@ -608,26 +591,6 @@
     "psm"
    ],
    "abstract_zh": "本研究透過檢視公共服務動機 (PSM) 與累積生理壓力暴露之間的關係，提出一個新的視角。我們使用透過毛髮皮質醇濃度 (HCC) 測量的累積皮質醇暴露，以捕捉市政官員壓力系統的持續活化。儘管 PSM 通常被視為一種正向力量，但先前研究也將其與壓力及職業倦怠連結。本研究並非僅將壓力視為一種結果，而是檢視生理壓力暴露的變異是否與 PSM 的不同面向相關。運用縱向調查數據，我們發現皮質醇暴露與情感性 PSM 之間存在 U 型關聯。對於非情感性 PSM 則未發現顯著關係。這些發現指出，持續的生理壓力暴露可能與較低和較高程度的動機皆相關，取決於其情感成分。透過結合生物學和態度數據，本研究強調了將神經生物學視角整合至公共行政研究中的價值。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2723042",
-   "title": "Preferences for symbolic representation: identity, context, and selection of mental health providers",
-   "abstract": "Citizens often favor public servants who resemble them demographically, but studies also indicate that this preference for symbolic representation may be unevenly distributed, shaped by individuals’ own lived experiences. Against this backdrop, we ask: in what contexts do citizens express a preference for symbolic representation? Focusing on publicly-supported mental health services as an empirical case, we field a conjoint experiment depicting provider information in a format informed by real-world listings. We find that preferences for symbolic representation are most apparent for social groups that have experienced significant marginalization—women, non-binary respondents, and people of color. Meanwhile, factors describing the organizational context in which services are provided—wait times and modality of service provision—do not appear to consistently moderate the preference for symbolic representation. These results underscore the importance of macro factors, such as systemic racism and sexism, in shaping individual preferences for bureaucratic representation.",
-   "authors": [
-    "Austin M. McCrea",
-    "Nathan Favero"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2723042",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 22.0,
-   "matched": [
-    "representation",
-    "bureaucra",
-    "conjoint"
-   ],
-   "abstract_zh": "民眾普遍偏好在人口統計特徵上與其相似的公務員，然而，研究亦指出這種對象徵性代表的偏好可能分佈不均，並受個人生活經驗的形塑。在此背景下，我們探討：民眾在何種情境下會表達對象徵性代表的偏好？本研究以政府支持的心理健康服務作為實證案例，進行了一項聯合實驗，其中呈現的服務提供者資訊格式參考了真實世界的清單。我們發現，對象徵性代表的偏好對於經歷過顯著邊緣化的社會群體——女性、非二元性別受訪者以及有色人種——最為明顯。同時，描述服務提供組織脈絡的因素——等候時間與服務提供方式——似乎未能持續調節對象徵性代表的偏好。這些結果突顯了宏觀因素（例如系統性種族主義和性別歧視）在形塑個人對官僚代表偏好方面的重要性。"
   },
   {
    "doi": "10.1080/14719037.2026.2738908",
@@ -1186,6 +1149,26 @@
    "abstract_zh": "共同生產的公共服務與一般公共服務相比，是否會對公民的結果認知產生不同的影響？透過兩項大型隨機情境實驗，本研究顯示，無論是在與服務本身相關的公共價值、公民與政府之間的關係、公民之間的互動，或是治理的民主品質等方面，公民對共同生產公共服務之結果的認知，始終優於一般公共服務。本研究將共同生產操作化為共同設計與共同傳遞，結果顯示，在共同生產發生的階段方面，存在著微幅不同的動態。公民參與經驗對共同設計的結果認知具有正向調節效果，同時也對公民對一般服務設計的結果認知產生負面影響。然而，經驗對於共同傳遞或一般服務傳遞的結果認知則沒有影響。"
   },
   {
+   "doi": "10.1080/14719037.2026.2780069",
+   "title": "Managerial coaching and innovative work behaviour in the Greek public sector",
+   "abstract": "Innovation in public organizations increasingly depends on the discretionary efforts of public servants. Still, bureaucratic structures and limited autonomy often constrain innovative work behaviour (IWB). The present study focuses on the association between managerial coaching and IWB in a highly formalized public-sector setting. Specifically, it examines managerial coaching as a developmental leadership practice, job and career satisfaction as attitudinal pathways, and role clarity as a contextual condition, while adopting the Capability Approach as a complementary interpretive lens. Data from 195 public servants in Greece indicate a positive association between managerial coaching and IWB. Parallel analyses of indirect associations showed that career satisfaction retained a statistically significant unique indirect association, whereas job satisfaction did not when both were examined simultaneously. Role clarity was positively associated with IWB, and the coaching-IWB association was stronger at higher levels of role clarity. The theoretical and practical implications of these findings are discussed.",
+   "authors": [
+    "Victoria Bellou",
+    "Lougkou Styliani"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2780069",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 11.0,
+   "matched": [
+    "discretion",
+    "bureaucra",
+    "job satisfaction"
+   ],
+   "abstract_zh": "公共組織的創新日益依賴公務人員的自主努力。然而，官僚體制與有限的自主權往往會制約創新工作行為（innovative work behaviour, IWB）。本研究聚焦於高度形式化的公共部門情境中，主管教練（managerial coaching）與創新工作行為之間的關聯。具體而言，本研究將主管教練視為一種發展型領導實務、工作滿意度與職涯滿意度視為態度中介路徑、角色清晰度視為情境條件，同時採用能力取徑（Capability Approach）作為互補的詮釋鏡頭。來自希臘 195 名公務人員的資料顯示，主管教練與創新工作行為呈正向關聯。對間接關聯的平行分析顯示，當兩者同時受檢視時，職涯滿意度保留了具統計顯著性的獨特間接關聯，而工作滿意度則否。角色清晰度與創新工作行為呈正向關聯，且在較高的角色清晰度水準下，教練與創新工作行為之間的關聯更為強烈。最後，本文亦討論了這些發現在理論與實務上的意涵。"
+  },
+  {
    "doi": "10.1080/14719037.2026.2731445",
    "title": "Bricolage in bureaucracies: public leadership and bricolage behaviour in turbulent situations",
    "abstract": "Public employees increasingly face turbulent challenges in which principles such as foresight, planning, and consensus-seeking fall short. We examine bricolage as a robust governance strategy and conceptualize turbulence as a contextual moderator of the relationship between public leadership and bricolage behaviour. Based on survey data from 368 German public employees, the findings suggest that bricolage is less practiced under turbulent conditions. While rule-following leadership, contrary to expectations, becomes even more strongly and positively related to bricolage behaviour as conditions grow more turbulent, the positive association between accountability leadership and bricolage behaviour weakens substantially. Surprisingly, network governance leadership does not gain in importance. This study contributes to public administration research by further conceptualizing and exploring bricolage as a micro-level behavioural capacity in response to turbulence, by operationalizing turbulence as a graded situational stressor, and by demonstrating that turbulent contexts constitute a critical boundary condition for the exercise of public leadership.",
@@ -1532,6 +1515,25 @@
    "abstract_zh": "儘管性別平權努力持續推動，女性在高等教育領導職位中的代表性仍然不足。本質性整合分析彙整了2020年至2025年間發表的57項研究證據，探討策略性人力資源管理 (SHRM) 如何支持公立高等教育機構中的女性領導力。本研究識別出四個主題：SHRM作為女性領導力的促成因素；女性領導力作為一種組織能力；組織與社會文化障礙；以及機構行動的策略性優先事項。證據顯示，當公平的招募、領導力發展、支持性的組織文化和課責機制作為一個整合性人資系統運作時，女性領導力會得到強化。然而，持續存在的結構性與社會文化障礙仍繼續限制其晉升。因此，本文提出一個連結SHRM、女性領導力、永續發展目標4 (優質教育) 和永續發展目標5 (性別平等) 的分析架構。"
   },
   {
+   "doi": "10.1080/14719037.2026.2776584",
+   "title": "Public value, trust and the Fourth Industrial Revolution: new directions for public management research",
+   "abstract": "Public value is increasingly used to evaluate Fourth Industrial Revolution (4IR) technologies such as artificial intelligence, robotics, and the Internet of Things. Through a systematic review of 89 publications, we ask what public value research can learn from this field. 4IR scholarship uses public value to describe technological benefits, democratic expectations, service outcomes, and institutional legitimacy, but often engages little with public management theory. We argue that 4IR technologies expose two conceptual issues: the conflation of public value with public values, and the need to theorize trust more precisely as it shifts from human actors and institutions to digital systems.",
+   "authors": [
+    "Adam M. Wellstead",
+    "Helen Dickinson",
+    "Samantha Borzick"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2776584",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 6.0,
+   "matched": [
+    "artificial intelligence"
+   ],
+   "abstract_zh": "公共價值日益被用於評估人工智慧、機器人與物聯網等第四次工業革命（4IR）技術。透過對89篇出版品進行系統性文獻回顧，我們探討公共價值研究能從此領域學到什麼。4IR學術研究利用公共價值來描述技術效益、民主期望、服務成果與制度合法性，但往往鮮少與公共管理理論結合。我們認為，4IR技術揭露了兩個概念上的問題：一是將公共價值（public value）與公眾價值（public values）相混淆，二是需要更精確地將「信任」理論化，因其正從人類行動者與制度轉移至數位系統。"
+  },
+  {
    "doi": "10.1111/puar.70203",
    "title": "Routledge Handbook on Crisis, Polycrisis, and Public Administration. By KimMoloney, Gloria J.Billingsley, Bok GyoJeong, PabloSanabria‐Pulido, Tonya E.Thornton, and EricZeemering, New York, New York: Routledge, 2025. 390 pp. $280.00 (hardback) ( eBook $58.39). ISBN: 978‐1‐00‐333363‐0",
    "abstract": "The only constant in life is change, and for public administrators, responding to crisis and polycrisis has become the norm.Effective crisis management is now an essential skill for public managers, as even a slight delay in response, miscommunication, or insufficient skill can result in the loss of life or property.Recent scholarly discussions at the ASPA Conference highlighted that the last period of relative normalcy was in 2019, prior to the COVID-19 pandemic, and there is skepticism about whether life will ever feel normal again.While there may be different perspectives on this, it is evident that we will never go back, and while types of crises will change, they are here to stay.Therefore, we must plan, prepare, and respond to them better.The Routledge Handbook on Crisis, Polycrisis and Public Administration (Moloney et al. 2025) brings together research, reviews, reflections, and global perspectives on crises from around the world.This review begins with a summary of the book, outlines its main arguments, discusses its limitations, and assesses its contribution to public administration scholarship and practice.Although the conceptual birth of the book may be rooted in the global pandemic, make no mistake: this book is not all about COVID-19.The book starts with a broader-than-expected definition of crisis.Beyond the expected natural disasters, such as hurricanes, storms, earthquakes, and wildfires, the list of crises also includes an aging workforce, cybersecurity, debt, unemployment, rising crime rates, hunger, domestic violence, and so on.This expanded perspective is both refreshing and thoughtprovoking, as many of these persistent and complex issues have traditionally not been classified as crises.In public administration, these problems are called wicked problems (Rittel and Webber 1973), and there is a tendency to accept that they are here to stay and that we have to focus on managing rather than solving them, as they do not have a true or false solution but rather better or worse ones.The book places some of these issues under the umbrella of crisis and polycrisis and suggests analyzing them through the lens of crises.Furthermore, the book provides global perspectives by covering crises from around the world and has a wide and rich representation of the United States, Germany, Ireland, the United Kingdom, the Netherlands, Ghana, South Korea, South Africa, Colombia, El Salvador, Ecuador, Argentina, and Mexico, as well as islands such as Mauritius, Reunion Island, and Madagascar.Methodologically, the book employs qualitative, quantitative, and mixed-methods research, including single-case studies, comparative analyses across several countries, and multistate surveys.",
@@ -1766,23 +1768,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "政府同時接收到來自上級機關、同儕管轄區和社會大眾的線索，然而，現有研究鮮少解釋政府如何決定哪些線索值得佔用稀缺的議程空間。本研究提出一個關於政府關注的跨來源佐證觀點，並主張當訊號獲得來自結構上不同來源的線索佐證時，其影響力會更大，因為匯聚能減少模糊性，並使議題顯得重要、具正當性且可執行。本研究利用政府工作報告和百度指數衡量對數位政府的關注，並針對2012年至2024年間的283個中國城市，估計雙向固定效果模型。我們發現上級、同儕和公眾的關注各自與地方關注呈正相關。這些訊號也相互強化：上級關注強化了同儕關注和公眾關注與地方關注的關聯，而同儕關注則強化了公眾關注與地方關注的關聯。時間模式亦有所不同：上級關注與地方關注的關聯在後期變得更強，同儕關注的關聯大致保持穩定，而公眾關注的關聯則趨於強化。這些發現透過顯示政府關注是訊號詮釋的關係性與組態性結果，而非對孤立制度壓力的加總反應，從而推進了注意力分配理論。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2719908",
-   "title": "Fairness and equity in hybrid work: insights from the Ontario Public Service",
-   "abstract": "Hybrid work—alternating between office and remote locations—has become the norm across Canadian public services, yet questions remain about whether it is implemented fairly. In 2022, the Ontario Public Service (OPS) mandated three in-office days per week, then announced in August 2025 that all employees must return to the office full-time. Based on qualitative content analysis of OPS subreddit data and semi-structured interviews with Indigenous and Black public servants, this paper explores perspectives on hybrid work, focusing on fairness and equity. It examines access to hybrid arrangements, consistency in implementation and enforcement, and impacts on recruitment and retention. Findings reveal concerns about unequal access, inconsistent enforcement, and disproportionate burdens on racialized public servants, along with implications for recruiting and retaining talent. Fairness and equity should therefore be central considerations in public sector hybrid work and return-to-office policies, given their impacts on recruiting and retaining a diverse government workforce.",
-   "authors": [
-    "Maria Gintova"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2719908",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 2.0,
-   "matched": [
-    "recruitment"
-   ],
-   "abstract_zh": "混合辦公模式——在辦公室和遠端地點之間交替——已成為加拿大各級公共服務部門的常態，然而，關於其執行是否公平的問題依然存在。2022年，安大略省公共服務部門 (OPS) 規定員工每週三天進辦公室，隨後於2025年8月宣布所有員工必須全職返回辦公室。本文根據對OPS subreddit資料的質性內容分析，以及對原住民和黑人公務員的半結構式訪談，探討了對混合辦公模式的看法，著重於公平性和平等性。本文檢視了混合辦公安排的可近性、實施和執行的一致性，以及對招募和留任的影響。研究結果揭示了對不平等的近用機會、不一致的執行，以及對種族化公務員造成不成比例負擔的擔憂，同時也對招募和留住人才產生影響。因此，鑑於公平性和平等性對招募和留任多元化政府勞動力的影響，它們應成為公共部門混合辦公和返回辦公室政策的核心考量。"
   },
   {
    "doi": "10.1111/puar.70198",
@@ -2271,72 +2256,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2733934",
-   "title": "From co-production to value co-creation: NGOs as catalysts of cyclical public value in rural China",
-   "abstract": "This study explores how NGOs facilitate the transition from co-production to value co-creation in rural ecological governance through a case study of the Guanba River Basin, China. Drawing on qualitative evidence and social network analysis, it reveals that NGOs’ front-loaded participation in problem framing, planning, and rule formation creates institutional and relational foundations for collaborative governance. Beyond boundary-spanning roles, NGOs function as institutional intermediaries that reshape governance arrangements and enhance local capacity. Value co-creation emerges through institutional embeddedness, actor absorption, and adaptive governance within a recursive ecosystem. This study provides an institutionally grounded explanation of how externally facilitated co-production evolves into locally sustained value co-creation.",
-   "authors": [
-    "Jingjing Cai",
-    "Kaisar Kaher"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2733934",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "本文旨在探討非政府組織（NGOs）如何透過對中國官壩河流域的個案研究，促進鄉村生態治理中從「共同生產」（co-production）轉變為「價值共創」（value co-creation）的過程。本研究運用質性證據與社會網絡分析，揭示了非政府組織前期投入的參與，在問題界定、規劃與規則制定方面，為協同治理建立了制度與關係基礎。除了跨界連結的角色外，非政府組織也扮演制度中介者（institutional intermediaries）的角色，重新塑造治理安排並提升地方能力。價值共創透過制度嵌入、行動者吸納以及遞迴生態系統中的調適性治理而產生。本研究提供一個以制度為基礎的解釋，闡明外部促進的共同生產如何演變為地方永續的價值共創。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2720763",
-   "title": "Welfare State Convergence or Robustness? Comparing Nonprofit Marketization Patterns Across Belgium, Sweden and the United States",
-   "abstract": "New Public Management (NPM) reforms are argued to have induced welfare state convergence in public sector organizing. However, this argument has been examined mainly at the discourse and decision-making level, leaving the adoption of NPM reforms at the organizational level underexplored. Taking non-profit marketization as a case, this study draws on survey data from non-profits across three welfare states to examine the extent to which (a) different marketization patterns appear and (b) these patterns are explained by contextual differences. Findings suggest that welfare state robustness, not convergence, is the superior frame of reference at the organizational level.",
-   "authors": [
-    "Ben Suykens",
-    "Johan Hvenmark",
-    "ChiaKo Hung",
-    "Aaron Van Steenlandt",
-    "Bram Verschuere"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2720763",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "新公共管理 (NPM) 改革被認為導致了公共部門組織方式的福利國家趨同。然而，這一論點主要在論述與決策層面進行了檢視，使得新公共管理改革在組織層面的採納情況探討不足。本研究以非營利組織市場化為案例，利用來自三個福利國家非營利組織的調查數據，旨在檢視 (a) 是否出現了不同的市場化模式，以及 (b) 這些模式是否能以情境差異加以解釋。研究結果顯示，在組織層面，福利國家韌性而非趨同，是更優越的參考框架。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2729793",
-   "title": "Brake or bridge? The dual impact of clientelism on hospital corporatization in Iran",
-   "abstract": "",
-   "authors": [
-    "Maryam Zahmatkesh",
-    "Ian Kirkpatrick"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2729793",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1111/padm.70094",
-   "title": "From Civic Tech to DOGE : The Role of Tech Movements in the American Administrative State",
-   "abstract": "The second Trump administration saw the Department of Government Efficiency (DOGE), a group of outsider technologists given extraordinary power to pursue a massive downsizing of the federal government. They also displaced an alternative approach: the civic tech movement. Civic tech for government applies technology, data, and human‐centered design to improve policy implementation, fueled by prosocial motivation, promising to increase state capacity in a way that centers attention on public service clients. This article explains the origins of civic tech for government in the US setting, its core values, and evolution. The movement grew in prominence and influence from 2014 to 2024, making steady inroads into government but never gaining sufficient power to implement profound change. The conflicting origins, philosophy, and power between civic tech and DOGE offer contrasting visions for how tech can reshape the American administrative state.",
-   "authors": [
-    "Donald Moynihan"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70094",
-   "date": "2026-09-16",
-   "first_seen": "2026-09-16",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "第二次川普政府期間，政府效率部（DOGE）應運而生，這是一個由外部科技專家組成的團體，被賦予非凡權力，旨在推動聯邦政府的大規模精簡。他們同時也排擠了另一種替代方案：公民科技運動。政府公民科技運用科技、數據和以人為本的設計來改善政策執行，其動力來自親社會動機，承諾以公共服務對象為核心的方式提升國家治理能力。本文闡述了政府公民科技在美國脈絡中的起源、核心價值及其演變。這項運動從2014年到2024年間，聲勢與影響力俱增，穩步進入政府體系，但從未獲得足夠權力以實施深遠變革。公民科技與DOGE之間在起源、理念和權力上的衝突，為科技如何重塑美國行政國家提供了截然不同的願景。"
   },
   {
    "doi": "10.1080/14719037.2026.2733924",
@@ -3084,37 +3003,21 @@
    "abstract_zh": "族群少數往往缺乏公平取得數位公共服務的機會。儘管社群媒體有助於彌合此數位落差，但它如何重塑政府提供之服務與少數族群社群傾向自行提供之服務之間的界線，目前仍缺乏研究。本研究運用社會認同與社會資本理論，主張社群媒體接觸能促進少數族群參與一般數位公共服務，同時抑制其對社會包容型數位服務的使用，此過程受網路擴展與對網路資訊信任的中介作用影響。本研究採用混合研究方法，結合針對香港非華裔少數族群的問卷調查，以及針對少數族群與數位治理利害關係人的焦點團體座談，對研究假設進行檢驗。本研究提出社群媒體作為非正式公民基礎設施，能促進少數族群參與一般數位公共服務，同時替代專為其正式設計的社會包容服務，藉此推進關於數位治理中社會公平的理論辯論，並為包容性數位公共服務的提供提供指引，特別是在非西方情境下。"
   },
   {
-   "doi": "10.1080/14719037.2026.2780069",
-   "title": "Managerial coaching and innovative work behaviour in the Greek public sector",
-   "abstract": "",
+   "doi": "10.1080/14719037.2026.2759173",
+   "title": "The Emancipatory Governance Model: a Critical Interpretive Synthesis on emancipatory planning and budgeting",
+   "abstract": "This article explores the advances and challenges of planning and budgeting with emancipatory potential, highlighting the inadequacy of traditional technocratic models in addressing contemporary social inequalities. Through a Critical Interpretive Synthesis of the Scopus and Web of Science databases, the study examines 44 articles to construct an integrated analytical framework called the Emancipatory Governance Model (EGM). Positioned against foundational participation models, this framework introduces a dedicated decision-making power axis focused on budget scope and binding authority. The model maps the dialectical tension between institutionalized state reforms and extra-institutional insurgent practices, providing a diagnostic tool for co-optation risks and transformative potential. Connecting critiques of top-down planning with co-production, post-democracy, and Participatory Budgeting, the analysis roots the discussion in social emancipation and anti-subordination justice. The article concludes that moving towards an emancipatory model is a complex political process of reconfiguring power through co-creation to achieve socially equitable outcomes extending beyond consultative participation.",
    "authors": [
-    "Victoria Bellou",
-    "Lougkou Styliani"
+    "Welles Matias de Abreu",
+    "Ricardo Correa Gomes",
+    "Fábio Jacinto Barreto de Souza"
    ],
    "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2780069",
+   "url": "https://doi.org/10.1080/14719037.2026.2759173",
    "date": "2026-12-15",
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-12-16",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1080/14719037.2026.2776584",
-   "title": "Public value, trust and the Fourth Industrial Revolution: new directions for public management research",
-   "abstract": "",
-   "authors": [
-    "Adam M. Wellstead",
-    "Helen Dickinson",
-    "Samantha Borzick"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2776584",
-   "date": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "本文探討具有解放潛力的規劃與預算編製之進展與挑戰，並指出傳統技術官僚模式在應對"
   }
  ]
 }
