@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:40:02+00:00",
+ "updated": "2026-12-17T01:57:45+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -469,28 +469,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本研究探討基層官員（SLBs）以及在其專業組織中控制其行為的管理人員，如何透過親社會違規（PSRB）行為來回應公共醫療體系中的緊張關係與相互競爭的邏輯。本研究採用法國公立醫院個案研究的質性資料，探討「上碼」（upcoding）此一醫療數據的自願性虛報行為。研究結果顯示，PSRB 是專業人員應對專業邏輯與管理邏輯之間矛盾的因應機制。PSRB 的持續存在，有賴於醫師（SLBs）與內部稽核人員、管理人員以及外部審計員之間的互動，這些人員對其行為採取容忍或促成的態度。研究結果建議，公共管理者必須認知到制度複雜性與衝突邏輯的影響，以更好地理解前線工作人員如何利用 PSRB 來維持公共服務使命。"
-  },
-  {
-   "doi": "10.1111/padm.70095",
-   "title": "The Right Key for the Right Lock: How Government Response Methods and Demand Types Affect Citizen Satisfaction",
-   "abstract": "Faced with diverse and complex demands from citizens, the government has consistently sought ways to enhance its ability to respond. Metaphorically, citizens' needs can be viewed as locks, and the government requires keys to unlock them. Artificial intelligence (AI) is an innovative new key offering a fresh paradigm for unlocking the door to high citizen satisfaction. Drawing on government responsiveness theory, this study applies a 2 × 3 between‐subjects survey experiment to explore the impact of government response methods (traditional responses, AI‐enabled responses) and citizen demand types (consultation, complaint/help‐seeking, suggestions) on citizen satisfaction. Findings show that AI‐enabled government responses significantly increase citizen satisfaction compared to traditional approaches. Among demand types, consultation yields the highest satisfaction, while suggestion results in the lowest. Further, the satisfaction level is significantly influenced by the interaction effect between response method and demand type. Perceived fairness mediates the relationship between government responses and citizen satisfaction, with citizen participation experience having a moderating effect. This study offers new insights into increasing citizen satisfaction from the perspective of government responses. It reveals the content‐dependent nature of AI‐enabled government responses, helping the government create unique AI response strategies and enhance digital interaction with citizens.",
-   "authors": [
-    "Na Tang",
-    "Wenjia Huang",
-    "Nana Huang",
-    "Mengyao Zhang"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70095",
-   "date": "2026-09-17",
-   "first_seen": "2026-09-17",
-   "score": 25.0,
-   "matched": [
-    "artificial intelligence",
-    "ai",
-    "survey experiment"
-   ],
-   "abstract_zh": "面對公民多元且複雜的需求，政府持續尋求提升其回應能力的方法。形象地說，公民的需求猶如鎖，而政府需要鑰匙來開啟這些鎖。人工智慧 (AI) 是一把創新的新式鑰匙，為開啟高公民滿意度之門提供了一個嶄新的典範。本研究立基於政府回應性理論，採用 2 × 3 受試者間問卷實驗設計，探討政府回應方式 (傳統回應、AI 輔助回應) 與公民需求類型 (諮詢、抱怨/求助、建議) 對公民滿意度的影響。\n\n研究結果顯示，相較於傳統方式，AI 輔助的政府回應顯著提升公民滿意度。在需求類型中，諮詢獲得最高的滿意度，而建議則最低。此外，滿意度水準顯著受到回應方式與需求類型之間交互作用效果的影響。感知公平性中介了政府回應與公民滿意度之間的關係，而公民參與經驗則具有調節作用。本研究從政府回應的角度，為提升公民滿意度提供了新的見解。它揭示了 AI 輔助政府回應的內容依賴特性，有助於政府制定獨特的 AI 回應策略，並增強與公民的數位互動。"
   },
   {
    "doi": "10.1111/padm.70097",
@@ -1344,8 +1322,8 @@
   },
   {
    "doi": "10.1093/jopart/muag041",
-   "title": "Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications",
-   "abstract": "Government grants are essential revenue sources for U.S. nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with U.S. health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three sources of burden: grantor identity (government vs. foundation), reflecting pre-formed perceptions of unwritten burdens; application burden level, capturing written administrative demands; and mission misalignment, representing long-term burdens. Results indicate that high application burdens reduce willingness to apply and perceived rule reasonableness, while government grantor identity lowers willingness to apply, and effects of mission misalignment vary with organizations’ core services. These findings suggest that burden perceptions stem from both written and unwritten expectations in the application process, offering insights for designing more effective grant processes.",
+   "title": "Written and unwritten burdens: experimental evidence on nonprofit perceptions of government and foundation grant applications",
+   "abstract": "Government grants are essential revenue sources for US nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with US health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three sources of burden: grantor identity (government vs. foundation), reflecting pre-formed perceptions of unwritten burdens; application burden level, capturing written administrative demands; and mission misalignment, representing long-term burdens. Results indicate that high application burdens reduce willingness to apply and perceived rule reasonableness, while government grantor identity lowers willingness to apply, and effects of mission misalignment vary with organizations’ core services. These findings suggest that burden perceptions stem from both written and unwritten expectations in the application process, offering insights for designing more effective grant processes.",
    "authors": [
     "Jongmin(Min) Lee",
     "Jill Nicholson-Crotty"
@@ -1532,23 +1510,6 @@
     "artificial intelligence"
    ],
    "abstract_zh": "公共價值日益被用於評估人工智慧、機器人與物聯網等第四次工業革命（4IR）技術。透過對89篇出版品進行系統性文獻回顧，我們探討公共價值研究能從此領域學到什麼。4IR學術研究利用公共價值來描述技術效益、民主期望、服務成果與制度合法性，但往往鮮少與公共管理理論結合。我們認為，4IR技術揭露了兩個概念上的問題：一是將公共價值（public value）與公眾價值（public values）相混淆，二是需要更精確地將「信任」理論化，因其正從人類行動者與制度轉移至數位系統。"
-  },
-  {
-   "doi": "10.1111/puar.70203",
-   "title": "Routledge Handbook on Crisis, Polycrisis, and Public Administration. By KimMoloney, Gloria J.Billingsley, Bok GyoJeong, PabloSanabria‐Pulido, Tonya E.Thornton, and EricZeemering, New York, New York: Routledge, 2025. 390 pp. $280.00 (hardback) ( eBook $58.39). ISBN: 978‐1‐00‐333363‐0",
-   "abstract": "The only constant in life is change, and for public administrators, responding to crisis and polycrisis has become the norm.Effective crisis management is now an essential skill for public managers, as even a slight delay in response, miscommunication, or insufficient skill can result in the loss of life or property.Recent scholarly discussions at the ASPA Conference highlighted that the last period of relative normalcy was in 2019, prior to the COVID-19 pandemic, and there is skepticism about whether life will ever feel normal again.While there may be different perspectives on this, it is evident that we will never go back, and while types of crises will change, they are here to stay.Therefore, we must plan, prepare, and respond to them better.The Routledge Handbook on Crisis, Polycrisis and Public Administration (Moloney et al. 2025) brings together research, reviews, reflections, and global perspectives on crises from around the world.This review begins with a summary of the book, outlines its main arguments, discusses its limitations, and assesses its contribution to public administration scholarship and practice.Although the conceptual birth of the book may be rooted in the global pandemic, make no mistake: this book is not all about COVID-19.The book starts with a broader-than-expected definition of crisis.Beyond the expected natural disasters, such as hurricanes, storms, earthquakes, and wildfires, the list of crises also includes an aging workforce, cybersecurity, debt, unemployment, rising crime rates, hunger, domestic violence, and so on.This expanded perspective is both refreshing and thoughtprovoking, as many of these persistent and complex issues have traditionally not been classified as crises.In public administration, these problems are called wicked problems (Rittel and Webber 1973), and there is a tendency to accept that they are here to stay and that we have to focus on managing rather than solving them, as they do not have a true or false solution but rather better or worse ones.The book places some of these issues under the umbrella of crisis and polycrisis and suggests analyzing them through the lens of crises.Furthermore, the book provides global perspectives by covering crises from around the world and has a wide and rich representation of the United States, Germany, Ireland, the United Kingdom, the Netherlands, Ghana, South Korea, South Africa, Colombia, El Salvador, Ecuador, Argentina, and Mexico, as well as islands such as Mauritius, Reunion Island, and Madagascar.Methodologically, the book employs qualitative, quantitative, and mixed-methods research, including single-case studies, comparative analyses across several countries, and multistate surveys.",
-   "authors": [
-    "Tamara Dimitrijevska‐Markoski"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70203",
-   "date": "2026-09-17",
-   "first_seen": "2026-09-17",
-   "score": 5.0,
-   "matched": [
-    "representation"
-   ],
-   "abstract_zh": "人生唯一不變的就是變，而對於公共行政人員而言，因應危機與多重危機已成為常態。有效的危機管理現已成為公共管理者不可或缺的技能，因為即使是輕微的應變延遲、溝通失誤或技能不足，都可能導致生命或財產的損失。最近在美國公共行政學會（ASPA）會議上的學術討論指出，相對正常的時期是2019年，即COVID-19疫情爆發之前，並且對於生活是否能再次恢復正常感到懷疑。儘管對此可能存在不同觀點，但顯而易見的是，我們已無法回頭，且雖然危機的類型會改變，但它們將持續存在。因此，我們必須更好地規劃、準備並應對這些危機。《勞特利奇危機、多重危機與公共行政手冊》（Moloney 等人，2025年）匯集了來自世界各地關於危機的研究、評論、反思和全球視角。本書評首先概述了該書的內容，闡述其主要論點，討論其局限性，並評估其對公共行政學術研究與實踐的貢獻。儘管本書的構思可能源於全球疫情，但請勿誤解：本書並非完全圍繞COVID-19展開。本書以一個超出預期的廣泛危機定義作為開端。除了預期的自然災害，例如颶風、風暴、地震和野火之外，危機清單還包括勞動力老化、網路安全、債務、失業、犯罪率上升、飢餓、家庭暴力等等。這種擴展的視角既令人耳目一新又引人深思，因為其中許多持續且複雜的問題傳統上並未被歸類為危機。在公共行政領域，這些問題被稱為「棘手問題」（wicked problems）（Rittel 和 Webber，1973年），人們傾向於接受它們將持續存在，並且我們必須專注於管理而非解決它們，因為它們沒有絕對的對錯解方，只有相對較好或較差的解決方案。本書將其中一些問題納入危機和多重危機的範疇，並建議透過危機的視角來分析它們。此外，本書透過涵蓋世界各地的危機來提供全球視角，並廣泛且豐富地呈現了來自美國、德國、愛爾蘭、英國、荷蘭、迦納、韓國、南非、哥倫比亞、薩爾瓦多、厄瓜多、阿根廷和墨西哥，以及模里西斯、留尼旺島和馬達加斯加等島嶼的案例。在方法論上，本書採用了質性、量化和混合方法研究，包括單一案例研究、跨多國比較分析和多州調查。"
   },
   {
    "doi": "10.1177/02750740261498857",
@@ -3018,6 +2979,59 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "本文探討具有解放潛力的規劃與預算編製之進展與挑戰，並指出傳統技術官僚模式在應對"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2770851",
+   "title": "What makes evidence valued by policymakers? The case of SSRA system influence on decision-making process in China",
+   "abstract": "",
+   "authors": [
+    "Boya Gao",
+    "Yanwei Li",
+    "Qiangbin Li"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2770851",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/14719037.2026.2779299",
+   "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
+   "abstract": "",
+   "authors": [
+    "Rakshya Bhattarai",
+    "Mikko Vesa",
+    "Lobna Hassan"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2779299",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1111/padm.70104",
+   "title": "Network Position and Urban Environmental Innovation: The Moderating Role of Local Government Competition",
+   "abstract": "This paper examines how network position attributes affect heterogeneous urban environmental innovation, and how local government competition moderates these relationships. Relying on a panel dataset of environmental innovation collaboration among 201 Chinese cities, the results reveal that cities in more favorable network positions achieve significantly greater exploitative environmental innovation, whereas the effects on exploratory environmental innovation are insignificant. Moreover, local government competition negatively moderates these relationships. The competition slows exploitative environmental innovation in cities that occupy dominant network positions with higher degree and betweenness centralities. We recommend that cities with positional advantages take the lead in high‐investment, high‐risk collaborative initiatives for urban exploratory environmental innovation, thereby fostering healthy intergovernmental competition to advance more resilient green development and environmental governance.",
+   "authors": [
+    "Shaojun Ma",
+    "Xiaoyu Ma",
+    "Lei Li",
+    "Guimin Zheng",
+    "Hongtao Yi"
+   ],
+   "journal": "Public Administration",
+   "url": "https://doi.org/10.1111/padm.70104",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "本文探討網絡位置屬性如何影響異質性城市環境創新，以及地方政府競爭如何調節這些關係。基於201個中國城市環境創新協作的面板資料集，研究結果顯示，處於較有利網絡位置的城市能實現顯著較多的利用型環境創新，然而對探索型環境創新的影響則不顯著。此外，地方政府競爭對這些關係具有負向調節作用。這種競爭會減緩佔據具有較高度數中心性與中介中心性之優勢網絡位置城市的利用型環境創新. 我們建議具備位置優勢的城市應帶頭參與高投資、高風險的協作倡議，以推動城市探索型環境創新，進而促進健康的地政競爭，以推進更具韌性的綠色發展與環境治理。"
   }
  ]
 }
