@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:57:45+00:00",
+ "updated": "2026-12-18T01:04:03+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -1242,6 +1242,24 @@
    "abstract_zh": "公共價值破壞是一個新興但尚未充分探討的研究領域，特別是關於貪腐的影響。為填補此一空白，本研究運用來自30個經濟合作暨發展組織（OECD）國家及擴展至87個國家的全球樣本，從巨視制度層級檢視貪腐與公共價值破壞之間的關係。本研究基於整合的公共價值／公共價值觀（public value/public values）視角、制度包容性以及利害關係人理論，發展出一個理論架構，並透過跨國量化分析進行檢定。研究結果為該架構提供了部分但具連貫性的經驗支持，顯示制度包容性有助於解釋貪腐相關的公共價值破壞在「何時」而非「如何」變得更為顯著，這對利害關係人的不平等具有啟示。本研究透過檢視貪腐作為核心相關因素、將制度包容性重新概念化為加劇貪腐相關公共價值破壞顯著性的情境條件，以及將利害關係人不平等概念化為負擔在利害關係人之間的分配不均，對公共價值破壞之學術研究做出貢獻。在政策方面，研究結果強調包容性治理安排作為因應貪腐相關損害之不均衡後果的條件。"
   },
   {
+   "doi": "10.1080/14719037.2026.2773098",
+   "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia",
+   "abstract": "",
+   "authors": [
+    "Peng Gao",
+    "Yinfeng Liang"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2773098",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 10.0,
+   "matched": [
+    "ai"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/14719037.2026.2738177",
    "title": "When women lead: women mayors and municipal police effectiveness in reducing homicide in Brazil",
    "abstract": "While research highlights women leaders’ influence in traditionally feminine domains such as health, education, and welfare, less is known about their impact in traditionally masculine fields such as policing and crime reduction. Using a Regression Discontinuity design and data from Brazilian municipalities, this study shows that, compared with male mayors, women mayors are more likely to adopt municipal police forces. Municipal policing, in turn, reduces youth homicide rates under women leadership, with this effect amplified by investments in socially oriented infrastructure. These findings demonstrate that women leaders can generate broader community-wide benefits beyond direct representation of women’s interests. The study extends scholarship on gender-responsive governance and women leadership by showing how elected women can shape policy choices and their effectiveness in traditionally male-dominated domains such as policing.",
@@ -2219,22 +2237,6 @@
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
   },
   {
-   "doi": "10.1080/14719037.2026.2733924",
-   "title": "Unpacking local government responsiveness to social media: evidence from Mexico",
-   "abstract": "",
-   "authors": [
-    "Guillermo M. Cejudo",
-    "Fernando Nieto-Morales"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2733924",
-   "date": "2026-09-18",
-   "first_seen": "2026-09-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "全球各地的地方政府越來越多地採用社群媒體與公民互動。究竟哪些因素使得政府更有可能在社群媒體上回應公民？本文採用混合方法，分析來自635個墨西哥市級政府的資料，探討其如何使用臉書與公民互動。透過清晰集質性比較分析，我們區分了一般回應性（頻道設置）與互動回應性（實質互動）。研究發現，小型市鎮在具備適應潛力及正式參與政策時，更有可能與公民互動。相較之下，大型城市則在擁有可用資源、既定的參與規範與政策，以及有利的環境時，展現出回應性。"
-  },
-  {
    "doi": "10.1177/0734371x261481345",
    "title": "Organizational Resilience in Public Workforce Transitions: A Case Study of Continuity and Change under the DOGE Reforms",
    "abstract": "This qualitative case study examines how a federal field detachment sustained operational continuity during the initial implementation of the Department of Government Efficiency (DOGE) workforce reforms. Centered on the loss of a clearance-restricted Security Officer, the study draws on interviews, surveys, and organizational artifacts to examine how responsibilities were redistributed under constrained staffing conditions. Findings indicate that mission-essential operations were maintained through task redistribution, knowledge capture, leadership, and informal coordination; however, these adaptive responses also increased workload concentration, exposed dependence on undocumented institutional knowledge, and heightened reliance on individual effort. The study distinguishes operational continuity from organizational resilience by demonstrating that sustained mission performance can mask underlying degradation in organizational capacity. The findings extend beyond the DOGE reforms and offer practical lessons for workforce restructuring, continuity planning, succession management, and organizational resilience across public and private organizations.",
@@ -2983,7 +2985,7 @@
   {
    "doi": "10.1080/14719037.2026.2770851",
    "title": "What makes evidence valued by policymakers? The case of SSRA system influence on decision-making process in China",
-   "abstract": "",
+   "abstract": "Evidence-based policymaking (EBPM) scholarship remains predominantly Western-centric, with limited insight into how evidence shapes decisions in non-western contexts. This study examines China’s Social Stability Risk Assessment (SSRA) system to ask why decision-makers adopt evidence in some instances but disregard it in others. We propose a typology crossing evidence quality, with utilization, yielding four modes: Symbolic, Procedural, Authoritative and Collaborative. Using document analysis and semi-structured interviews across four cases, we identify three institutional conditions, alongside evidence narrative techniques, collectively determining which mode prevails. The framework contributes a diagnostic tool for analysing evidence–policy dynamics beyond the Western democratic paradigm.",
    "authors": [
     "Boya Gao",
     "Yanwei Li",
@@ -2995,12 +2997,12 @@
    "first_seen": "2026-12-17",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "基於證據的政策制定（EBPM）學術研究仍主要以西方為中心，對於證據如何在非西方情境中形塑決策的了解相當有限。本研究檢視中國的社會穩定風險評估（SSRA）制度，探討決策者為何在某些情況下採納證據，而在其他情況下予以忽視。我們提出一個將證據品質與證據利用相交織的類型學，衍生出四種模式：象徵性、程序性、權威性與協作性。透過對四個案例的文件分析與半結構化訪談，我們辨識出三個制度條件，以及證據敘事技術，這些因素共同決定了哪一種模式會占主導地位。此"
   },
   {
    "doi": "10.1080/14719037.2026.2779299",
    "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
-   "abstract": "",
+   "abstract": "Over the last thirty years, Participatory Budgeting has gained global prominence as a method for enhancing citizen participation in public decision-making and resource allocation. However, facilitating this participation and ensuring public value creation outcomes present significant challenges. In this research, we conducted a qualitative study of the OmaStadi participatory budgeting process in the city of Helsinki, Finland, specifically focusing on public servants’ perspectives. Our findings show that while participatory budgeting aligns conceptually with the outcomes championed by public value creation theory, in practice, value creation barriers impede its capacity to create public value. These barriers typically arise in the transition from sourcing of citizen initiatives to actual implementation. The results offer scholars and practitioners insights for reimagining and assessing participatory budgeting, and they also explain why public management practices from the Global South do not always translate smoothly to the Global North.",
    "authors": [
     "Rakshya Bhattarai",
     "Mikko Vesa",
@@ -3012,7 +3014,7 @@
    "first_seen": "2026-12-17",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "過去三十年間，參與式預算在全球廣受矚目，成為增進公民參與公共決策與資源分配的方法。然而，促成此類參與並確保公共價值創造的成果，仍存在重大挑戰。在本研究中，我們對芬蘭赫爾辛基市的 OmaStadi 參與式預算流程進行了定性研究，特別聚焦於公務人員的視角。研究發現，儘管參與式預算在概念上與公共價值創造理論所提倡的成果相符，但在實踐中，價值創造的障礙阻礙了其創造公共價值的能力。這些障礙通常出現在從公民提案徵集到實際執行的轉化過程中。研究結果為學者和實務工作者提供了重新構想與評估參與式預算的見解，同時也解釋了為什麼來自全球南方的公共管理實務並不總是能順利轉移應用至全球北方。"
   },
   {
    "doi": "10.1111/padm.70104",
@@ -3032,6 +3034,21 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "本文探討網絡位置屬性如何影響異質性城市環境創新，以及地方政府競爭如何調節這些關係。基於201個中國城市環境創新協作的面板資料集，研究結果顯示，處於較有利網絡位置的城市能實現顯著較多的利用型環境創新，然而對探索型環境創新的影響則不顯著。此外，地方政府競爭對這些關係具有負向調節作用。這種競爭會減緩佔據具有較高度數中心性與中介中心性之優勢網絡位置城市的利用型環境創新. 我們建議具備位置優勢的城市應帶頭參與高投資、高風險的協作倡議，以推動城市探索型環境創新，進而促進健康的地政競爭，以推進更具韌性的綠色發展與環境治理。"
+  },
+  {
+   "doi": "10.1177/0734371x261516314",
+   "title": "Book Review: Work-Life Balance in the Public Sector: Burnout, Public Service, and the Search for Compassionate Organizations HatcherW.MearesW. L. (2026). Work-Life Balance in the Public Sector: Burnout, Public Service, and the Search for Compassionate Organizations. Taylor &amp; Francis.",
+   "abstract": "",
+   "authors": [
+    "Allison Vick"
+   ],
+   "journal": "Review of Public Personnel Administration",
+   "url": "https://doi.org/10.1177/0734371x261516314",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
   }
  ]
 }
