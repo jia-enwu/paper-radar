@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:04:03+00:00",
+ "updated": "2026-12-19T00:57:37+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -67,6 +67,27 @@
     "survey experiment"
    ],
    "abstract_zh": "隨著人工智慧（AI）日益轉變公共行政，了解其對「認知合法性」的影響變得至關重要，尤其是在警政等高風險領域。儘管既有研究對於政府使用AI是否會增強或損害公民對公平性和信任的認知提供了混雜的證據，但調節這些影響的條件仍未被充分探討。本研究借鑒代表性官僚理論，採用問卷實驗來探討性別代表性如何調節AI使用對公民在家暴防治單位（DVUs）中認知公平性和信任的影響。結果顯示，女性代表性正向調節DVU使用AI的合法性影響；相較之下，AI使用會降低女性受訪者在男性主導的DVU中對公平性和信任的認知，但這些負面影響在女性主導的DVU中則不復存在。我們的研究發現將代表性視為一個關鍵情境，影響公民對政府使用AI的反應，並藉由展示其間接的象徵性效果，拓展了代表性官僚理論。"
+  },
+  {
+   "doi": "10.1177/02750740261518184",
+   "title": "A Theory of Contagion Effects in Representative Bureaucracy: Active Representation by the Unrepresentative",
+   "abstract": "Contagion effects that occur in representative bureaucracy when passive representation changes the behavior of other bureaucrats who come into contact with their more diverse colleagues have only recently been examined at the individual level. Because contagion effects could be significantly larger than the direct effects of active representation, they merit additional study for two reasons. They provide a more complete estimate of the impact of representative bureaucracies, and they focus on the key normative question of how representative bureaucracies collectively generate responsiveness to the public. This paper presents a theory of when and where contagion effects might exist relying on a basic model of bureaucratic decision making. Specific hypotheses are presented linking contagion effects to micro-, meso-, and macro-level factors.",
+   "authors": [
+    "Kenneth J. Meier"
+   ],
+   "journal": "The American Review of Public Administration",
+   "url": "https://doi.org/10.1177/02750740261518184",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 69.0,
+   "matched": [
+    "representative bureaucracy",
+    "active representation",
+    "passive representation",
+    "representation",
+    "bureaucra"
+   ],
+   "abstract_zh": "代表性官僚體制中的感染效應——即當消極代表性改變了與更多元背景同事接觸的其他官僚之行為時所產生的效應——直到最近才在個體層次上受到檢視。由於感染效應可能遠大於積極代表性的直接效應，因此基於兩個原因，它們值得進一步研究。首先，它們提供了對代表性官僚體制影響更完整的評估；其次，它們聚焦於一個核心規範性問題，即代表性官僚體制如何共同對公眾產生回應性。本文根據官僚決策的基本模型，提出關於感染效應可能存在之時間與情境的理論，並提出將感染效應連結至微觀、中觀與宏觀層次因素的具體假設。"
   },
   {
    "doi": "10.1093/jopart/muag032",
@@ -530,6 +551,29 @@
    "abstract_zh": "在工作中，第一線官僚如何因應急性且危及生命的經歷？此類暴露又會產生哪些後果？本研究根據對在2023年10月7日以色列遇襲事件中執勤的30名以色列警察進行的深度訪談，識別出兩種使他們在威脅下仍能執行任務的因應機制：一是「自動駕駛模式」，意指依賴本能與訓練；二是「抽離」，意指壓抑情緒以完成任務。襲擊事件後，這些警察表示對國家機構、其所屬組織及民眾的信任度均有所下降。為此，他們主要依賴曾有類似經歷的同事所提供的同儕支持。這些經歷改變了他們的專業行為，使他們在面對民眾時更加謹慎。本研究透過揭示暴露於急性且危及生命的經歷如何形塑第一線官僚的因應機制，以及這些機制如何在危機期間與之後支持組織韌性，從而對公共管理領域有所貢獻。內容警語：本文包含對戰區的寫實描述。"
   },
   {
+   "doi": "10.1093/jopart/muag039",
+   "title": "Merit and the Tyranny of Friends: Experimental Evidence on Managerial Selection across Three Types of Bureaucracy",
+   "abstract": "What determines who gets selected for managerial positions in local government? Despite formal merit systems predominating across advanced democracies, micro-level experimental evidence on actual selection behavior at the local level remains scarce. We address this gap with a conjoint survey experiment with 9,381 local civil servants in Spain (Legalistic), Japan (Weberian), and Sweden (Liberal) — three countries representing distinct bureaucratic types in Dahlström and Lapuente's (2022) framework. Results indicate that merit criteria significantly matter for the selection of public managers across all three settings; yet non-merit factors also shape selection outcomes in varied and often counterintuitive ways: political connections increase selection probability in Spain and Japan but reduce it in Sweden; internal connections advantage insiders across all three settings, most strongly in Japan; female candidates show positive or neutral effects across three countries; ethnic minority candidates are disadvantaged in Spain but advantaged in Sweden. These findings make a theoretical contribution by providing the first cross-national experimental evidence on the relative importance of merit, connections, and demographic characteristics in bureaucratic advancement, and on the extent to which macro-level institutional classifications are associated with this local-level behavior.",
+   "authors": [
+    "Victor Lapuente Gine",
+    "Kohei Suzuki",
+    "Sofia Axelsson"
+   ],
+   "journal": "Journal of Public Administration Research and Theory",
+   "url": "https://doi.org/10.1093/jopart/muag039",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-19",
+   "score": 24.0,
+   "matched": [
+    "minority",
+    "bureaucra",
+    "civil servant",
+    "conjoint",
+    "survey experiment"
+   ],
+   "abstract_zh": "是什麼決定了地方政府管理職位的選拔？儘管正式的功績制（merit system）在先進民主國家中佔主導地位，但關於地方層級實際選拔行為的微觀層級實驗證據仍然稀缺。我們透過對西班牙（法規型）、日本（韋伯型）和瑞典（自由型）共 9,381 名地方公務員進行聯合調查實驗（conjoint survey experiment）來填補這一空白——這三個國家代表了達爾斯特羅姆與拉普恩特（Dahlström and Lapuente, 2022）框架中的不同官僚體制類型。結果表明，在所有這三個情境中，功績標準對公部門管理者的選拔都至關重要；然而，非功績因素也以多樣且常出人意料的方式影響選拔結果：政治裙帶關係增加了西班牙和日本的選拔機率，但在瑞典卻降低了該機率；內部人脈在所有三個情境中都對內部人員有利，其中在日本最為強烈；女性候選人在三個國家中均表現出正面或中立的影響；少數族裔候選人在西班牙處於劣勢，但在瑞典則具有優勢。這些發現提供了關於功績、人脈和人口統計特徵在官僚晉升中的相對重要性，以及宏觀層級制度分類與此類地方層級行為相關程度的首次跨國實驗證據，從而做出了理論上的貢獻。"
+  },
+  {
    "doi": "10.1093/jopart/muag037",
    "title": "Toward an “identity turn” in public service motivation theory: a problematizing review and research agenda",
    "abstract": "Since its inception, Public Service Motivation (PSM) has been recognized as a key driver of behavior in public institutions. Despite its prominence, skepticism has emerged. In response, research has primarily focused on empirical analysis and measurement refinement rather than on conceptual development. This conceptual path dependency has become problematic as mixed empirical results increasingly challenge core theoretical propositions of PSM theory. We argue that one potential cause lies in a dominant assumption shaping the field: its positioning within motivation theory. To address this, we conducted a problematizing review across concepts and disciplines, comparing how PSM is understood in Public Administration with related concepts—such as motivation, altruism, and identity—in Management, Psychology, Sociology, and Economics. Based on this analysis, we propose a novel theoretical framework that reconceptualizes PSM as a social identity. In doing so, we outline a research agenda that (1) revises PSM’s core conceptual features and develops a new measurement approach informed by identity theory; (2) introduces new ways of understanding PSM’s functioning through identity work theory; and (3) situates PSM theory within the broader debate on the “identity turn” in motivation research, highlighting its potential contribution to this multidisciplinary discourse.",
@@ -706,6 +750,26 @@
     "legislative"
    ],
    "abstract_zh": "選區劃分不公（gerrymandering）顛覆了美國精神，允許民意代表挑選選民，而非選民挑選民意代表，這是民主倒退的一種形式。一個公平的替代方案是建立在政治社群基礎上的巢狀立法與行政選區體系，這些社群需要並消耗公共服務與投資。巢狀結構讓居民對誰代表他們有明確的公民認知，並透過符合州政府公共行政地理的選區格局，確保代表性完整。借鏡公共行政、公共財政以及政治與經濟地理學，九項有序的規則將公共服務提供的地理學以及住家與工作的經濟地理學與民意代表職務連結起來，以一個從市議會選區（municipal wards）建立到美國眾議院選區的階層體系取代選區劃分不公。以愛荷華州的選區重劃程序為基礎，由無黨派機構和司法後盾來套用這些規則。巢狀結構透過讓議員成為公共服務與其選民之間具問責性的協調者，提高了選區劃分不公的政治成本。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2778621",
+   "title": "Algorithmic accountability in the development phase of an AI tool: case study of a computer vision policing application",
+   "abstract": "",
+   "authors": [
+    "Martijn Wessels",
+    "Marc Schuilenburg",
+    "René van Swaaningen"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2778621",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 20.0,
+   "matched": [
+    "ai",
+    "algorithm"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1111/puar.70205",
@@ -1432,6 +1496,24 @@
     "corruption"
    ],
    "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2781442",
+   "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China",
+   "abstract": "",
+   "authors": [
+    "Chunyan Ran",
+    "Alex Jingwei He"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2781442",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 8.0,
+   "matched": [
+    "bureaucra"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1080/10967494.2026.2728697",
@@ -2237,24 +2319,6 @@
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
   },
   {
-   "doi": "10.1177/0734371x261481345",
-   "title": "Organizational Resilience in Public Workforce Transitions: A Case Study of Continuity and Change under the DOGE Reforms",
-   "abstract": "This qualitative case study examines how a federal field detachment sustained operational continuity during the initial implementation of the Department of Government Efficiency (DOGE) workforce reforms. Centered on the loss of a clearance-restricted Security Officer, the study draws on interviews, surveys, and organizational artifacts to examine how responsibilities were redistributed under constrained staffing conditions. Findings indicate that mission-essential operations were maintained through task redistribution, knowledge capture, leadership, and informal coordination; however, these adaptive responses also increased workload concentration, exposed dependence on undocumented institutional knowledge, and heightened reliance on individual effort. The study distinguishes operational continuity from organizational resilience by demonstrating that sustained mission performance can mask underlying degradation in organizational capacity. The findings extend beyond the DOGE reforms and offer practical lessons for workforce restructuring, continuity planning, succession management, and organizational resilience across public and private organizations.",
-   "authors": [
-    "Justin P. Johnson",
-    "Greg Lockhart",
-    "Erick Yokomizo",
-    "Matthew W. Hurtienne"
-   ],
-   "journal": "Review of Public Personnel Administration",
-   "url": "https://doi.org/10.1177/0734371x261481345",
-   "date": "2026-09-19",
-   "first_seen": "2026-09-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "本質性個案研究探討一個聯邦外勤單位在政府效率部 (DOGE) 人力改革初期實施期間，如何維持營運持續性。本研究以一名受限於安全許可的保全人員離職為核心，透過訪談、問卷調查和組織文物，檢視在人力受限的條件下職責如何重新分配。研究結果顯示，關鍵任務營運透過任務重新分配、知識擷取、領導力以及非正式協調得以維持；然而，這些應變措施也增加了工作量集中、暴露出對未文件化機構知識的依賴，並加劇了對個人努力的依賴。本研究透過證明持續的任務績效可能掩蓋組織能力潛在的退化，區分了營運持續性與組織韌性。這些研究結果超越了DOGE改革的範疇，並為公共和私人組織的人力重組、營運持續規劃、繼任管理以及組織韌性提供了實用啟示。"
-  },
-  {
    "doi": "10.1111/padm.70096",
    "title": "Regulatory Capture, Public Trust and Pro‐Environmental Behaviors",
    "abstract": "Regulatory capture, where special interests steer regulation away from public interest, is widely discussed, but its broader public consequences remain underexplored. We explore the relationship between perceived regulatory capture, public trust and pro‐environmental behaviors using online survey data in China. Findings show that perceived material and information capture (the latter measured with a single scenario‐based proxy) have significant negative associations with public trust in local ( b = −0.154, −0.105) and central government ( b = −0.087, −0.064). Direct associations with non‐activist pro‐environmental behaviors in the public sphere are consistently negative and supported by bootstrapped confidence intervals across specifications (material: β = −0.066 to −0.082; information: β = −0.036 to −0.047), whereas several corresponding private sphere associations are not. Indirect associations are supported only in selected models. These findings highlight the public implications of regulatory capture, distinguishing material and information capture, and extend understanding of public trust and pro‐environmental behaviors.",
@@ -3046,6 +3110,60 @@
    "url": "https://doi.org/10.1177/0734371x261516314",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/14719037.2026.2780074",
+   "title": "Advantageous versus disadvantageous distributive injustice and cooperative behaviour in a collective risk dilemma: evidence from a repeated threshold public goods game",
+   "abstract": "",
+   "authors": [
+    "Xuemei Fang",
+    "Enhui Lv",
+    "Liang Cao",
+    "Binbin Peng",
+    "Jiaying He"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2780074",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/14719037.2026.2780781",
+   "title": "Reputation repair under fire: response strategies, crisis history, and severity in Chinese local government",
+   "abstract": "",
+   "authors": [
+    "Hongxia Li",
+    "Rongrong Yao",
+    "Sicheng Chen"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2780781",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/14719037.2026.2778620",
+   "title": "Burden or resource? The effects of inclusive leadership training on public managers’ emotional and cognitive load",
+   "abstract": "",
+   "authors": [
+    "Urszula Lagowska",
+    "Liliane Furtado",
+    "Filipe Sobral",
+    "Gabriela Lotta"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2778620",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
