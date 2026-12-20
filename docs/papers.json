@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:57:37+00:00",
+ "updated": "2026-12-20T00:14:47+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -196,6 +196,27 @@
     "job satisfaction"
    ],
    "abstract_zh": "儘管委外常被視為對公務人員產生負面影響，但對於某些類型的委外可能帶來的正面效益，卻較少受到關注。尤其，近期學術研究指出，當委外過程強調親社會因素時，可能改善員工的工作態度。本研究以聯邦小型弱勢企業 (SDB) 委外計畫（該計畫強調採購中的多元性與公平性）為例，探討促進社會成果的委外計畫是否與公務人員的工作滿意度相關。借鑒於部門差異、人職契合與代表性官僚體制等研究，我們假設 SDB 委外措施與工作滿意度之間存在正向關聯，且來自弱勢背景的員工將經歷更顯著的提升。本研究結合美國聯邦政府委外資料與聯邦員工觀點調查 (FEVS)，分析結果支持了這些假設。本文討論了這些發現對於政府委外與公共人力資源管理的意涵。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2778621",
+   "title": "Algorithmic accountability in the development phase of an AI tool: case study of a computer vision policing application",
+   "abstract": "Law enforcement agencies are developing a wide variety of Artificial Intelligence (AI) applications, presenting new challenges to accountability. Current governance and legal standards require accountability across the AI lifecycle, but little is known about how this is enacted in early AI development. Developers play a crucial role in data-driven policing, but often fall outside traditional police accountability structures. This is one of the first articles that studies how an AI development team interprets its felt accountability during the development of a real-time computer‑vision policing application. The findings from interviews, observations and focus groups show that developers’ felt accountability becomes narrowed to technical throughput, while questions concerning data selection, eventual police use and human oversight remain insufficiently addressed. This research illuminates how technical metrics and performance are dominant norms underpinning accountability relations between developers and police organizations, while other norms – such as ethical and legal considerations – were sidelined.",
+   "authors": [
+    "Martijn Wessels",
+    "Marc Schuilenburg",
+    "René van Swaaningen"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2778621",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 41.0,
+   "matched": [
+    "artificial intelligence",
+    "ai",
+    "algorithm"
+   ],
+   "abstract_zh": "執法機關正在開發各種人工智慧（AI）應用，為當責性（accountability）帶來了新的挑戰。現行的治理與法律標準要求在整個 AI 生命周期中落實當責性，然而對於這在早期 AI 開發中是如何被實踐的，我們所知甚少。開發人員在數據驅動警政中扮演著關鍵角色，卻往往落於傳統警察當責體系之外。本文是首次探討 AI 開發團隊在開發即時電腦視覺警政應用程式的過程中，如何詮釋其所感受到的當責性（felt accountability）的研究之一。透過訪談、觀察和焦點團體研究所得出的研究結果顯示，開發人員感受到的當責性被狹隘化為技術產出，而有關資料選擇、最終警方使用以及人工監督等問題則未獲得充分的處理。本研究闡明瞭技術指標與效能如何成為支撐開發人員與警察組織之間當責關係的主導規範，而其他規範——例如倫理與法律考量——則被邊緣化。"
   },
   {
    "doi": "10.1111/puar.70221",
@@ -752,26 +773,6 @@
    "abstract_zh": "選區劃分不公（gerrymandering）顛覆了美國精神，允許民意代表挑選選民，而非選民挑選民意代表，這是民主倒退的一種形式。一個公平的替代方案是建立在政治社群基礎上的巢狀立法與行政選區體系，這些社群需要並消耗公共服務與投資。巢狀結構讓居民對誰代表他們有明確的公民認知，並透過符合州政府公共行政地理的選區格局，確保代表性完整。借鏡公共行政、公共財政以及政治與經濟地理學，九項有序的規則將公共服務提供的地理學以及住家與工作的經濟地理學與民意代表職務連結起來，以一個從市議會選區（municipal wards）建立到美國眾議院選區的階層體系取代選區劃分不公。以愛荷華州的選區重劃程序為基礎，由無黨派機構和司法後盾來套用這些規則。巢狀結構透過讓議員成為公共服務與其選民之間具問責性的協調者，提高了選區劃分不公的政治成本。"
   },
   {
-   "doi": "10.1080/14719037.2026.2778621",
-   "title": "Algorithmic accountability in the development phase of an AI tool: case study of a computer vision policing application",
-   "abstract": "",
-   "authors": [
-    "Martijn Wessels",
-    "Marc Schuilenburg",
-    "René van Swaaningen"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2778621",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 20.0,
-   "matched": [
-    "ai",
-    "algorithm"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1111/puar.70205",
    "title": "Skills, Not Just Will: Experimental Evidence From Uganda on Transparency in Public Procurement",
    "abstract": "Governments are usually the largest purchasers of goods and services, creating significant opportunities for corruption. We study whether offering training and technical assistance to procurement officials in 50 Ugandan districts prompted them to publish procurement actions on an online public portal, as legally required. Among districts that received the training and technical assistance program, we randomized whether procurement officials received information in advance about their eligibility to earn a public award for adherence to these transparency standards. We use national administrative data across multiple financial years and 134 district governments to evaluate impacts. The training and technical assistance program increased the number and value of procurement actions uploaded several‐fold, while award eligibility did not have similarly large effects. These results suggest that motivation problems may be overemphasized in the fight against corruption. Building capacity in accounting and transparency could provide effective guardrails against corruption.",
@@ -1153,6 +1154,46 @@
    "abstract_zh": "本研究透過探討在威權治理脈絡下，部署承包商作為公共服務傳遞中的制度代罪羔羊所帶來的矛盾後果，推進了責任規避理論（blame avoidance theory）。本研究採用序列混合方法（sequential mixed methods approach），交叉驗證了從社群媒體言論之計算文本分析（$n = 12,035$ 則貼文）、檢驗危機與常規醫療情境下因果機制的兩項全國具代表性調查實驗（$n = 1,200$；$n = 2,080$），以及透過大規模計算驗證（$n = 96,037$ 則貼文）所得之證據。研究結果顯示，儘管外包策略成功轉移了責任，但它同時也削弱了公民對政府及整體政治體系的信任。此外，重複部署表現不佳的承包商會降低責任轉移的效果，並導致公民將更多責任歸咎於政府最初的外包決策。這些發現揭示了威權公共服務治理中的責任轉移策略如何產生反直覺的合法性結果，從而拓展了責任規避理論。"
   },
   {
+   "doi": "10.1080/14719037.2026.2781442",
+   "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China",
+   "abstract": "Bureaucratic formalism presents a perplexing governance paradox: its sharpest critics often reproduce it. This study investigates how Chinese local officials subjectively perceive the causes and functions of formalism as well as their coping strategies. We develop a multi-level framework integrating competing institutional logics, relational identity, and cognitive heuristics to unravel the subjective complexities. Using Q methodology, we analyse 71 Q-sorts from local bureaucrats in Southwestern China, structured around 36 statements spanning critical, adaptive, and defensive orientations. Findings reveal distinct factors capturing systematically heterogeneous subjective stances. This study advances a relational micro-foundation for bureaucratic behaviour under institutional hybridity.",
+   "authors": [
+    "Chunyan Ran",
+    "Alex Jingwei He"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2781442",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 14.0,
+   "matched": [
+    "bureaucra"
+   ],
+   "abstract_zh": "官僚形式主義呈現出一個"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2780074",
+   "title": "Advantageous versus disadvantageous distributive injustice and cooperative behaviour in a collective risk dilemma: evidence from a repeated threshold public goods game",
+   "abstract": "Citizen cooperation is essential for addressing collective-risk problems, yet distributive injustice may generate different behavioural responses among individuals occupying different allocation conditions. Using a repeated threshold public goods game, this study examines cooperation under disadvantageous and advantageous unfair-allocation distributions with a fair-allocation reference condition, and simultaneously examines the moderating effects of risk level and public service motivation (PSM). Results show a phenomenon of asymmetric cooperative behaviour: individuals under the disadvantageous unfair distribution cooperate significantly more than those under the advantageous unfair distribution. This gap narrows as either risk level or PSM increases. A three-way interaction further shows that the buffering role of PSM becomes substantially weaker under high risk. These findings show how distributive injustice, risk level, and PSM jointly shape citizen cooperation in collective-risk settings.",
+   "authors": [
+    "Xuemei Fang",
+    "Enhui Lv",
+    "Liang Cao",
+    "Binbin Peng",
+    "Jiaying He"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2780074",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 13.0,
+   "matched": [
+    "public service motivation",
+    "psm"
+   ],
+   "abstract_zh": "公民合作對於解決集體風險問題至關重要然而分配不公可能會在處於不同分配條件的個體之間產生不同的行為反應。本研究利用重複性門檻公共財賽局檢驗以公平分配為參考條件的不利與有利不公分配下的合作，並同時檢驗風險水準與公共服務動機（PSM）的調節效果。結果顯示了一種不對稱的合作行為現象：處於不利不公分配下的個體，其合作顯著多於處於有利不公分配下的個體。隨著風險水準或公共服務動機的增加，此一落差會隨之縮小。三way互動進一步顯示，在高風險情況下，公共服務動機的緩衝作用變得顯著較弱。這些發現顯示了分配不公、風險水準與公共服務動機如何共同形塑集體風險情境中的公民合作。"
+  },
+  {
    "doi": "10.1111/puar.70225",
    "title": "Is Public Sector a Better Place for Moms to Work? Exploring Sector Difference in Child Penalties on Women",
    "abstract": "With commonly stabler and more flexible working environment, is public sector a better place for moms to work? Theorizing child penalties from sector difference perspective, we argue that childbirth may cause less gender gaps in unemployment and earnings but greater gender disparities in working time commitments in the public sector since job stability and family‐friendliness may form gender norms that depreciate women's work in the public sector. We test our hypotheses by employing event study designs using data from China Family Panel Studies (2010–2022). We found that women public employees experienced smaller child penalties in unemployment and earnings while greater child penalties in working hours than private counterparts, which can be explained by greater family responsibilities and spousal depreciation of women's jobs after childbirth. This paper advances theories of gender equity in public administration by proposing distinct child penalties in the public sector that challenges conventional beliefs.",
@@ -1498,24 +1539,6 @@
    "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
   },
   {
-   "doi": "10.1080/14719037.2026.2781442",
-   "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China",
-   "abstract": "",
-   "authors": [
-    "Chunyan Ran",
-    "Alex Jingwei He"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2781442",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 8.0,
-   "matched": [
-    "bureaucra"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1080/10967494.2026.2728697",
    "title": "Reform for all? The limits of expertise in producing equitable outcomes",
    "abstract": "Administrative reforms often seek to improve performance by changing bureaucratic or professional expertise. Yet technical skills alone may not disrupt the forces that generate unequal outcomes across social groups. We argue that systemic bias shapes professionalization and discretionary judgment, limiting expertise-substitution reforms’ capacity to reduce racial disparities even when they improve average outcomes. We test this using a 2018 Dallas reform that deployed co-response teams pairing police officers with clinicians and social workers on mental health calls. A difference-in-­differences analysis across divisions finds significant reductions in psychiatric holds and arrests, but the gains concentrate among White male citizens; arrests of Black males increase significantly. A complementary incident-level analysis of the conditional probability of a coercive outcome points to a different pattern of heterogeneous effects: White males show a higher post-reform probability of psychiatric holds while Black females and Hispanic males experience lower ones. Both sets of findings shed new light on the scholarship of administrative reform and hold practical implications for both the impact of such programs and the ways in which they are evaluated.",
@@ -1715,6 +1738,25 @@
     "recruitment"
    ],
    "abstract_zh": "本研究將巴基斯坦的公共行政教育概念化為一個複雜系統，其中包含師資研究、課程設計、倫理培訓以及數位治理能力等教育投入，並透過由政治影響力、基於終身職的人力資源實踐以及精英主義文官傳統所形成的招募機制進行發展與轉化。本論文借鑑複雜系統理論，探討課程修訂、學術研究與政府實務之間微弱的回饋迴路（作為中介變項）如何助長持續存在的學用落差，並限制機構學習。此外，諸如體制僵化、後殖民行政文化、政治不穩定與國際影響等情境調節變項，與社會經濟及區域干擾變項相互交織，共同塑造了公共行政教育的成果。透過將巴基斯坦置於後殖民且具比較性的全球南方脈絡中，本研究為超越自由民主國家的公共行政學術研究做出貢獻，並提出一項系統導向的研究議程，以使公共行政教育能與開發中國家脈絡中的當代治理挑戰相契合。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2780781",
+   "title": "Reputation repair under fire: response strategies, crisis history, and severity in Chinese local government",
+   "abstract": "Organizational reputation is a critical asset for local governments, yet its malleability under a history of failure or severe damage remains insufficiently understood. Integrating Organizational Reputation Theory with Situational Crisis Communication Theory, this study examines how response strategies and adverse crisis contexts jointly shape citizens’ evaluations of local government. Drawing on 4,038 valid observations from an integrated factorial survey experiment with two subsets, we find that accommodative-first strategies consistently generate more favourable reputational evaluations than defensive-first strategies, including under adverse conditions. Crisis history and severity also reduce government reputation regardless of the strategy employed. Exploratory mechanism analyses further yield observational patterns suggesting responsibility‑attribution may link crisis history and severity to government reputation. These findings show that adverse contexts lower the reputational baseline without eliminating the reparative value of communication, clarifying the boundary conditions of crisis communication effectiveness in public organizations.",
+   "authors": [
+    "Hongxia Li",
+    "Rongrong Yao",
+    "Sicheng Chen"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2780781",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 4.0,
+   "matched": [
+    "survey experiment"
+   ],
+   "abstract_zh": "組織聲譽是地方政府至關重要的資產，然而其在經歷歷史失靈或嚴重損害時的可塑性，目前仍缺乏充分的理解。本研究結合組織聲譽理論與情境危機溝通理論，探討應對策略與不利的危機情境如何共同形塑公民對地方政府的評價。本研究利用包含兩個子集的整合因子調查實驗中所得的 4,038 個有效觀測值，發現無論是否處於不利條件下，優先採取妥協（accommodative-first）策略所產生的聲譽評價始終比優先採取防禦（defensive-first）策略更为 favorable（註：此處依台灣學術慣例翻譯為「更為正面」）。無論採用何種策略，危機歷史與嚴重性亦會降低政府聲譽。探索性機制分析進一步得出觀察到的模式，顯示責任歸屬可能將危機"
   },
   {
    "doi": "10.1080/14719037.2026.2748382",
@@ -3115,45 +3157,9 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.1080/14719037.2026.2780074",
-   "title": "Advantageous versus disadvantageous distributive injustice and cooperative behaviour in a collective risk dilemma: evidence from a repeated threshold public goods game",
-   "abstract": "",
-   "authors": [
-    "Xuemei Fang",
-    "Enhui Lv",
-    "Liang Cao",
-    "Binbin Peng",
-    "Jiaying He"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2780074",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1080/14719037.2026.2780781",
-   "title": "Reputation repair under fire: response strategies, crisis history, and severity in Chinese local government",
-   "abstract": "",
-   "authors": [
-    "Hongxia Li",
-    "Rongrong Yao",
-    "Sicheng Chen"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2780781",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1080/14719037.2026.2778620",
    "title": "Burden or resource? The effects of inclusive leadership training on public managers’ emotional and cognitive load",
-   "abstract": "",
+   "abstract": "Public institutions pursue inclusion-related goals, yet little is known about how inclusive leadership (IL) training affects public managers’ strain. Drawing on Job Demands-Resources theory, we argue IL training imposes demands by requiring uniqueness- and belongingness-oriented behaviours, while providing resources to cope with inclusion work. Using a mixed-method sequential explanatory design, we conducted a randomized field experiment with 113 principals assigned to uniqueness, belongingness, comprehensive, or control conditions. Only comprehensive training reduced emotional load, with no effect on cognitive load. Focus groups with 15 principals showed comprehensive-condition participants used more diverse coping strategies. Findings inform IL training design in public organizations.",
    "authors": [
     "Urszula Lagowska",
     "Liliane Furtado",
@@ -3166,7 +3172,7 @@
    "first_seen": "2026-12-19",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "公共機構追求與包容相關的目標，然而對於包容性領導（inclusive leadership, IL）培訓如何影響公部門管理者的工作負荷（strain），所知甚少。本研究基於工作要求－資源理論（Job Demands-Resources theory），主張IL培訓透過要求以獨特性與歸屬感為導向的行為來施加工作要求，同時也提供因應包容工作的資源。我們採用混合方法依序解釋型設計，對113名校長進行隨機現場實驗，將其分配至獨特性、歸屬感、綜合或控制組別。唯有綜合培訓能降低情緒負擔，對認知負擔則無影響。對15名校長進行的焦點團體訪談顯示，綜合培訓組的參與者使用了更多元的身心調適策略。本研究結果為公共組織中的IL培訓設計提供實務參考。"
   }
  ]
 }
