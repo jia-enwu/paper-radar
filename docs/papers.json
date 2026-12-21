@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:14:47+00:00",
+ "updated": "2026-12-21T00:49:45+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -3173,6 +3173,25 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "公共機構追求與包容相關的目標，然而對於包容性領導（inclusive leadership, IL）培訓如何影響公部門管理者的工作負荷（strain），所知甚少。本研究基於工作要求－資源理論（Job Demands-Resources theory），主張IL培訓透過要求以獨特性與歸屬感為導向的行為來施加工作要求，同時也提供因應包容工作的資源。我們採用混合方法依序解釋型設計，對113名校長進行隨機現場實驗，將其分配至獨特性、歸屬感、綜合或控制組別。唯有綜合培訓能降低情緒負擔，對認知負擔則無影響。對15名校長進行的焦點團體訪談顯示，綜合培訓組的參與者使用了更多元的身心調適策略。本研究結果為公共組織中的IL培訓設計提供實務參考。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2781448",
+   "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools",
+   "abstract": "",
+   "authors": [
+    "Ariel Maschke",
+    "Lehn Benjamin",
+    "Nicole P. Marwell",
+    "Jennifer E. Mosley",
+    "Mary Kay Gugerty"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2781448",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
   }
  ]
 }
