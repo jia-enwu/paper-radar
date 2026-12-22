@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:49:45+00:00",
+ "updated": "2026-12-22T02:57:26+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -174,28 +174,6 @@
     "bureaucra"
    ],
    "abstract_zh": "公共組織中的人口代表性，影響著多元公民的利益如何被看待與聽取。既有研究顯示，更具代表性的官僚體系能鼓勵代表性不足的群體，對為其服務的公共組織產生更高的親近感，例如藉由提升他們對這些組織的信任與參與度。STEM（科學、科技、工程與數學）教育是一個值得探討的重要場域，由於大多數教師為男性，使得女學生在這個日益重要的知識領域中，缺乏同性別的榜樣。此外，這種女性榜樣的缺乏在年輕時期尤其關鍵，因為學生通常在此時決定是否從事STEM專業。透過對來自五所以色列大學的STEM學生的深度訪談，我們探討了女性高中教師的積極代表性如何鼓勵了她們的女學生發展出自我效能感，並在STEM領域取得成功。此外，我們也闡明了這些教師過去的代表性行動如何塑造了她們女學生的職涯未來。我們的研究突顯了早期性別代表性在塑造教育與職涯機會方面的重要性。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2716270",
-   "title": "Socially oriented contracting and public employees’ job satisfaction: evidence from the federal small disadvantaged business program",
-   "abstract": "While contracting out is often viewed as having negative consequences for public employees, less attention has been paid to the positive outcomes certain types of contracting may have for them. In particular, recent scholarship proposes that contracting out may improve employees’ work attitudes when it emphasizes pro-social factors in the process. Using the case of the federal Small Disadvantaged Business (SDB) contracting program—which emphasizes diversity and equity in procurement—this study examines whether contracting programs that promote social outcomes are associated with public employees’ job satisfaction. Drawing from research on sector differences, person-organization fit, and representative bureaucracy, we hypothesize a positive association between SDB contracting efforts and job satisfaction, with employees from underrepresented backgrounds experiencing a more pronounced increase. Linking U.S. federal government contracting data to the Federal Employee Viewpoint Survey (FEVS), our analyses provide support for the hypotheses. The implications of these findings for government contracting and public human resource management are discussed.",
-   "authors": [
-    "Wan-Ju Hung",
-    "Yung-Yu Tsai"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2716270",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 41.0,
-   "matched": [
-    "representative bureaucracy",
-    "diversity",
-    "bureaucra",
-    "public employee",
-    "job satisfaction"
-   ],
-   "abstract_zh": "儘管委外常被視為對公務人員產生負面影響，但對於某些類型的委外可能帶來的正面效益，卻較少受到關注。尤其，近期學術研究指出，當委外過程強調親社會因素時，可能改善員工的工作態度。本研究以聯邦小型弱勢企業 (SDB) 委外計畫（該計畫強調採購中的多元性與公平性）為例，探討促進社會成果的委外計畫是否與公務人員的工作滿意度相關。借鑒於部門差異、人職契合與代表性官僚體制等研究，我們假設 SDB 委外措施與工作滿意度之間存在正向關聯，且來自弱勢背景的員工將經歷更顯著的提升。本研究結合美國聯邦政府委外資料與聯邦員工觀點調查 (FEVS)，分析結果支持了這些假設。本文討論了這些發現對於政府委外與公共人力資源管理的意涵。"
   },
   {
    "doi": "10.1080/14719037.2026.2778621",
@@ -675,24 +653,6 @@
     "corruption"
    ],
    "abstract_zh": "本研究探討功績任用與官僚自主性如何影響非洲政府的貪腐，以及反貪腐機構的獨立性與能力是否制約這些關係。採用雙向固定效果迴歸分析2013年至2021年間486個非洲國家的面板資料，我們發現官僚自主性與貪腐呈負相關，而功績任用與貪腐之間的關係則取決於反貪腐機構的能力：當這些機構缺乏能力追究政治人物與官僚的責任時，功績任用與貪腐呈正相關；隨著反貪腐機構能力的提升，這種關係會減弱並最終可能逆轉。反貪腐機構的獨立性與能力皆未單獨與貪腐相關。這些發現指出，若無相應投資以增強反貪腐機構的能力，公務員聘用專業化可能會適得其反，並揭示了反貪腐改革可能成功的條件。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2710329",
-   "title": "Motivated to exhaustion? Public service motivation, curvilinear strain, and the buffer of collaborative culture",
-   "abstract": "Public service motivation (PSM) is widely treated as a resource that strengthens engagement, yet excessive motivation may yield diminishing returns. Integrating the job demands-resources model, conservation of resources theory, and the too-much-of-a-good-thing logic, this study tests a curvilinear relationship between PSM and job exhaustion, and the moderating role of collaborative culture. Using a two-wave survey of 408 Korean public servants with a one-month lag, hierarchical regressions identify a U-shaped pattern: exhaustion declines at low-to-moderate PSM but rises beyond a threshold. Collaborative culture significantly flattens this curve, indicating that supportive, collective norms mitigate PSM-related strain at very high levels of PSM. The findings challenge the assumption that PSM is uniformly beneficial, recasting PSM as a conditional resource that can operate as a demand at high levels. The study clarifies when PSM is sustainable and positions collaboration as an actionable boundary condition, yielding implications for motivation theory and for the collaborative organization of public service.",
-   "authors": [
-    "Jiyun Baek"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2710329",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 21.0,
-   "matched": [
-    "public service motivation",
-    "psm"
-   ],
-   "abstract_zh": "公職服務動機 (PSM) 被廣泛視為一種強化投入的資源，然而，過度的動機可能會產生邊際效益遞減。本研究整合了工作要求-資源模型、資源保存理論以及好事過猶不及邏輯，檢驗了公職服務動機 (PSM) 與工作耗竭之間的曲線關係，以及協作文化的調節作用。本研究採用針對 408 名韓國公務人員的兩波段問卷調查（滯後一個月），層級迴歸分析發現了 U 型模式：耗竭程度在低至中等 PSM 水平時下降，但在超過某個閾值後上升。協作文化顯著地平緩了這條曲線，這表明支持性的集體規範在非常高水平的 PSM 下減輕了與 PSM 相關的壓力。研究結果挑戰了 PSM 始終一致有益的假設，將 PSM 重新定義為一種條件性資源，在高水平時可作為一種要求。本研究闡明了 PSM 何時是可持續的，並將協作定位為一個可操作的邊界條件，對於動機理論以及公職服務的協作組織產生了意涵。"
   },
   {
    "doi": "10.1080/14719037.2026.2750930",
@@ -1252,25 +1212,6 @@
    "abstract_zh": "公共組織的創新日益依賴公務人員的自主努力。然而，官僚體制與有限的自主權往往會制約創新工作行為（innovative work behaviour, IWB）。本研究聚焦於高度形式化的公共部門情境中，主管教練（managerial coaching）與創新工作行為之間的關聯。具體而言，本研究將主管教練視為一種發展型領導實務、工作滿意度與職涯滿意度視為態度中介路徑、角色清晰度視為情境條件，同時採用能力取徑（Capability Approach）作為互補的詮釋鏡頭。來自希臘 195 名公務人員的資料顯示，主管教練與創新工作行為呈正向關聯。對間接關聯的平行分析顯示，當兩者同時受檢視時，職涯滿意度保留了具統計顯著性的獨特間接關聯，而工作滿意度則否。角色清晰度與創新工作行為呈正向關聯，且在較高的角色清晰度水準下，教練與創新工作行為之間的關聯更為強烈。最後，本文亦討論了這些發現在理論與實務上的意涵。"
   },
   {
-   "doi": "10.1080/14719037.2026.2731445",
-   "title": "Bricolage in bureaucracies: public leadership and bricolage behaviour in turbulent situations",
-   "abstract": "Public employees increasingly face turbulent challenges in which principles such as foresight, planning, and consensus-seeking fall short. We examine bricolage as a robust governance strategy and conceptualize turbulence as a contextual moderator of the relationship between public leadership and bricolage behaviour. Based on survey data from 368 German public employees, the findings suggest that bricolage is less practiced under turbulent conditions. While rule-following leadership, contrary to expectations, becomes even more strongly and positively related to bricolage behaviour as conditions grow more turbulent, the positive association between accountability leadership and bricolage behaviour weakens substantially. Surprisingly, network governance leadership does not gain in importance. This study contributes to public administration research by further conceptualizing and exploring bricolage as a micro-level behavioural capacity in response to turbulence, by operationalizing turbulence as a graded situational stressor, and by demonstrating that turbulent contexts constitute a critical boundary condition for the exercise of public leadership.",
-   "authors": [
-    "Finn Kabatas",
-    "Rick Vogel"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2731445",
-   "date": "2026-09-21",
-   "first_seen": "2026-09-22",
-   "score": 10.0,
-   "matched": [
-    "bureaucra",
-    "public employee"
-   ],
-   "abstract_zh": "公務人員日益面臨動盪的挑戰，在這些挑戰中，諸如預見、規劃和尋求共識等原則往往力有未逮。本研究檢視拼湊（bricolage）作為一種穩健的治理策略，並將動盪概念化為公共領導與拼湊行為之間關係的情境調節變項。根據對368名德國公務人員的調查數據，研究結果顯示，在動盪情境下，拼湊行為較少被實踐。儘管遵循規則的領導方式，出乎意料地，隨著情境變得更加動盪，與拼湊行為的關係變得更強且更正向，但問責型領導與拼湊行為之間的正向關聯則顯著減弱。令人驚訝的是，網絡治理型領導的重要性並未增加。本研究對公共行政研究的貢獻在於，進一步將拼湊概念化並探討其作為回應動盪的微觀層面行為能力，將動盪操作化為一種分級的情境壓力源，並證明動盪情境構成了公共領導實踐的關鍵邊界條件。"
-  },
-  {
    "doi": "10.1080/14719037.2026.2743138",
    "title": "Decentralization as an anticorruption strategy: does revenue autonomy make a difference?",
    "abstract": "This study investigates how revenue autonomy is associated with documented municipal corruption risk, distinguishing between own-source tax and non-tax revenues. Drawing on public administration theories of decentralization, it adopts a meso-level analysis of Italian medium-to-large municipalities and relies on an event-based indicator derived from legally mandated anticorruption reports. The empirical strategy combines dynamic correlated random-effects logit, dynamic random-effects probit, and fixed-effects logit models, complemented by sensitivity analyses simulating under-reporting scenarios. Results indicate that higher levels of both tax and non-tax revenue autonomy are negatively associated with documented corruption risk. Tax autonomy shows stronger associations where political competition is higher, whereas the non-tax revenue pattern is more consistent with a service-based responsiveness logic. These findings, observed in the Italian municipal context, suggest that revenue autonomy is not a uniform anticorruption safeguard but an institutional feature whose relevance depends on revenue composition, accountability conditions, municipal capacity, and reporting practices.",
@@ -1539,27 +1480,6 @@
    "abstract_zh": "政府貪腐是全球關注的議題，每年造成國際經濟數兆美元的損失。儘管過往研究已提出各種組織層面與制度層面的解決方案，本探索性研究著重於公務人員在個人層面可以做些什麼，以減輕甚至預防貪腐行為。本研究報告了道德典範——這些人被第三方認定為保持個人廉潔的個體——面對系統性貪腐時所採用的策略。透過對來自7個國家的道德典範進行73次半結構式訪談，我們歸納出受訪者所採用的12個主要策略主題，本文將深入闡述。我們將這些行動「工具箱」依時間順序進行組織（亦即在收到參與貪腐活動的邀請之前、收到邀請之時以及之後）。這項針對個人層面反貪腐實踐的探討，對於實務工作者與學者均具啟示意義。"
   },
   {
-   "doi": "10.1080/10967494.2026.2728697",
-   "title": "Reform for all? The limits of expertise in producing equitable outcomes",
-   "abstract": "Administrative reforms often seek to improve performance by changing bureaucratic or professional expertise. Yet technical skills alone may not disrupt the forces that generate unequal outcomes across social groups. We argue that systemic bias shapes professionalization and discretionary judgment, limiting expertise-substitution reforms’ capacity to reduce racial disparities even when they improve average outcomes. We test this using a 2018 Dallas reform that deployed co-response teams pairing police officers with clinicians and social workers on mental health calls. A difference-in-­differences analysis across divisions finds significant reductions in psychiatric holds and arrests, but the gains concentrate among White male citizens; arrests of Black males increase significantly. A complementary incident-level analysis of the conditional probability of a coercive outcome points to a different pattern of heterogeneous effects: White males show a higher post-reform probability of psychiatric holds while Black females and Hispanic males experience lower ones. Both sets of findings shed new light on the scholarship of administrative reform and hold practical implications for both the impact of such programs and the ways in which they are evaluated.",
-   "authors": [
-    "Danyao Li",
-    "Sean Nicholson-Crotty",
-    "Jill Nicholson-Crotty",
-    "James E. Wright"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2728697",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 7.0,
-   "matched": [
-    "discretion",
-    "bureaucra"
-   ],
-   "abstract_zh": "行政改革常旨在透過改變官僚或專業專長來提升績效。然而，單憑技術技能可能無法打破造成社會群體間不平等結果的力量。我們認為，系統性偏見影響了專業化和自由裁量判斷，限制了專長替代改革在減少種族差異方面的能力，即使這些改革改善了平均結果。我們透過2018年達拉斯的一項改革來驗證此論點，該改革部署了協同應變團隊，將警官與臨床醫師和社工配對，以處理心理健康求助電話。針對不同分區的雙重差分分析發現，精神病強制留置和逮捕顯著減少，但這些成效主要集中在白人男性公民身上；非裔男性被捕人數則顯著增加。一項補充性的事件層級分析，針對強制性結果的條件機率，指出異質性影響的不同模式：白人男性在改革後精神病強制留置的機率更高，而非裔女性和拉丁裔男性則經歷較低的機率。這兩組研究結果為行政改革的學術研究提供了新見解，並對此類計畫的影響及其評估方式具有實務意涵。"
-  },
-  {
    "doi": "10.1111/puar.70234",
    "title": "Digging Into the Subsoil: Considering and Theorizing Human Services Delivery at the Sub‐Micro‐Level of the Public Service Ecosystem",
    "abstract": "Public services are often delivered in partnership with families and communities, yet these relationships receive limited attention within public service ecosystem (PSE) theory. Responding to call to develop the sub‐micro‐level of the PSE, we introduce the concept of subsoil sensitivity to foreground the family and community ecosystems that underpin public service value creation. These informal systems are active sites of value creation and destruction with sensitivities arising from their alignment or misalignment with public services. We propose legislative and policy nodes as connectors that translate macrolevel policy into microlevel practice. Drawing on child protection vignettes, we show how nodes create the conditions for interaction, while subsoil dynamics influence whether value is cocreated or codestroyed amid power asymmetries and differing belief systems. The paper extends the sub‐micro‐level of the PSE and offers a framework for examining family and community ecosystems in public service delivery.",
@@ -1650,23 +1570,6 @@
     "discretion"
    ],
    "abstract_zh": "公民參與被廣泛認可為民主治理的重要環節，然而實證研究往往根據所採用的方法來評估參與，而非其在行政程序中被組織的制度結構。本研究基於對289個接受聯邦區塊補助金的地方行政區的分析，將參與視為一種結構化的行政實踐，而非僅僅是各種參與方法的集合。透過對「綜合計畫」的歸納分析，本研究發展出四種參與結構的類型學：「最低限度合規」、「結構化諮詢」、「制度化諮詢」和「嵌入式參與」。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2710326",
-   "title": "Differentiating distributed leadership: introducing distributed professional development leadership and its motivational consequences",
-   "abstract": "Traditional hierarchical approaches to governing and leading public professionals have not always proven successful, and integrative and hybrid perspectives on professionalism are therefore receiving increasing attention. This study integrates professional development leadership (PDL) and distributed leadership (DL) theory and introduces the concept of distributed professional development leadership (D-PDL). D-PDL implies that employees without formal leadership responsibilities are engaged in core PDL activities focused on facilitating and realizing a shared understanding of professionalism within the scope of organizational goals. The study theorizes that professionals’ engagement in D-PDL leads to more autonomous motivation than engagement in generic DL, which covers a broad range of leadership activities that are disconnected from the professional core task. Survey data from approximately 2,400 Danish medical doctors support the theoretical framework and show that doctors’ engagement in D-PDL is associated with more intrinsic motivation and public service motivation, whereas their engagement in generic DL is primarily associated with extrinsic motivation. The study emphasizes the relevance of moving PDL beyond a leader-centric concept and of distinguishing between different types of DL activities.",
-   "authors": [
-    "Clara Siboni Lund"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2710326",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 4.0,
-   "matched": [
-    "public service motivation"
-   ],
-   "abstract_zh": "傳統上，治理與領導公共專業人員的階層式方法並非總能證明成功，因此，關於專業精神的整合性與混合式觀點正日益受到關注。本研究整合了專業發展領導（PDL）與分散式領導（DL）理論，並引入了分散式專業發展領導（D-PDL）的概念。D-PDL意指沒有正式領導職責的員工，在組織目標範圍內，參與著重於促進並實現專業精神共同理解的核心PDL活動。本研究理論化指出，專業人員參與D-PDL會比參與一般性分散式領導（其涵蓋廣泛且脫離專業核心任務的領導活動）帶來更高的自主動機。來自約2,400名丹麥醫師的調查數據支持此理論框架，並顯示醫師參與D-PDL與更高的內在動機和公共服務動機相關，而他們參與一般性分散式領導則主要與外在動機相關。本研究強調將PDL從以領導者為中心的觀念中拓展出來，並區分不同類型分散式領導活動的重要性。"
   },
   {
    "doi": "10.1080/14719037.2026.2750929",
@@ -1871,54 +1774,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "政府同時接收到來自上級機關、同儕管轄區和社會大眾的線索，然而，現有研究鮮少解釋政府如何決定哪些線索值得佔用稀缺的議程空間。本研究提出一個關於政府關注的跨來源佐證觀點，並主張當訊號獲得來自結構上不同來源的線索佐證時，其影響力會更大，因為匯聚能減少模糊性，並使議題顯得重要、具正當性且可執行。本研究利用政府工作報告和百度指數衡量對數位政府的關注，並針對2012年至2024年間的283個中國城市，估計雙向固定效果模型。我們發現上級、同儕和公眾的關注各自與地方關注呈正相關。這些訊號也相互強化：上級關注強化了同儕關注和公眾關注與地方關注的關聯，而同儕關注則強化了公眾關注與地方關注的關聯。時間模式亦有所不同：上級關注與地方關注的關聯在後期變得更強，同儕關注的關聯大致保持穩定，而公眾關注的關聯則趨於強化。這些發現透過顯示政府關注是訊號詮釋的關係性與組態性結果，而非對孤立制度壓力的加總反應，從而推進了注意力分配理論。"
-  },
-  {
-   "doi": "10.1111/puar.70198",
-   "title": "Propaganda, Administrative Deformation, and the Erosion of State Capacity: The Case of the “Censorship Industrial Complex”",
-   "abstract": "This paper examines how a propaganda frame alleging the existence of a “Censorship Industrial Complex” was institutionalized and then helped justify the dismantling of US election information resilience infrastructure across multiple federal agencies. Drawing on documentary evidence and process tracing, we show how political entrepreneurs reframed routine, non‐coercive election information coordination and communication practices as a covert censorship regime targeting conservative speech. The article argues that this case is best understood as administrative deformation: weakly evidenced claims were laundered into higher‐status venues, including congressional investigations, litigation, executive action, and budget rationales, where they altered the incentive environment facing public agencies. The result was staff reductions, program cuts, and chilling effects, and weakened state capacity in a core domain of democratic administration. We conclude with recommendations for protecting administrative resilience under conditions of narrative attack.",
-   "authors": [
-    "Renée DiResta",
-    "Dean Jackson"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70198",
-   "date": "2026-09-21",
-   "first_seen": "2026-09-22",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "本研究旨在探討一個宣稱存在「審查工業複合體」的宣傳框架如何被制度化，並進而合理化橫跨多個聯邦機構的美國選舉資訊韌性基礎設施的瓦解。借鑒文獻證據和過程追蹤，我們展示了政治企業家如何將例行性、非強制性的選舉資訊協調與溝通實踐，重新定義為一個針對保守派言論的秘密審查機制。本文認為此案例最能被理解為行政變形：證據薄弱的主張被洗白進入更高層級的場域，包括國會調查、訴訟、行政行動和預算理由，在這些場域中，它們改變了公共機構所面臨的激勵環境。結果導致人員縮減、計畫削減和寒蟬效應，以及民主行政核心領域的國家能力弱化。我們最後提出在敘事攻擊條件下保護行政韌性的建議。"
-  },
-  {
-   "doi": "10.1111/puar.70208",
-   "title": "Managing Collaboration Dynamics Under Pressure: Lessons From the COVID ‐19 Medical Supply Shortage",
-   "abstract": "In crisis responses such as the COVID‐19 medical supply shortage, senior policy makers often emphasize urgency, a strategy that prioritizes the rapid achievement of intermediate goals. While this approach can drive swift action, it also introduces challenges and trade‐offs that can hinder collaboration toward long‐term success. These challenges often arise from misalignment between organizational norms and priorities of collaborating partners, which can undermine legitimacy and performance. Policymakers should consider how personnel composition, such as large military contingents, shapes task force culture and operational dynamics. Even in fast‐moving crises, clearly aligning roles, goals, and timelines from the start can reduce confusion, while leaders must navigate cultural norms and challenge ingrained practices to support collaboration.",
-   "authors": [
-    "Christopher Bowers",
-    "Qian Hu",
-    "James L. Olds"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70208",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "在COVID-19醫療物資短缺等危機應變中，高階決策者常強調緊急性，此策略優先考量快速達成中期目標。儘管這種做法能推動迅速行動，但也帶來挑戰與權衡取捨，可能阻礙邁向長期成功的合作。這些挑戰常源於合作夥伴的組織規範與優先事項未能對齊，這可能損害合法性與績效。決策者應考量人員組成（例如大規模軍事特遣隊）如何塑造任務編組文化與運作動態。即使在快速變化的危機中，從一開始就明確對齊角色、目標與時間表能減少混亂；同時，領導者必須應對文化規範並挑戰根深蒂固的慣例以支持合作。"
-  },
-  {
-   "doi": "10.1111/puar.70202",
-   "title": "The Fragility of Merit: Presidential Power and the Civil Service Under Trump. By J. EdwardKellough, New York: Routledge, 2024. 152 pp. $52.99 (paperback). ISBN: 978‐1‐03‐265634‐2; $190.00 (hardcover). ISBN: 978‐1‐03‐265637‐3",
-   "abstract": "The author of the book under review, Dr. J. Edward Kellough, served as the chair of the reviewer's doctoral dissertation committee at the University of Georgia.",
-   "authors": [
-    "Nayeong Kim"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70202",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "本書作者傑‧愛德華‧凱洛（J. Edward Kellough）博士，曾擔任筆者於喬治亞大學博士學位論文委員會之主席。"
   },
   {
    "doi": "10.1111/puar.70211",
@@ -2276,6 +2131,25 @@
    "abstract_zh": "本研究探討當一項改革要求兩個具有不同行政傳統與專業導向的公部門組織進行整合時，公部門管理者如何形塑公部門內部混雜性。本研究以佛蘭德斯市鎮與公共社會福利中心 (PCSWs) 的政治與行政整合為研究對象，根據2018年及2022年從13個地方政府案例中蒐集的35份訪談資料。本研究採用制度工作觀點，比較行動者如何運用規範性、常規性與文化認知性行動，以整合—或刻意區隔—結構、常規與認同。這些案例呈現出四種混雜形式：融合型、區段型、隔離型與阻斷型。融合型案例與跨組織領域中制度上更廣泛的工作組合相關，而區段型與隔離型案例則展現出更具界限的努力，阻斷型案例則以刻意阻礙整合工作為特徵。這些研究結果顯示，相同的正式指令可以產生不同的組織產出，因為地方行動者在執行該指令的工作範圍與組合上有所差異。本研究提出一種過程導向的公部門內部混雜性論述，並將刻意阻礙視為一種獨特的界線維護機制。"
   },
   {
+   "doi": "10.1093/jopart/muag042",
+   "title": "The conditional effects of light touch communications: administrative burden, failure points, and program take-up",
+   "abstract": "A growing movement in public management research focuses on identifying the most effective burden reduction strategies for improving access to public services. Despite the prevalence of low-cost or “light-touch” communications interventions, we know little about the conditions under which they increase program access. Building on the idea of “failure points” in a policy process, we propose a conditional effectiveness framework: light-touch communications may improve upstream procedural outcomes but fail to increase downstream take-up when other unaddressed barriers like redemption costs remain high. We use this framework to interpret findings from three pre-registered randomized controlled trials (over 1 million participants in total) conducted in partnership with the U.S. Social Security Administration. We evaluate revised outreach materials designed to reduce learning costs for the Ticket to Work program, which provides employment services to disability beneficiaries. The redesigned mailings aimed to increase take-up by simplifying language, clarifying action steps, and emphasizing eligibility and benefits. Results show modest increases in information-seeking behavior (+0.2 to +0.8pp increase in the probability of a Helpline call) but no corresponding increase in program take-up. Even when light-touch communications mitigate early-stage informational frictions, other administrative burdens may prevent people from passing all of the relevant failure points and completing enrollment. Our research contributes to the literature on burden reduction, encouraging scholars to explore the conditions under which burden reduction strategies may fail to shift downstream outcomes due to other barriers in the ­beneficiary journey.",
+   "authors": [
+    "Bill Schultz",
+    "Elizabeth Bell",
+    "Sebastian Jilke",
+    "Rekha Balu",
+    "Elana Safran"
+   ],
+   "journal": "Journal of Public Administration Research and Theory",
+   "url": "https://doi.org/10.1093/jopart/muag042",
+   "date": "2026-11-26",
+   "first_seen": "2026-12-22",
+   "score": 2.0,
+   "matched": [],
+   "abstract_zh": "公共管理研究中日益興起的趨勢，聚焦於識別最有效的負擔減輕策略，以改善公共服務的可近性。儘管低成本或「輕量接觸」（light-touch）的溝通介入措施十分普遍，但我們對於這類措施能提高方案參與度的條件所知甚少。基於政策過程中的「失敗點」（failure points）概念，我們提出一個條件式效用框架：當其他未獲解決的障礙（如兌現成本）仍然很高時，輕量接觸的溝通或許能改善上游的程序結果，卻無法增加下游的參與率。我們運用此框架來解釋三項預先註冊之隨機對照試驗的研究結果，該試驗與美國社會安全局（U.S. Social Security Administration）合作進行，總參與人數超過100萬。我們評估了旨在降低「工作券計畫」（Ticket to Work program，該計畫為身心障礙津貼受領者提供就業服務）學習成本的修訂版外展宣導資料。重新設計的郵件旨在透過簡化語言、釐清行動步驟以及強調資格與福利來提高參與率。結果顯示，尋求資訊的行为有微幅增加（撥打求助專線電話的機率增加0.2至0.8個百分點），但方案參與率並未隨之增加。即使輕量接觸的溝通緩解了早期的資訊摩擦，其他行政負擔仍可能阻礙民眾通過所有相關的失敗點並完成註冊。本研究對減輕負擔的文獻有所貢獻，並鼓勵學者探討在受益人歷程中，因存在其他障礙而導致減輕負擔策略無法改變下游結果的條件。"
+  },
+  {
    "doi": "10.1111/puar.70242",
    "title": "Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points",
    "abstract": "Research on evaluations of government performance shows that citizens assess outcomes relative to reference points. We extend this literature by examining how informal and formal reference points influence media reactions to municipal financial performance. Our analysis is based on nearly 6000 news articles covering the finances of individual Swedish municipalities. Media reactions are captured using a GenAI‐generated sentiment score for each article, which we relate to municipal performance through fixed‐effects regressions. We provide evidence that media sentiment is more positive when outcomes exceed financial reference points, and that formal reference points (the approved budget and the balanced‐budget requirement) have estimated associations that are 1.4–4.5 times larger than those of informal ones (peer and historical comparisons). Nonparametric analyses show that the performance–sentiment relationship is nonlinear: sentiment is most responsive near the reference points, with the association weakening as performance moves farther away.",
@@ -2359,53 +2233,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
-  },
-  {
-   "doi": "10.1111/padm.70096",
-   "title": "Regulatory Capture, Public Trust and Pro‐Environmental Behaviors",
-   "abstract": "Regulatory capture, where special interests steer regulation away from public interest, is widely discussed, but its broader public consequences remain underexplored. We explore the relationship between perceived regulatory capture, public trust and pro‐environmental behaviors using online survey data in China. Findings show that perceived material and information capture (the latter measured with a single scenario‐based proxy) have significant negative associations with public trust in local ( b = −0.154, −0.105) and central government ( b = −0.087, −0.064). Direct associations with non‐activist pro‐environmental behaviors in the public sphere are consistently negative and supported by bootstrapped confidence intervals across specifications (material: β = −0.066 to −0.082; information: β = −0.036 to −0.047), whereas several corresponding private sphere associations are not. Indirect associations are supported only in selected models. These findings highlight the public implications of regulatory capture, distinguishing material and information capture, and extend understanding of public trust and pro‐environmental behaviors.",
-   "authors": [
-    "Songsong Chen",
-    "Jianhua Xu"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70096",
-   "date": "2026-09-21",
-   "first_seen": "2026-09-22",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "監管俘虜，即特殊利益團體使監管偏離公共利益，雖廣受討論，但其更廣泛的公共後果仍未充分探討。本研究利用中國的線上問卷調查資料，探討感知監管俘虜、公眾信任與親環境行為之間的關係。研究結果顯示，感知物質俘虜與資訊俘虜（後者以單一情境式代理變數衡量）與公眾對地方政府（b = −0.154, −0.105）和中央政府（b = −0.087, −0.064）的信任有顯著負相關。與公共領域中非激進主義親環境行為的直接關聯始終呈負相關，並在不同模型設定下，獲得拔靴法信賴區間的支持（物質俘虜：β = −0.066 至 −0.082；資訊俘虜：β = −0.036 至 −0.047），然而數個對應的私人領域關聯則不顯著。間接關聯僅在選定的模型中獲得支持。這些研究結果突顯了監管俘虜的公共意涵，區分了物質俘虜與資訊俘虜，並擴展了對公眾信任與親環境行為的理解。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2706792",
-   "title": "Arrested development: how performance regimes constrain changes to public sector performance measurement",
-   "abstract": "Public sector organizations increasingly operate within broader performance regimes—the wider systems of rules, actors, and practices that shape how performance is measured and managed—yet little research has examined how these regimes enable or block attempts of public sector organizations to redesign their performance measurement (PM) systems. This study addresses that gap by developing an analytical framework built around the concept of lock-in mechanisms, which provides a structured way to identify regulatory, material, behavioral and discursive barriers to the redesign of public sector PM. This framework is then applied to the performance regime governing Danish employment services, where municipal job centers are actively trying to redesign their PM systems to better reflect client experiences and value creation. Our findings reveal that redesign efforts are constrained by lock-in mechanisms operating at three distinct levels: within the institutional context, mechanisms entrench upward accountability as the dominant purpose of PM; at the level of performance actors, mechanisms preserve rigid boundaries between those who are measured and those who do the measuring; and at the level of performance interventions, mechanisms sustain top-down uses of performance information, limiting more bottom-up approaches.",
-   "authors": [
-    "Niklas Andreas Andersen"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2706792",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "公部門組織日益在更廣泛的績效體制中運作——這些體制是由規則、參與者與實踐所構成，並塑造了績效衡量與管理的方式——然而，鮮少有研究探討這些體制如何促成或阻礙公部門組織重新設計其績效衡量（PM）系統的嘗試。本研究旨在彌補此一空白，透過發展一個圍繞著「鎖定機制」概念所建構的分析框架，該框架提供了一種結構化的方式，用以識別阻礙公部門績效衡量（PM）系統重新設計的規範性、物質性、行為性與論述性障礙。接著，本研究將此框架應用於規範丹麥就業服務的績效體制，其中市政就業中心正積極嘗試重新設計其績效衡量（PM）系統，以期更好地反映客戶經驗與價值創造。我們的研究結果顯示，重新設計的努力受到在三個不同層面運作的鎖定機制所限制：在制度脈絡層面，這些機制將向上問責制鞏固為績效衡量（PM）的主要目的；在績效參與者層面，這些機制維持了被衡量者與衡量者之間僵化的界線；而在績效干預措施層面，這些機制維持了績效資訊的由上而下使用，限制了更多由下而上的方法。"
-  },
-  {
-   "doi": "10.1080/10967494.2026.2709450",
-   "title": "Revisiting the venerable debate on strategy content and public service performance",
-   "abstract": "Strategy content is an inherent part of the strategic management of public service organizations. Venerable research on strategy content proposes that organizations with the strategic stance of a prospector (i.e. innovation-oriented) outperform a defender (i.e. core business-oriented) in terms of public service performance (PSP), while a reactor (i.e. awaits instructions) negatively associates with PSP. Previous reviews have supported these propositions, but they have relied on binary integration techniques. We present meta-analytic evidence (articles = 22, effect sizes = 88) of the extent to which strategy content matters for PSP. Our findings support expectations; however, the overall effect sizes are not major: small to moderate for prospectors and trivial for defenders and reactors. Strategy content matters at least somewhat but is hardly a silver bullet and needs to be considered in relation to broader strategy processes and practices. Variation in effect sizes is uncovered via moderator analysis. A prospector strategy appears more pronounced when performance is measured as an index or output (less well for effectiveness and efficiency) and for multi-purpose organizations. A defender strategy is associated with enhancing outputs and for single-purpose organizations. In conclusion, we reconsider the venerable tenets of the strategy content–PSP relationship and stipulate an agenda for future research.",
-   "authors": [
-    "Richard M. Walker",
-    "Bert George"
-   ],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2709450",
-   "date": "2026-09-22",
-   "first_seen": "2026-09-22",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "策略內容是公共服務組織策略管理中不可或缺的一部分。關於策略內容的經典研究指出，採取開拓者（即創新導向）策略立場的組織在公共服務績效（PSP）方面優於防禦者（即核心業務導向），而反應者（即等待指令）則與PSP呈負相關。先前的文獻回顧支持這些主張，但它們仰賴二元整合技術。我們呈現了策略內容對於PSP重要性程度的統合分析證據（論文數 = 22，效果量 = 88）。我們的研究結果符合預期；然而，整體效果量並不顯著：開拓者為小到中等，而防禦者和反應者則微不足道。策略內容至少具備一定程度的重要性，但絕非萬靈丹，需要結合更廣泛的策略流程與實踐來考量。透過調節變項分析，我們揭示了效果量的變異。當績效以指標或產出衡量時（對於有效性和效率則較不顯著），以及對於多功能組織而言，開拓者策略顯得更為顯著。防禦者策略則與提升產出以及單一功能組織相關。總之，我們重新審視了策略內容與PSP關係的經典原則，並為未來研究提出了議程。"
   },
   {
    "doi": "10.1080/14719037.2026.2737343",
@@ -3177,7 +3004,7 @@
   {
    "doi": "10.1080/14719037.2026.2781448",
    "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools",
-   "abstract": "",
+   "abstract": "For decades, studies have documented a gap between policy intent and policy results. One theorized reason for this gap is the challenge of balancing coercion and flexibility in multi-level implementation contexts. In this paper we identify and conceptualize a novel policy tool intended to address this longstanding tension in public management scholarship: the evidence clearinghouse. Our empirical case is the Title IV-E Clearinghouse, the first evidence clearinghouse used as a policy tool in United States federal policy. Findings from a two-year qualitative study of one state’s implementation process demonstrate that, while the Clearinghouse supported some administrative flexibility by offering a selection of approved practices, state and county administrators believed that, as a policy tool, the Clearinghouse process was too restrictive to improve equitable service delivery and identified significant manageability concerns. These assessments limited the degree to which federal policy priorities were taken up locally, curbing the policy’s initial promise.",
    "authors": [
     "Ariel Maschke",
     "Lehn Benjamin",
@@ -3191,7 +3018,7 @@
    "first_seen": "2026-12-21",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "數十年來，許多研究記錄了政策意圖與政策結果之間的落差。造成此落差的一個理論化原因，在於多層級執行情境中平衡強制性與彈性所面臨的挑戰。在本文中，我們辨識並概念化了一項旨在解決公共管理學術界中這項長期緊張關係的新穎政策工具：證據資料庫（evidence clearinghouse）。我們的實證案例是第四章E類證據資料庫（Title IV-E Clearinghouse），這是美國聯邦政策中首度被用作政策工具的證據資料庫。對某州執行過程進行為期兩年的質性研究結果顯示，儘管該資料庫透過提供一系列核准的實務做法來支援某程度的行政彈性，但州及郡級管理者認為，作為一項政策工具，該資料庫的流程過於侷限，無助於改善公平的服務傳遞，並引發了顯著的可管理性疑慮。這些評估限制了聯邦政策優先事項在地方上被採納的程度，因而削弱了該政策最初的願景。"
   }
  ]
 }
