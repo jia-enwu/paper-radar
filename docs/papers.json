@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:57:26+00:00",
+ "updated": "2026-12-23T01:51:47+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -216,6 +216,28 @@
     "natural experiment"
    ],
    "abstract_zh": "隨著科技進步放寬資訊限制，政府的關注焦點和政策議程將如何轉變？斷續平衡理論將議程設定的動態與政府有限的資訊處理能力連結，然而，對於人工智慧（AI）等科技進步是否以及如何影響政策議程，我們卻知之甚少。本文提出一個「條件式數位斷續框架」，旨在闡明科技進步驅動議程轉變的條件。本研究以中國實施人工智慧倡議作為準自然實驗，發現政府關注呈現斷續模式。AI 增加了對科技的關注，預示著漸進式的變化，但對整體政府關注的影響卻微乎其微。這種選擇性影響源於 AI 對資訊處理的不對稱效應。具體而言，AI 顯著增加了基於採購的資訊數量指標，這與政府對科技領域的更高關注相關；然而，在相應的資訊品質指標中卻未觀察到顯著變化，這與其對整體政府關注的有限影響相符。"
+  },
+  {
+   "doi": "10.1177/0734371x261515503",
+   "title": "GenAI Training Willingness in Public Organizations: The Role of Private and Work-Related AI Use",
+   "abstract": "This study examines associations between private and work-related artificial intelligence (AI) use and public employees’ stated willingness to attend free or institution-funded generative AI (GenAI) training. We analyzed cross-sectional survey data from 1,461 employees of public organizations in Poland using logistic regression and sensitivity analyses. Both forms of AI use were positively associated with willingness, with a numerically larger estimate for private use. In the binary model, positive willingness showed an inverted-U relationship with self-rated GenAI skills, peaking at moderate levels. Among employees not using AI at work, private use remained associated with willingness after adjustment for control variables and general training orientation. These findings highlight differences in willingness before participation and suggest that experience acquired outside work may be relevant to interest in formal development. Because enrollment and competence gains were not observed, developmental self-selection remains a possible implication rather than an established process.",
+   "authors": [
+    "Kacper Sieciński",
+    "Łukasz Popławski",
+    "Marian Oliński"
+   ],
+   "journal": "Review of Public Personnel Administration",
+   "url": "https://doi.org/10.1177/0734371x261515503",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 38.0,
+   "matched": [
+    "artificial intelligence",
+    "ai",
+    "generative",
+    "public employee"
+   ],
+   "abstract_zh": "本研究探討私人與工作相關的人工智慧（AI）使用情形，與公務人員表達參加免費或機構資助之生成式AI（GenAI）培訓意願之間的關聯。我們利用波蘭公共組織1,461名員工的橫斷面調查數據，採用邏輯斯迴歸與敏感度分析進行分析。這兩種形式的AI使用與培訓意願皆呈正相關，其中私人使用的估計值在數值上較大。在二元模型中，積極的意願與自我評估的GenAI技能呈倒U型關係，在水準適中時達到峰值。在工作未使用AI的員工中，經調整控制變項與一般培訓傾向後，私人使用仍與培訓意願相關。這些發現凸顯了參與前的意願差異，並表明工作以外獲得的經驗可能與對正式發展的興趣有關。由於未觀察到註冊率與能力的提升，發展性的自我選擇仍可能是一種意涵，而非既定的過程。"
   },
   {
    "doi": "10.1111/puar.70206",
