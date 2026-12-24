@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:51:47+00:00",
+ "updated": "2026-12-24T02:02:54+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -109,6 +109,29 @@
     "difference-in-differences"
    ],
    "abstract_zh": "預測演算法在公共行政領域中日益被用於支援第一線決策，但關於其如何影響官僚能力的證據仍然有限。本研究利用NCANDS資料（2010-2023年）和堆疊雙重差分設計，檢視美國兒童保護服務中縣級預測篩選工具的採用情況。利用錯開式採納的特點，我發現開啟的調查案件總數沒有變化，但經證實的調查案件比例卻顯著下降（約15%）。這些結果與營運能力提升的說法不符，反而更符合錯誤分類侵蝕分析能力的解釋。這些發現與「常規化順從」的機制一致：在工作量和問責壓力下，演算法的建議可能成為程序上可辯護的預設選項。總體而言，本研究認為預測篩選並非預設就能提升能力，因為常規化順從可能損害官僚工作中至關重要的專業判斷。"
+  },
+  {
+   "doi": "10.1111/puar.70239",
+   "title": "Algorithmic Opacity Meets Organizational Capacity: The Institutional Landscape of Artificial Intelligence Adoption in Local Governments",
+   "abstract": "Artificial intelligence (AI) presents a tempting means for overcoming capacity limitations in local governments. To date, the public administration literature has not addressed how capacity‐related disparities between governments in metropolitan regions are shaping this transition. This study conceptualizes AI adoption as a form of reinforcement learning, highlighting the nexus between functional and political fragmentation, explore–exploit tradeoffs, and AI expansion in local governments. We find that fragmentation in metropolitan regions dampens both current and prospective AI utilization and creates conditions wherein disparate, suboptimal outcomes across metropolitan regions could arise. Current adoption of AI tools is driven by larger, “high capability” cities developing technical skills and mechanisms for functional collective action across bureaucratic silos. This advantage strengthens in metropolitan regions with greater governmental fragmentation. Meanwhile, administrative concerns over security, citizen trust, and AI‐related knowledge gaps are more predictive of potential AI uses than similar concerns over equity, collaboration, or workforce displacement.",
+   "authors": [
+    "Aaron Deslatte",
+    "Eric Stokan"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70239",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 54.0,
+   "matched": [
+    "artificial intelligence",
+    "ai",
+    "algorithm",
+    "predictive",
+    "bureaucra",
+    "citizen trust"
+   ],
+   "abstract_zh": "人工智慧（AI）為地方政府克服能力限制提供了極具吸引力的手段。迄今為止，公共行政文獻尚未探討都會區各政府之間與能力相關的差距如何形塑這項轉型。本研究將 AI 採用概念化為一種強化學習形式，突顯了都會區的功能性與政治性碎片化、探索與利用（explore–exploit）之間的取捨，以及地方政府中 AI 的擴張之間的連結。我們發現，都會區的碎片化會抑制當前與未來的 AI 利用，並創造出可能在都會區內部產生差異化且次佳結果的條件。目前 AI 工具的採用，是由具備技術能力與跨科層壁壘之功能性集體行動機制的較大型「高效能」城市所驅動。這種優勢在政府碎片化程度更高的都會區中會更加強化。同時，相較於對公平性、協作或勞動力替代的擔憂，行政部門對資安、公民信任以及 AI 相關知識落差的擔憂，更能預測潛在的 AI 應用。"
   },
   {
    "doi": "10.1111/puar.70195",
@@ -939,6 +962,47 @@
    "abstract_zh": "公務員在提供公共服務時，常會便宜行事。當這些便宜行事的決策受到刻板印象或偏見影響時，公民可能會遭受不平等待遇。本研究探討美國住宅管理機構和公園管理處的官僚，是否會根據公民的政治意識形態進行歧視。本研究採用一項預先註冊的 2 × 3 電子郵件審計實驗（樣本數為 974），檢驗當公民表達保守觀點、自由派觀點或未表明政治觀點時，官僚的回應程度是否有所不同。結果顯示，街頭官僚對表達保守觀點的公民，比對未表明政治觀點的公民，更有可能做出回應。然而，對表達自由派觀點的公民與未表明政治觀點的公民，其回應程度並無差異。然而，當官僚提供回覆時，表達自由派觀點的公民會收到更具幫助的回覆。交互作用模型表明，對於表達自由派觀點公民的回應程度，在公共住宅管理機構和公園管理處之間存在差異。這些研究結果表明，政治意識形態可能會影響官僚的回應程度，進而對公共服務提供的公平性產生影響。"
   },
   {
+   "doi": "10.1111/puar.70249",
+   "title": "To Defer or to Defy? Judicial Specialization Versus Administrative Expertise",
+   "abstract": "Courts traditionally defer to the administrative expertise. However, a global trend of judicial specialization is disrupting this dynamic, creating a “battle of experts.” Yet, little is known about whether specialized judges are more inclined to challenge administrative authority and how administrative experts respond. Analyzing 2736 Chinese patent administrative judgments (2015–2020), we find that judges with technical backgrounds are more likely to overturn administrative decisions as their experience grows. In response, administrative experts are less likely to appeal reversals by dual‐expertise judges with technical backgrounds and substantial judicial experience. However, when these reversals rely more on technical than legal reasoning, administrative experts are more likely to appeal, consistent with efforts to reclaim their professional jurisdiction. In addition, high judicial workload and role conflict reduce judges' likelihood to challenge administrative experts. This study makes a twofold contribution to the rule of law of public administration and bureaucratic discretion literature.",
+   "authors": [
+    "Tianhao Chen",
+    "Yipo Su"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70249",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 17.0,
+   "matched": [
+    "bureaucratic discretion",
+    "discretion",
+    "bureaucra"
+   ],
+   "abstract_zh": "傳統上，法院向來尊重行政專長。然而，全球司法專門化的趨勢正在打破這種互動關係，並引發了「專家之爭」。然而，對於具備專業背景的法官是否更傾向於挑戰行政權威，以及行政專家將如何反應，我們所"
+  },
+  {
+   "doi": "10.1111/puar.70247",
+   "title": "Structured Diversity: The Reconstruction of Public Administration Education in Postcommunist Romania",
+   "abstract": "The article examines how public administration (PA) became an academic field in post‐1989 Romania and why it took this form. Using neo‐institutional field theory, we explain the field through two opposing forces: convergence pressures from regulators, funding rules, and transnational networks, and founding faculties' imprint. We combine administrative data, regulatory documents, literature, 19 expert conversations, and our three decades of participation. Four mechanisms distinguish Romania from its neighbors: dual imprinting at founding; regulatory accommodation of diversity by accreditation‐body scholars; credential‐driven demand without a consolidated state training school; and international brokerage by a small core of programs. Together they produced structured diversity: rapid, decentralized expansion (72 bachelor's programs, 32 universities), a shared normative core, and persistent heterogeneity in orientation and quality. The case suggests postcommunist PA pathways (marginalization, state centralization, decentralized expansion) depend on how credential demand, state training capacity, and scholars' regulatory access combine. We offer propositions for comparative research.",
+   "authors": [
+    "Călin E. Hințea",
+    "Bogdana Neamțu",
+    "Tudor C. Țiclău",
+    "Marius C. Profiroiu"
+   ],
+   "journal": "Public Administration Review",
+   "url": "https://doi.org/10.1111/puar.70247",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 17.0,
+   "matched": [
+    "diversity",
+    "administrative data"
+   ],
+   "abstract_zh": "本文探討公共行政學（PA）如何在1989年後的羅馬尼亞成為一個學術領域，以及它為何呈現這種面貌。運用新制度主義場域理論，我們透過兩種對立的力量來解釋這個場域：來自監管機構、資助規則和跨國網絡的趨同壓力，以及創校學系的烙印。我們結合了行政數據、監管文件、文獻、19場專家訪談，以及我們三十年的參與經驗。有四個機制使羅馬尼亞有別於其鄰國：創校時的雙重烙印；評鑑機構學者對多元的監管調適；在缺乏整合性國家培訓學校情況下由文憑驅動的需求；以及由一小核心學程進行的國際中介。這些因素共同產出了結構化的多元性：快速且去中心化的擴張（72個學士學程、32所大學）、共享的規範核心，以及在方向與品質上的持續異質性。此案例顯示，後共產主義公共行政的發展路徑（邊緣化、國家集中化、去中心化擴張）取決於文憑需求、國家培訓能力以及學者對監管管道的取得三者如何結合。我們為比較研究提出若干命題。"
+  },
+  {
    "doi": "10.1111/puar.70199",
    "title": "Citizens' Expectations vs. Recruitment Signals: Are Public Administrations Trying to Attract the Ideal Public Servant?",
    "abstract": "Job advertisements play a crucial role in attracting applicants, yet little is known about how closely they reflect the values citizens expect from public servants. Drawing on signaling theory and prior research on citizens' normative expectations of ideal public servants, this study employs a large language model to analyze 1825 job advertisements from health and transportation departments across seven U.S. states. Compared to the values citizens associate with ideal public servants in previous research, job advertisements predominantly emphasize values, such as expertise and dedication, while undersignaling relational values like serviceability, responsiveness, and honesty. Our findings suggest a misalignment between the values signaled in recruitment practices and those citizens associate with the ideal public servant. By adopting a citizen‐driven perspective, this study prompts scholars and public managers to question recruitment practices that may underemphasize values citizens prioritize in public servants, potentially limiting public administrations' ability to attract qualified candidates.",
@@ -994,24 +1058,6 @@
     "turnover"
    ],
    "abstract_zh": "矯正工作艱鉅、危險且炎熱。美國許多監獄缺乏空調，導致受刑人與負責監督他們的基層官僚皆身處酷熱環境。本文探討在夏季酷熱無空調的環境下工作，對矯正人員離職率的影響，研究資料來自 2010 年至 2023 年間德州刑事司法廳 (TDCJ) 68 所監獄近六萬名員工的人事紀錄。研究結果顯示，在 COVID-19 疫情爆發前，經驗最少的基層員工中，於沒有空調與有空調的監獄工作者之間，離職機率的差異在最炎熱的月份比最涼爽的月份平均高出 0.33 個百分點，這相較於基準離職率約有 12% 的變化。粗略估計顯示，安裝空調以解決人力不足問題，其成本與德州刑事司法廳 (TDCJ) 應對高離職率的標準做法——提高薪資——相當。"
-  },
-  {
-   "doi": "10.1177/0734371x261486652",
-   "title": "Classification Drift: Decisions Passing Quietly but Compounding Inequity",
-   "abstract": "Public-sector classification systems accumulate classification drift, a widening gap between what employees actually do, how their work is described, and how they are compensated. Because classification shapes pay, role comparison, and internal equity at scale, classification drift quietly compounds into measurable inequity. At a large U.S. urban public school district (the District), this drift manifested as 435 employees sharing the title “Specialist” across 24 pay grades ($47,000–$125,000). This article describes PRISM (Progressive Refinement and Intelligence Synthesis Model), a multi-model AI framework developed with a research-university partner’s Data Science Institute that introduces validation friction at high-stakes decision points. Rather than automating approvals, PRISM surfaces disagreement between independent AI models and routes ambiguous cases to human reviewers with a structured evidence package. Across 992 positions, 173 cases (17%) were flagged for escalated review. This article describes what public HR offices, with or without AI, can do to address classification drift.",
-   "authors": [
-    "Wayne Birch",
-    "Martin Renfro"
-   ],
-   "journal": "Review of Public Personnel Administration",
-   "url": "https://doi.org/10.1177/0734371x261486652",
-   "date": "2026-09-23",
-   "first_seen": "2026-09-24",
-   "score": 15.0,
-   "matched": [
-    "ai"
-   ],
-   "abstract_zh": "公部門職務分類系統累積了「職務分類漂移」，這是一種在員工實際從事的工作、其工作內容的描述方式以及他們獲得報酬的方式之間日益擴大的落差。由於職務分類會大規模地影響薪資、職位比較和內部公平性，職務分類漂移會悄然累積成可衡量的失衡。在美國一個大型都會區公立學區（以下簡稱「該學區」），這種漂移現象表現為435名員工共用「專員」職稱，橫跨24個薪資等級（年薪47,000美元至125,000美元）。本文介紹了PRISM（漸進式精煉與智慧整合模型），這是一個與某研究型大學合作夥伴的資料科學研究所共同開發的多模型人工智慧框架，該框架在高風險決策點引入了驗證摩擦。PRISM並非自動化核准，而是揭示獨立人工智慧模型之間的分歧，並將模糊不清的案例轉交給人類審閱者，並附帶結構化的證據包。在992個職位中，有173個案例（佔17%）被標記為需升級審查。本文闡述了公部門人資辦公室，無論是否導入人工智慧，可以如何應對職務分類漂移。"
   },
   {
    "doi": "10.1177/0734371x261497117",
@@ -1575,6 +1621,23 @@
     "artificial intelligence"
    ],
    "abstract_zh": "公共價值日益被用於評估人工智慧、機器人與物聯網等第四次工業革命（4IR）技術。透過對89篇出版品進行系統性文獻回顧，我們探討公共價值研究能從此領域學到什麼。4IR學術研究利用公共價值來描述技術效益、民主期望、服務成果與制度合法性，但往往鮮少與公共管理理論結合。我們認為，4IR技術揭露了兩個概念上的問題：一是將公共價值（public value）與公眾價值（public values）相混淆，二是需要更精確地將「信任」理論化，因其正從人類行動者與制度轉移至數位系統。"
+  },
+  {
+   "doi": "10.1177/0734371x261518017",
+   "title": "Book Review: Political Storms and the Federal Workforce: How Volatile Environments Alter Career Choices Book Review: Bringing Politics into Federal Turnover Research AliS. B. (2025). Political Storms and the Federal Workforce: How Volatile Environments Alter Career Choices (1st ed). New York: Routledge. 214 pp. ISBN-13: 978-0367434298.",
+   "abstract": "",
+   "authors": [
+    "Md Al Hasib"
+   ],
+   "journal": "Review of Public Personnel Administration",
+   "url": "https://doi.org/10.1177/0734371x261518017",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 6.0,
+   "matched": [
+    "turnover"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1177/02750740261498857",
@@ -2255,39 +2318,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2737343",
-   "title": "Executive agencies in developing countries: the case of the parastatal organizations in Suriname",
-   "abstract": "This article compares agencification in developing and OECD countries, illustrated by the case of Suriname. Findings show that developing countries prefer statutory bodies and SOEs. Motives for establishment are economic development and the provision of collective goods; typical motives from OECD countries are not present. Patronage plays a major role, and governance and accountability relations are generally weak. Based on these findings, existing agencification theory should include motives that are specific to developing countries, such as pressure from international organizations; pay attention to colonial legacies and acknowledge that agencification in developing countries is much less driven by NPM.",
-   "authors": [
-    "Sandra van Thiel"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2737343",
-   "date": "2026-09-23",
-   "first_seen": "2026-09-24",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "本文比較開發中國家與OECD國家的機構化現象，並以蘇利南為例。研究結果顯示，開發中國家偏好法定機構與國營企業。其設立動機為經濟發展與提供公共財；OECD國家的典型動機並未出現。恩庇侍從扮演重要角色，且治理與課責關係普遍薄弱。根據這些發現，現有的機構化理論應納入開發中國家特有的動機，例如來自國際組織的壓力；應關注殖民遺緒，並承認開發中國家的機構化較少受到新公共管理 (NPM) 的驅動。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2728027",
-   "title": "Design anthropology for transforming power relations in societal transitions",
-   "abstract": "This article makes the argument that design can serve the purpose of transforming power relations in societal transitions. The article discusses diverse theories of power and their relationship to design, whereby it considers aspects of agency, relationality and scale. Using a design anthropology approach, a theoretical framework is defined for the empirical study of power. The framework is operationalized in a local energy transition project in Amsterdam Southeast. In this empirical study, we describe three power relations that were encountered, the design interventions performed, and their transformative outcomes. Finally, the broader implications for design in societal transitions are discussed.",
-   "authors": [
-    "Gijs van Leeuwen",
-    "Abhigyan Singh",
-    "Bregje F. van Eekelen",
-    "David Keyson"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2728027",
-   "date": "2026-09-23",
-   "first_seen": "2026-09-24",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "本文主張設計在社會轉型中能發揮轉化權力關係的作用。本文探討多元的權力理論及其與設計的關係，其中考量了能動性、關係性與尺度的面向。運用設計人類學取徑，本文界定了一個用於權力實證研究的理論框架。此框架被操作化於阿姆斯特丹東南區的一個地方能源轉型計畫中。在此實證研究中，我們描述了所遭遇的三種權力關係、所執行的設計介入及其轉化性成果。最後，本文討論了設計在社會轉型中更廣泛的意涵。"
   },
   {
    "doi": "10.1080/10967494.2026.2732480",
@@ -3041,6 +3071,24 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "數十年來，許多研究記錄了政策意圖與政策結果之間的落差。造成此落差的一個理論化原因，在於多層級執行情境中平衡強制性與彈性所面臨的挑戰。在本文中，我們辨識並概念化了一項旨在解決公共管理學術界中這項長期緊張關係的新穎政策工具：證據資料庫（evidence clearinghouse）。我們的實證案例是第四章E類證據資料庫（Title IV-E Clearinghouse），這是美國聯邦政策中首度被用作政策工具的證據資料庫。對某州執行過程進行為期兩年的質性研究結果顯示，儘管該資料庫透過提供一系列核准的實務做法來支援某程度的行政彈性，但州及郡級管理者認為，作為一項政策工具，該資料庫的流程過於侷限，無助於改善公平的服務傳遞，並引發了顯著的可管理性疑慮。這些評估限制了聯邦政策優先事項在地方上被採納的程度，因而削弱了該政策最初的願景。"
+  },
+  {
+   "doi": "10.1080/14719037.2026.2781443",
+   "title": "Governing public sector digitalization: the enabling and constraining dynamics of hybrid governance",
+   "abstract": "",
+   "authors": [
+    "Joyce Zoe Banks",
+    "Iuliia Spycher",
+    "Oliver Neumann",
+    "Adrian Ritz"
+   ],
+   "journal": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2781443",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
   }
  ]
 }
