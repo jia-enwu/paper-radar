@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:02:54+00:00",
+ "updated": "2026-12-25T02:00:03+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -175,6 +175,26 @@
     "transparency"
    ],
    "abstract_zh": "Kettl指出，公共行政正遭遇一場危機，其根源在於學者與實務工作者之間，以及該領域核心理念與當前治理議題之間的鴻溝日益擴大。我們將政府採納人工智慧（AI）視為一個關鍵範例。AI從根本上轉變了公共組織，重新分配人類與演算法之間的任務與裁量權，將工具理性嵌入行政流程，並重塑權力結構。這些發展挑戰了公共行政的三個長期支柱：官僚中立、政治與行政二分法，以及民主治理。我們主張，任何擬議的「第四條道路」都必須以民主韌性與科技治理為核心，納入演算法透明度要求與參與式治理結構，以維護公共價值，尤其是民主價值。"
+  },
+  {
+   "doi": "10.1093/jopart/muag044",
+   "title": "Digital Street-Level Discretion, Policy Domains, and Public Value Trade-offs",
+   "abstract": "Advancements in artificial intelligence and related technologies have accelerated the digital transformation of street-level discretion, with the perceptions of citizens, as direct recipients, central to its legitimacy. This study investigates how the public perceives the trade-off between procedural fairness and responsiveness in the shift from human discretion to digital discretion, an enduring value tension inherent to street-level bureaucracy. Based on three survey-experimental studies conducted in China (N = 4,600), this study finds that digital discretion is generally perceived as enhancing procedural fairness, but at the expense of responsiveness to individual needs. The findings offer suggestive evidence that this trade-off may be more pronounced in regulatory enforcement than in the public service domain, although support was not consistent across studies. They also suggest that augmented discretion, by combining digital assistance with human final judgment, may preserve the perceived procedural-fairness advantage of digital tools while maintaining greater responsiveness to individual circumstances than fully digital discretion. This study advances understanding of how street-level digitalization reshapes public value trade-offs and offers implications for designing digital discretionary systems.",
+   "authors": [
+    "Hao Xu"
+   ],
+   "journal": "Journal of Public Administration Research and Theory",
+   "url": "https://doi.org/10.1093/jopart/muag044",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 50.0,
+   "matched": [
+    "artificial intelligence",
+    "discretion",
+    "street-level",
+    "bureaucra"
+   ],
+   "abstract_zh": "人工智慧及相關技術的進步加速了基層裁量權的數位化轉型，而身為直接接收者的公民之觀感，則是其合法性的核心。本研究探討大眾在從人工裁量轉向數位裁量（基層官僚體系中固有的持久價值張力）的過程中，如何看待程序公正與回應性之間的權衡。基於在中國進行的三項調查實驗研究（N = 4,600），本研究發現，大眾普遍認為數位裁量提升了程序公正，但卻以犧牲對個人需求的應對能力（回應性）為代價。研究結果提供了暗示性證據，表明這種權衡在監管執法領域可能比在公共服務領域更為顯著，儘管各研究之間的支持情況並不一致。研究亦指出，擴增式裁量（結合數位輔助與人工最終決斷）既能保留數位工具在程序公正上的優勢，又能比完全數位化的裁量維持更高針對個人情境的回應性。本研究推進了對基層數位化如何重塑公共價值權衡的理解，並為設計數位裁量系統提供了實務啟示。"
   },
   {
    "doi": "10.1080/10967494.2026.2758171",
@@ -657,27 +677,6 @@
     "psm"
    ],
    "abstract_zh": "本研究透過檢視公共服務動機 (PSM) 與累積生理壓力暴露之間的關係，提出一個新的視角。我們使用透過毛髮皮質醇濃度 (HCC) 測量的累積皮質醇暴露，以捕捉市政官員壓力系統的持續活化。儘管 PSM 通常被視為一種正向力量，但先前研究也將其與壓力及職業倦怠連結。本研究並非僅將壓力視為一種結果，而是檢視生理壓力暴露的變異是否與 PSM 的不同面向相關。運用縱向調查數據，我們發現皮質醇暴露與情感性 PSM 之間存在 U 型關聯。對於非情感性 PSM 則未發現顯著關係。這些發現指出，持續的生理壓力暴露可能與較低和較高程度的動機皆相關，取決於其情感成分。透過結合生物學和態度數據，本研究強調了將神經生物學視角整合至公共行政研究中的價值。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2738908",
-   "title": "Psychological safety, motivations and change-oriented organizational citizenship behaviour in emergency managers",
-   "abstract": "Fostering change-oriented organizational citizenship behaviour (CO-OCB) is critical for resilience-building in the public sector, yet the psychological mechanisms driving such behaviour among emergency managers remain underexplored. Drawing on a survey of 869 public employees from emergency management agencies in China, this study examines how psychological safety, creative self-efficacy (CSE), and public service motivation (PSM) influence CO-OCB and tests the moderating role of work autonomy. Results reveal that psychological safety and PSM positively predict CO-OCB, whereas CSE unexpectedly suppresses the effect of psychological safety. Notably, work autonomy moderates the impacts of CSE and PSM on CO-OCB. These findings reveal how psychological safety shapes change-oriented behaviour through distinct but interrelated competence-related and motivational mechanisms within bureaucratic contexts. This study advances public-sector innovation theory by uncovering the nuanced role of psychological safety and by emphasizing the importance of public service motivation in enhancing organizational resilience during institutional reforms and crises.",
-   "authors": [
-    "Hui Yin",
-    "Ziqiang Han"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2738908",
-   "date": "2026-09-24",
-   "first_seen": "2026-09-25",
-   "score": 22.0,
-   "matched": [
-    "bureaucra",
-    "public employee",
-    "public service motivation",
-    "psm"
-   ],
-   "abstract_zh": "促進變革導向組織公民行為 (CO-OCB) 對於公共部門的韌性建立至關重要，然而，在緊急應變管理人員中，驅動此類行為的心理機制仍未被充分探討。本研究基於對中國869名緊急應變管理機構公務員的調查，探討心理安全感、創造性自我效能 (CSE) 和公共服務動機 (PSM) 如何影響變革導向組織公民行為 (CO-OCB)，並檢驗工作自主性的調節作用。結果顯示，心理安全感和公共服務動機 (PSM) 正向預測變革導向組織公民行為 (CO-OCB)，而創造性自我效能 (CSE) 卻意外地抑制了心理安全感的影響。值得注意的是，工作自主性調節了創造性自我效能 (CSE) 和公共服務動機 (PSM) 對變革導向組織公民行為 (CO-OCB) 的影響。這些研究結果揭示了心理安全感如何在官僚體制背景下，透過獨特但相互關聯的能力相關和動機機制塑造變革導向行為。本研究透過揭示心理安全感的細緻作用，並強調公共服務動機在體制改革和危機期間提升組織韌性的重要性，進一步推進了公共部門創新理論。"
   },
   {
    "doi": "10.1080/10967494.2026.2718927",
@@ -1861,23 +1860,6 @@
    "abstract_zh": "政府同時接收到來自上級機關、同儕管轄區和社會大眾的線索，然而，現有研究鮮少解釋政府如何決定哪些線索值得佔用稀缺的議程空間。本研究提出一個關於政府關注的跨來源佐證觀點，並主張當訊號獲得來自結構上不同來源的線索佐證時，其影響力會更大，因為匯聚能減少模糊性，並使議題顯得重要、具正當性且可執行。本研究利用政府工作報告和百度指數衡量對數位政府的關注，並針對2012年至2024年間的283個中國城市，估計雙向固定效果模型。我們發現上級、同儕和公眾的關注各自與地方關注呈正相關。這些訊號也相互強化：上級關注強化了同儕關注和公眾關注與地方關注的關聯，而同儕關注則強化了公眾關注與地方關注的關聯。時間模式亦有所不同：上級關注與地方關注的關聯在後期變得更強，同儕關注的關聯大致保持穩定，而公眾關注的關聯則趨於強化。這些發現透過顯示政府關注是訊號詮釋的關係性與組態性結果，而非對孤立制度壓力的加總反應，從而推進了注意力分配理論。"
   },
   {
-   "doi": "10.1111/puar.70211",
-   "title": "Small Polity, Hybrid Administration, International Research: Public Administration in Switzerland",
-   "abstract": "Switzerland presents a most peculiar political system whose institutional idiosyncrasies shape not only the practice of public administration but also the scientific study thereof. This country study presents the development and state of both public administration as practice and Public Administration as a scholarly discipline. It argues that both are largely determined by three properties of Switzerland as a political context and field of study: Semi‐direct democracy turns the administration into an important political actor. The “Milizsystem” (Switzerland's tradition of non‐professionalized, part‐time public engagement) enables hybrid careers between the public and private sectors and produces a structurally weaker political class that the professional administration regularly outmaneuvers. And the small size of the country has pushed the discipline toward international orientation while simultaneously entangling researchers with their object of study. Taken together, the Swiss case illustrates how political institutions do not merely constrain public administration but fundamentally constitute it.",
-   "authors": [
-    "Fritz Sager",
-    "Adrian Ritz",
-    "Johanna Hornung"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70211",
-   "date": "2026-09-24",
-   "first_seen": "2026-09-25",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": "瑞士擁有一個極為獨特的政治體制，其制度上的特殊性不僅塑造了公共行政的實踐，也影響了對其進行的學術研究。本國別研究闡述了作為實踐的公共行政以及作為學術學科的公共行政學的發展與現況。本文認為，兩者主要由瑞士作為政治脈絡與研究領域的三個特點所決定：半直接民主使行政機關成為重要的政治參與者；「Milizsystem」（瑞士非專業化、兼職的公共參與傳統）促成了公共部門與私人部門之間的混合型職涯，並產生了結構上較弱勢的政治階層，該階層常被專業行政機關所勝過；此外，國家幅員小推動該學科走向國際化，同時也使研究者與其研究對象緊密連結。總而言之，瑞士的案例說明了政治制度不僅僅是限制公共行政，而是從根本上構成它。"
-  },
-  {
    "doi": "10.1111/puar.70212",
    "title": "Correction to “Celebrating 86 Years”",
    "abstract": "",
@@ -2320,17 +2302,21 @@
    "abstract_zh": "本文旨在探討共享式領導如何在內部創業團隊中萌芽，以及它如何制約公部門組織的創新能力。實證研究場域為巴西開發銀行（BNDES）的內部計畫「ideiaLab」，該計畫旨在動員員工驅動的創新。本研究採用深度個案研究法，結合團隊成員的半結構化訪談與文件分析，並運用紮根理論來追蹤不同領導組態的發展過程。研究提出了一個程序性框架，將團隊動機、關係凝聚與分散式專業知識串聯至不同的共享式領導模式，同時突顯了跨界實務與高階主管贊助在該計畫所促成之創新成果中所發揮的賦能作用。本文透過釐清將共享式領導動態與組織問題解決能力連結在一起的機制，不僅豐富了關於公部門創新、領導力與創新治理的理論辯論，也為在受規則約束、階層化及官僚化的環境中設計內部創業計畫提供了實務參考。"
   },
   {
-   "doi": "10.1080/10967494.2026.2732480",
-   "title": "Announcing the 2024 and 2025 best article awards",
-   "abstract": "",
-   "authors": [],
-   "journal": "International Public Management Journal",
-   "url": "https://doi.org/10.1080/10967494.2026.2732480",
-   "date": "2026-09-24",
-   "first_seen": "2026-09-25",
-   "score": 0.0,
+   "doi": "10.1093/jopart/muag043",
+   "title": "Advancing Equity in Collaborative Governance Regimes: Community Assemblies as Deliberative Extensions",
+   "abstract": "Collaborative governance can diversify participation in policy decision-making but fail to expand the influence of communities with limited political power. We examine a pilot in Washington State, wherein collaborative governance regimes adopted community assemblies as deliberative extensions for engaging and elevating the policy priorities of marginalized communities. This layered arrangement designates assemblies as community-controlled spaces, and distances government from the deliberative process. Deliberative democracy theory endorses this approach on the condition that forums are connected to formal decision-making bodies, contrasting with collaborative governance theory that prioritizes cross-sectoral dialogue. We conduct a process study based on 18 interviews theoretical propositions that stipulate how assemblies navigate the tension between community control and CGR-connectedness to advance community-defined policy change. Analysis involves more than 1,000 pages of assembly records, 98 participant surveys, and 18 semi-structured interviews. Findings show that community assemblies increase participants’ civic capacity, but that policy-relevant knowledge and government champion(s) are important assets for ensuring assembly decisions are incorporated into government work. We contribute to collaborative governance scholarship by assessing community assemblies as a methodology for increasing marginalized communities’ input, and offer new insights on designing layered arrangements that can give deliberative forums meaningful influence in formal governing institutions while preserving their independence.",
+   "authors": [
+    "Katherine R Cheng",
+    "Cory L Struthers",
+    "Esther Min"
+   ],
+   "journal": "Journal of Public Administration Research and Theory",
+   "url": "https://doi.org/10.1093/jopart/muag043",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 2.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "協力治理能夠使政策決策的參與多元化，但往往無法擴大政治權力有限之社群的影響力。我們檢視了華盛頓州的一個試驗計畫，其中協力治理機制採用了社區大會作為審議的延伸，以促進並提升邊緣化社群的政策優先事項。這種分層安排將社區大會指定為由社區控制的空間，並使政府與審議過程保持距離。審議民主理論贊成這種做法，條件是論壇必須與正式的決策機構相連，這與優先重視跨部門對話的協力治理理論形成了對比。我們基於理論命題進行了一項過程研究，探討社區大會如何應對社區控制與協力治理機制連結性之間的張力，以推進由社區定義的政策變革。分析涵蓋了超過 1,000 頁的社區大會記錄、98 份參與者問卷調查，以及 18 場半結構化訪談。研究結果顯示，社區大會提升了參與者的公民能力，但政策相關知識與政府支持者（推動者）是確保大會決策被納入政府工作的重要資產。我們透過評估社區大會作為增加邊緣化社群意見輸入的方法，對協力治理學術研究做出貢獻，並為設計分層安排提供新的見解，使審議論壇在保有獨立性的同時，能在正式治理機構中發揮實質影響力。"
   },
   {
    "doi": "10.1080/14719037.2026.2736656",
@@ -3075,7 +3061,7 @@
   {
    "doi": "10.1080/14719037.2026.2781443",
    "title": "Governing public sector digitalization: the enabling and constraining dynamics of hybrid governance",
-   "abstract": "",
+   "abstract": "Public organizations pursue digitalization seeking efficiency, inclusiveness, and modernization, yet frequent failures undermine this potential. Governance-related challenges are linked to these failures, but governance itself has rarely been the object of inquiry. We examine how governance modes are operationalized in 14 digitalization initiatives across seven Swiss public organizations identifying three governance capabilities supporting success: integration, responsiveness, and adaptability. While agile and networked governance can enact these capabilities, realizing this potential requires effective enablement by other modes. Success depends less on adopting a single mode than on whether governance arrangements enable one another, offering a relational account of hybrid governance.",
    "authors": [
     "Joyce Zoe Banks",
     "Iuliia Spycher",
@@ -3088,7 +3074,7 @@
    "first_seen": "2026-12-24",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": ""
+   "abstract_zh": "公共組織追求數位化以尋求效率、包容性與現代化，然而頻繁的失敗卻削弱了這種潛力。與治理相關的挑戰與這些失敗息息相關，但治理本身卻很少成為探究的主體。我們檢視了瑞士七個公共組織中14個數位化倡議如何將治理模式付諸實施，並識別出支援成功的的三種治理能力：整合性、回應性與適應性。雖然敏捷式與網絡式治理能展現這些能力，但要實現此潛力，則需要其他模式的有效賦能。成功與否與其說取決於採用單一模式，不如說取決於治理安排之間是否能相互賦能，從而為混合治理提供了一種關係觀點。"
   }
  ]
 }
