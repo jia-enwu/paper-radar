@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:00:03+00:00",
+ "updated": "2026-12-26T01:54:44+00:00",
  "papers": [
   {
    "doi": "10.1111/puar.70201",
@@ -134,26 +134,6 @@
    "abstract_zh": "人工智慧（AI）為地方政府克服能力限制提供了極具吸引力的手段。迄今為止，公共行政文獻尚未探討都會區各政府之間與能力相關的差距如何形塑這項轉型。本研究將 AI 採用概念化為一種強化學習形式，突顯了都會區的功能性與政治性碎片化、探索與利用（explore–exploit）之間的取捨，以及地方政府中 AI 的擴張之間的連結。我們發現，都會區的碎片化會抑制當前與未來的 AI 利用，並創造出可能在都會區內部產生差異化且次佳結果的條件。目前 AI 工具的採用，是由具備技術能力與跨科層壁壘之功能性集體行動機制的較大型「高效能」城市所驅動。這種優勢在政府碎片化程度更高的都會區中會更加強化。同時，相較於對公平性、協作或勞動力替代的擔憂，行政部門對資安、公民信任以及 AI 相關知識落差的擔憂，更能預測潛在的 AI 應用。"
   },
   {
-   "doi": "10.1111/puar.70195",
-   "title": "The DOGE Experiment: Algorithmic Governance, Operational Capture, and the Case for Hybrid Intelligence",
-   "abstract": "This study examines the Department of Government Efficiency (DOGE) as a case of algorithmic governance whose stated purpose, improving federal efficiency, diverged systematically from its operational effect: enabling unprecedented private‐sector access to federal data systems while dismantling the oversight and civil‐service infrastructure that constrains such access. Drawing on state capacity, bounded rationality, organizational learning, and public value theory, the analysis demonstrates that the conventional efficiency‐failure reading, though correct on its own terms, obscures what made DOGE structurally distinct from the Grace Commission, the National Performance Review, the President's Management Agenda, and Program Assessment Rating Tool, and the Government Performance and Results Modernization Act. The article advances hybrid intelligence, structured human‐AI collaboration with protected institutional capacity, as a paradigm resisting both reform failure and algorithmic capture. International implementations operationalize it. The analysis contributes a stated‐versus‐operational‐goal analytic to the AI governance literature and identifies legislative grounding as a precondition for durable reform.",
-   "authors": [
-    "Haris Alibašić"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70195",
-   "date": "2026-09-25",
-   "first_seen": "2026-09-26",
-   "score": 52.0,
-   "matched": [
-    "ai",
-    "algorithmic governance",
-    "algorithm",
-    "legislative"
-   ],
-   "abstract_zh": "本研究檢視政府效率部 (DOGE) 作為演算法治理的一個案例，其宣稱的目標——提升聯邦效率——系統性地偏離了其實際運作效果：促成前所未有的私部門存取聯邦資料系統，同時瓦解了限制此類存取的監督與文官體系基礎設施。借鑒國家能力、有限理性、組織學習和公共價值理論，本分析指出，傳統的效率失靈解讀，儘管其本身正確，卻掩蓋了DOGE在結構上與葛瑞斯委員會 (Grace Commission)、國家績效評估 (National Performance Review)、總統管理議程 (President's Management Agenda)、計畫評估評級工具 (Program Assessment Rating Tool) 以及政府績效與成果現代化法案 (Government Performance and Results Modernization Act) 的根本差異。本文提出混合智慧——一種具備受保護之制度能力的結構化人機協作——作為一種能夠抵禦改革失敗和演算法劫持的典範。國際實踐已將其付諸實踐。本分析貢獻了一種「宣稱目標與實際運作目標」的分析框架至人工智慧治理文獻，並將立法基礎識別為持久改革的先決條件。"
-  },
-  {
    "doi": "10.1111/puar.70218",
    "title": "Reply to Kettl: Beyond Bureaucracy: Why AI Demands a Fourth Way in Public Administration",
    "abstract": "Kettl argues public administration faces a crisis rooted in widening gaps between scholars and practitioners and between the field's core ideas and current governance issues. We identify a critical example: artificial intelligence (AI) adoption in government. AI fundamentally transforms public organizations, redistributing tasks and discretion between humans and algorithms, embedding instrumental rationality into administrative processes, and reconfiguring authority structures. These developments challenge three longstanding pillars of public administration: bureaucratic neutrality, the politics‐administration dichotomy, and democratic governance. We argue that any proposed “Fourth Way” must center democratic resilience and technological stewardship, incorporating algorithmic transparency requirements and participatory governance structures that preserve public—and especially democratic—values.",
@@ -283,27 +263,6 @@
    "abstract_zh": "本研究探討私人與工作相關的人工智慧（AI）使用情形，與公務人員表達參加免費或機構資助之生成式AI（GenAI）培訓意願之間的關聯。我們利用波蘭公共組織1,461名員工的橫斷面調查數據，採用邏輯斯迴歸與敏感度分析進行分析。這兩種形式的AI使用與培訓意願皆呈正相關，其中私人使用的估計值在數值上較大。在二元模型中，積極的意願與自我評估的GenAI技能呈倒U型關係，在水準適中時達到峰值。在工作未使用AI的員工中，經調整控制變項與一般培訓傾向後，私人使用仍與培訓意願相關。這些發現凸顯了參與前的意願差異，並表明工作以外獲得的經驗可能與對正式發展的興趣有關。由於未觀察到註冊率與能力的提升，發展性的自我選擇仍可能是一種意涵，而非既定的過程。"
   },
   {
-   "doi": "10.1111/puar.70206",
-   "title": "What Does Representation Represent? Disaggregating Demographic and Behavioral Components",
-   "abstract": "Representative bureaucracy research has often linked demographic representation directly to favorable outcomes, inferring active representation post hoc while rarely separating the behavioral component presumed to accompany such associations from the representation variable itself. This study addresses such gap by drawing on gender differences in leadership literature to operationalize supportive leadership as one behavioral component associated with female supervisory representation and examine the constituent elements of what has been interpreted as a representation effect. Using gender pay inequality across US federal agencies as the empirical context, the findings show that while both female supervisory representation and supportive leadership are each positively associated with nonsupervisory salaries when examined separately, the association attributed to representation loses significance once both are modeled together. These findings do not suggest that representation is unimportant; rather, they indicate that prior representation effects may partially reflect a behavioral component that has not been separately identified.",
-   "authors": [
-    "Rachel (Soyeon) Cho"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70206",
-   "date": "2026-09-25",
-   "first_seen": "2026-09-26",
-   "score": 37.0,
-   "matched": [
-    "representative bureaucracy",
-    "active representation",
-    "representation",
-    "gender",
-    "bureaucra"
-   ],
-   "abstract_zh": "代表性官僚體制研究經常將人口統計學上的代表性與有利的結果直接連結，事後推斷積極代表，卻鮮少將此類關聯所預設的行為成分與代表性變數本身區分開來。本研究旨在彌補此一落差，借鑒領導力文獻中性別差異的觀點，將支持型領導操作化為與女性主管代表性相關的一種行為成分，並檢視被解釋為代表性效應的構成要素。以美國聯邦機構的性別薪資不平等為實證背景，研究結果顯示，雖然女性主管代表性與支持型領導在單獨檢視時，各自都與非主管職薪資呈正相關，但一旦兩者同時納入模型，歸因於代表性的關聯便失去統計顯著性。這些發現並非暗示代表性不重要；相反地，它們指出先前的代表性效應可能部分反映了尚未被單獨識別的行為成分。"
-  },
-  {
    "doi": "10.1080/14719037.2026.2756938",
    "title": "Organizational sensemaking and AI adoption in U.S. local governments",
    "abstract": "Artificial intelligence (AI) is rapidly entering public administration, yet adoption across U.S. local governments remains uneven. Existing explanations emphasize structural capacity, expecting internal barriers to constrain adoption. Drawing on Weick’s sensemaking perspective as an interpretive lens, this study examines AI adoption as shaped by how organizations interpret technological opportunity and enact deliberate responses. Using the 2024 ICMA Artificial Intelligence Survey, this study tests whether internal barriers, AI potential, and organizational initiative explain variation in adoption. Findings show that internal barriers are not significantly associated with adoption, whereas AI potential and organizational initiative are positively associated with it. These findings suggest that in equivocal technological contexts, structural conditions operate through interpretive processes, and that what organizations possess shapes adoption through how they make sense of emerging technologies and mobilize action. This study demonstrates the analytical value of sensemaking as a framework for understanding public sector responses to technological change.",
@@ -407,32 +366,6 @@
     "vignette"
    ],
    "abstract_zh": "街頭官僚體制相關文獻指出，第一線工作者對服務對象的決策，受到其基於服務對象人口學特徵與行為表現所形成的應得性認知所形塑。然而，對於第一線工作者是否也會考量服務對象的財務資源和心理健康狀況，我們知之甚少，儘管行政負擔相關文獻已將這兩個因素視為公民經歷法規遵循要求時的核心考量。本研究透過發展並檢驗預先註冊的假設，探討有關服務對象財務資源和心理健康的資訊如何形塑第一線工作者的負擔減輕與服務對象優先排序，藉此對上述兩類文獻做出貢獻。為此，我們針對來自39個丹麥失業機構的775名個案管理師，進行了一項大規模的個案情境實驗，操弄服務對象的年齡、財務狀況、心理健康和動機，但性別保持不變 (所有服務對象均為男性)。我們發現有力的證據顯示，個案管理師會減輕有心理健康問題的服務對象的負擔並給予優先處理；且—與先前研究一致—也會優先處理展現高度動機的服務對象，同時也發現一些證據顯示他們會優先處理面臨財務困難的服務對象。重要的是，心理健康似乎比動機和財務資源更具影響力。與我們預先註冊的預期相反，有心理健康問題的服務對象在展現低動機而非高動機時，獲得了最多的支持。這並非表示第一線工作者獎勵低動機，這種模式最有可能反映出個案管理師將低動機解讀為潛在狀況的症狀，進而視為更大需求的訊號。我們的研究結果顯示，第一線裁量權可以作為一種再分配機制運作，將支持導向那些發出最大需求訊號的服務對象。"
-  },
-  {
-   "doi": "10.1080/14719037.2026.2739599",
-   "title": "Role strain and job crafting in China’s digitalizing street-level bureaucracy",
-   "abstract": "This study draws on 87 in-depth interviews with frontline workers specializing in social assistance services in Shanghai, China to examine how digitalization reconfigures street-level bureaucracy. Integrating role theory and job crafting theory, we find that digital platforms could produce multiple forms of role strain: redundant labour and fragmented systems generate role overload; misalignment between algorithmic rules and clients’ lived circumstances triggers role conflict; and emotional exhaustion coupled with the erosion of occupational identity results in role alienation. To ensure effective grassroots operation, frontline workers proactively engage in task, relational, and cognitive crafting, sustaining professional resilience despite constrained autonomy. This study critiques digital systems design for overlooking frontline implicit knowledge and suggests that digitalization in the street-level bureaucracy is an ongoing process of socio-technical alignment. The findings indicate that the design-reality gap in digital welfare reform may be bridged by systematically incorporating frontline knowledge.",
-   "authors": [
-    "Fan Yang",
-    "Mingyang Yang",
-    "Shihan Lu",
-    "Yiyan Zhou",
-    "Junyao Zheng",
-    "Wenjie Li",
-    "Shaowei Liu"
-   ],
-   "journal": "Public Management Review",
-   "url": "https://doi.org/10.1080/14719037.2026.2739599",
-   "date": "2026-09-25",
-   "first_seen": "2026-09-26",
-   "score": 31.0,
-   "matched": [
-    "algorithm",
-    "street-level",
-    "frontline worker",
-    "bureaucra"
-   ],
-   "abstract_zh": "本研究基於對中國上海87位專責社會救助服務的第一線工作者的深度訪談，旨在探討數位化如何重塑街頭層級官僚體制。整合角色理論與工作塑造理論，我們發現數位平台可能產生多種形式的角色壓力：冗餘勞動與碎片化系統導致角色負荷過重；演算法規則與服務對象生活處境之間的不一致引發角色衝突；以及情感耗竭與職業認同的侵蝕導致角色異化。為確保有效的基層運作，第一線工作者主動從事任務塑造、關係塑造與認知塑造，儘管自主性受限，仍維持專業韌性。本研究批判數位系統設計忽視了第一線的隱性知識，並指出街頭層級官僚體制中的數位化是一個持續的社會技術調適過程。研究結果顯示，數位福利改革中的設計與現實落差，可透過系統性地納入第一線知識來彌合。"
   },
   {
    "doi": "10.1111/padm.70100",
@@ -554,27 +487,6 @@
     "bureaucra"
    ],
    "abstract_zh": "本研究探討基層官員（SLBs）以及在其專業組織中控制其行為的管理人員，如何透過親社會違規（PSRB）行為來回應公共醫療體系中的緊張關係與相互競爭的邏輯。本研究採用法國公立醫院個案研究的質性資料，探討「上碼」（upcoding）此一醫療數據的自願性虛報行為。研究結果顯示，PSRB 是專業人員應對專業邏輯與管理邏輯之間矛盾的因應機制。PSRB 的持續存在，有賴於醫師（SLBs）與內部稽核人員、管理人員以及外部審計員之間的互動，這些人員對其行為採取容忍或促成的態度。研究結果建議，公共管理者必須認知到制度複雜性與衝突邏輯的影響，以更好地理解前線工作人員如何利用 PSRB 來維持公共服務使命。"
-  },
-  {
-   "doi": "10.1111/padm.70097",
-   "title": "A Replication of “It is Not Merely About the Content: How Rules Are Communicated Matters to Administrative Burden”",
-   "abstract": "This study replicates prior research to examine how rule communication forms shape administrative burden, while also extending their research by investigating how artificial intelligence (AI) services moderate this relationship. AI services are understood to perform two distinct functions: the labeling function, where chatbots output policy rules directly from databases in response to user queries without further processing, and the optimization function, where chatbots collect, analyze, and distill rule information to present users with simplified, prioritized key points. In Study 1, the original research is replicated in the context of natural disaster relief applications in China. The findings demonstrate that bureaucratic language raises learning and compliance costs, stress, and autonomy loss, while complex information structures also increase learning costs, compliance costs, and autonomy loss. These results confirm that rule communication shapes administrative burden across policies, countries, and languages. However, differences emerge compared to the original study, in which bureaucratic language induced stigma and information complexity had no effect on compliance or autonomy loss, potentially due to contextual factors such as the complexity of Chinese logographic writing. Building on this, the extension experiment in Study 2 demonstrates that AI services reduce administrative burden. Notably, and contrary to expectations, the labeling function reduces learning, compliance, and psychological costs, while the optimization function achieves even greater reductions across all dimensions. Collectively, these findings provide empirical evidence supporting the use of AI to improve rule communication and ease administrative burden.",
-   "authors": [
-    "Qi Bian",
-    "Luning Xin",
-    "Ben Ma"
-   ],
-   "journal": "Public Administration",
-   "url": "https://doi.org/10.1111/padm.70097",
-   "date": "2026-09-25",
-   "first_seen": "2026-09-26",
-   "score": 25.0,
-   "matched": [
-    "artificial intelligence",
-    "ai",
-    "bureaucra"
-   ],
-   "abstract_zh": "本研究複製了先前的研究，旨在檢視規則溝通形式如何形塑行政負擔，同時透過探究人工智慧（AI）服務如何調節此關係，進一步擴展其研究。人工智慧服務被認為具有兩種截然不同的功能：一是標籤功能，即聊天機器人直接從資料庫中輸出政策規則以回應使用者查詢，無需進一步處理；二是優化功能，即聊天機器人收集、分析並提煉規則資訊，以簡化、優先排序的重點呈現給使用者。在研究一中，本研究在中國自然災害救助申請的背景下，複製了原始研究。研究結果顯示，官僚語言會增加學習成本、遵循成本、壓力和自主性喪失，而複雜的資訊結構也會增加學習成本、遵循成本和自主性喪失。這些結果證實了規則溝通形塑了跨政策、國家和語言的行政負擔。然而，與原始研究相比，本研究出現了差異，原始研究中官僚語言會導致污名，且資訊複雜性對遵循或自主性喪失沒有影響，這可能歸因於情境因素，例如中文表意文字的複雜性。承此，研究二的擴展實驗證明人工智慧服務能減輕行政負擔。值得注意的是，且出乎意料的是，標籤功能降低了學習成本、遵循成本和心理成本，而優化功能在所有維度上實現了更大的減輕。總體而言，這些發現提供了實證證據，支持利用人工智慧來改善規則溝通並減輕行政負擔。"
   },
   {
    "doi": "10.1080/10967494.2026.2731069",
@@ -775,29 +687,6 @@
     "legislative"
    ],
    "abstract_zh": "選區劃分不公（gerrymandering）顛覆了美國精神，允許民意代表挑選選民，而非選民挑選民意代表，這是民主倒退的一種形式。一個公平的替代方案是建立在政治社群基礎上的巢狀立法與行政選區體系，這些社群需要並消耗公共服務與投資。巢狀結構讓居民對誰代表他們有明確的公民認知，並透過符合州政府公共行政地理的選區格局，確保代表性完整。借鏡公共行政、公共財政以及政治與經濟地理學，九項有序的規則將公共服務提供的地理學以及住家與工作的經濟地理學與民意代表職務連結起來，以一個從市議會選區（municipal wards）建立到美國眾議院選區的階層體系取代選區劃分不公。以愛荷華州的選區重劃程序為基礎，由無黨派機構和司法後盾來套用這些規則。巢狀結構透過讓議員成為公共服務與其選民之間具問責性的協調者，提高了選區劃分不公的政治成本。"
-  },
-  {
-   "doi": "10.1111/puar.70205",
-   "title": "Skills, Not Just Will: Experimental Evidence From Uganda on Transparency in Public Procurement",
-   "abstract": "Governments are usually the largest purchasers of goods and services, creating significant opportunities for corruption. We study whether offering training and technical assistance to procurement officials in 50 Ugandan districts prompted them to publish procurement actions on an online public portal, as legally required. Among districts that received the training and technical assistance program, we randomized whether procurement officials received information in advance about their eligibility to earn a public award for adherence to these transparency standards. We use national administrative data across multiple financial years and 134 district governments to evaluate impacts. The training and technical assistance program increased the number and value of procurement actions uploaded several‐fold, while award eligibility did not have similarly large effects. These results suggest that motivation problems may be overemphasized in the fight against corruption. Building capacity in accounting and transparency could provide effective guardrails against corruption.",
-   "authors": [
-    "Mark T. Buntaine",
-    "Alex Bagabo",
-    "Paul Bukuluki",
-    "Brigham Daniels",
-    "Gerald Padde Auku"
-   ],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70205",
-   "date": "2026-09-25",
-   "first_seen": "2026-09-26",
-   "score": 19.0,
-   "matched": [
-    "corruption",
-    "transparency",
-    "administrative data"
-   ],
-   "abstract_zh": "政府通常是貨品與勞務的最大採購者，滋生了嚴重的貪腐機會。我們研究向烏干達50個行政區的採購官員提供培訓與技術協助，是否促使他們依法律規定，在線上公共入口網站發布採購資訊。在接受培訓與技術協助計畫的行政區中，我們隨機分配採購官員是否預先收到資訊，告知他們若遵守這些透明度標準，將有資格獲得公開獎勵。我們使用橫跨多個會計年度的國家行政資料，以及134個行政區政府的資料來評估其影響。該培訓與技術協助計畫使上傳的採購資訊數量與價值增加了數倍，而獎勵資格並未產生同樣顯著的影響。這些結果顯示，在反貪腐工作中，動機問題可能被過度強調了。提升會計與透明度方面的能力，可以提供有效的防弊機制。"
   },
   {
    "doi": "10.1111/puar.70226",
@@ -1858,19 +1747,6 @@
    "score": 2.0,
    "matched": [],
    "abstract_zh": "政府同時接收到來自上級機關、同儕管轄區和社會大眾的線索，然而，現有研究鮮少解釋政府如何決定哪些線索值得佔用稀缺的議程空間。本研究提出一個關於政府關注的跨來源佐證觀點，並主張當訊號獲得來自結構上不同來源的線索佐證時，其影響力會更大，因為匯聚能減少模糊性，並使議題顯得重要、具正當性且可執行。本研究利用政府工作報告和百度指數衡量對數位政府的關注，並針對2012年至2024年間的283個中國城市，估計雙向固定效果模型。我們發現上級、同儕和公眾的關注各自與地方關注呈正相關。這些訊號也相互強化：上級關注強化了同儕關注和公眾關注與地方關注的關聯，而同儕關注則強化了公眾關注與地方關注的關聯。時間模式亦有所不同：上級關注與地方關注的關聯在後期變得更強，同儕關注的關聯大致保持穩定，而公眾關注的關聯則趨於強化。這些發現透過顯示政府關注是訊號詮釋的關係性與組態性結果，而非對孤立制度壓力的加總反應，從而推進了注意力分配理論。"
-  },
-  {
-   "doi": "10.1111/puar.70212",
-   "title": "Correction to “Celebrating 86 Years”",
-   "abstract": "",
-   "authors": [],
-   "journal": "Public Administration Review",
-   "url": "https://doi.org/10.1111/puar.70212",
-   "date": "2026-09-25",
-   "first_seen": "2026-09-26",
-   "score": 2.0,
-   "matched": [],
-   "abstract_zh": ""
   },
   {
    "doi": "10.1080/14719037.2026.2733927",
